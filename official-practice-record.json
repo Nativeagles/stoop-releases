@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796039856997,
+ "asOfAt": 1796040759537,
  "sessionStatus": "in-progress",
- "publishedAt": 1796039856997,
+ "publishedAt": 1796040759537,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -1952,9 +1952,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9637.64,
-   "upDollars": -362.36,
-   "upPct": -3.6,
+   "equity": 9594.42,
+   "upDollars": -405.58,
+   "upPct": -4.1,
    "realised": -369.6,
    "trades": 12,
    "winPct": 17,
@@ -1964,7 +1964,7 @@
      "symbol": "MNDR",
      "shares": 724,
      "entryPrice": 1.32,
-     "lastPrice": 1.33
+     "lastPrice": 1.2703
     }
    ],
    "lastTrade": null
@@ -2050,14 +2050,39 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9141.48,
-   "upDollars": -858.52,
-   "upPct": -8.6,
+   "equity": 9130.19,
+   "upDollars": -869.81,
+   "upPct": -8.7,
    "realised": -858.52,
    "trades": 735,
    "winPct": 43,
-   "open": 0,
-   "positions": [],
+   "open": 4,
+   "positions": [
+    {
+     "symbol": "SPCX",
+     "shares": 6,
+     "entryPrice": 131.8,
+     "lastPrice": 130.46
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 10,
+     "entryPrice": 91.23,
+     "lastPrice": 90.945
+    },
+    {
+     "symbol": "SOXX",
+     "shares": 6,
+     "entryPrice": 136.87,
+     "lastPrice": 136.9112
+    },
+    {
+     "symbol": "IREN",
+     "shares": 65,
+     "entryPrice": 13.9,
+     "lastPrice": 13.89
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2140,29 +2165,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-doji-turn",
-   "name": "His: Doji turn",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8663.31,
-   "upDollars": -1336.69,
-   "upPct": -13.4,
-   "realised": -1298.87,
-   "trades": 21,
-   "winPct": 24,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "LAES",
-     "shares": 373,
-     "entryPrice": 2.2,
-     "lastPrice": 2.0986
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-five-min-break-bar",
    "name": "His: 5-min break bar",
    "kind": "official",
@@ -2195,6 +2197,22 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-doji-turn",
+   "name": "His: Doji turn",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8600.42,
+   "upDollars": -1399.58,
+   "upPct": -14,
+   "realised": -1399.58,
+   "trades": 22,
+   "winPct": 23,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-thin-wake-up",
    "name": "His: Thin name wakes up",
    "kind": "official",
@@ -2211,18 +2229,87 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-peek-around-green",
+   "name": "His: Peek around (big green)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8160.88,
+   "upDollars": -1839.12,
+   "upPct": -18.4,
+   "realised": -1998,
+   "trades": 44,
+   "winPct": 30,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VESI",
+     "shares": 762,
+     "entryPrice": 1.04,
+     "lastPrice": 1.2485
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-the-stack",
+   "name": "His: The Stack (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8151.02,
+   "upDollars": -1848.98,
+   "upPct": -18.5,
+   "realised": -1860.55,
+   "trades": 41,
+   "winPct": 24,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VESI",
+     "shares": 625,
+     "entryPrice": 1.23,
+     "lastPrice": 1.2485
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-thirty-break",
+   "name": "His: 30 MA break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8038.11,
+   "upDollars": -1961.89,
+   "upPct": -19.6,
+   "realised": -1980.3,
+   "trades": 51,
+   "winPct": 16,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VESI",
+     "shares": 646,
+     "entryPrice": 1.22,
+     "lastPrice": 1.2485
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-takeoff-loose",
    "name": "Takeoff - looser",
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8213.91,
-   "upDollars": -1786.09,
-   "upPct": -17.9,
-   "realised": -1994.08,
-   "trades": 51,
+   "equity": 8014.03,
+   "upDollars": -1985.97,
+   "upPct": -19.9,
+   "realised": -2177.22,
+   "trades": 52,
    "winPct": 29,
-   "open": 9,
+   "open": 8,
    "positions": [
     {
      "symbol": "LINC",
@@ -2234,67 +2321,45 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.53
+     "lastPrice": 14.4
     },
     {
      "symbol": "AZTA",
      "shares": 10,
      "entryPrice": 48,
-     "lastPrice": 44.8
+     "lastPrice": 50
     },
     {
      "symbol": "HAWK",
      "shares": 52,
      "entryPrice": 17.62,
-     "lastPrice": 19.0953
-    },
-    {
-     "symbol": "MNTK",
-     "shares": 786,
-     "entryPrice": 1.16,
-     "lastPrice": 1.14
+     "lastPrice": 18.4841
     },
     {
      "symbol": "ACM",
      "shares": 11,
      "entryPrice": 80.48,
-     "lastPrice": 84.25
+     "lastPrice": 84.34
     },
     {
      "symbol": "TROO",
      "shares": 543,
      "entryPrice": 1.51,
-     "lastPrice": 1.53
+     "lastPrice": 1.4995
     },
     {
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 23.66
+     "lastPrice": 23.61
     },
     {
      "symbol": "MNDR",
      "shares": 617,
      "entryPrice": 1.32,
-     "lastPrice": 1.32
+     "lastPrice": 1.2703
     }
    ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-the-stack",
-   "name": "His: The Stack (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8139.45,
-   "upDollars": -1860.55,
-   "upPct": -18.6,
-   "realised": -1860.55,
-   "trades": 41,
-   "winPct": 24,
-   "open": 0,
-   "positions": [],
    "lastTrade": null
   },
   {
@@ -2303,59 +2368,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8037.24,
-   "upDollars": -1962.76,
-   "upPct": -19.6,
-   "realised": -1993.47,
-   "trades": 39,
+   "equity": 7947.13,
+   "upDollars": -2052.87,
+   "upPct": -20.5,
+   "realised": -2071.08,
+   "trades": 41,
    "winPct": 15,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
-     "symbol": "LAES",
-     "shares": 383,
-     "entryPrice": 2.1,
-     "lastPrice": 2.0986
-    },
-    {
-     "symbol": "MNDR",
-     "shares": 625,
-     "entryPrice": 1.28,
-     "lastPrice": 1.33
+     "symbol": "VESI",
+     "shares": 639,
+     "entryPrice": 1.22,
+     "lastPrice": 1.2485
     }
    ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thirty-break",
-   "name": "His: 30 MA break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8019.7,
-   "upDollars": -1980.3,
-   "upPct": -19.8,
-   "realised": -1980.3,
-   "trades": 51,
-   "winPct": 16,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-peek-around-green",
-   "name": "His: Peek around (big green)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8002,
-   "upDollars": -1998,
-   "upPct": -20,
-   "realised": -1998,
-   "trades": 44,
-   "winPct": 30,
-   "open": 0,
-   "positions": [],
    "lastTrade": null
   },
   {
@@ -2364,14 +2391,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7939.92,
-   "upDollars": -2060.08,
-   "upPct": -20.6,
+   "equity": 7932.91,
+   "upDollars": -2067.09,
+   "upPct": -20.7,
    "realised": -2060.08,
    "trades": 28,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VESI",
+     "shares": 610,
+     "entryPrice": 1.26,
+     "lastPrice": 1.2485
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2380,21 +2414,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7856.79,
-   "upDollars": -2143.21,
-   "upPct": -21.4,
-   "realised": -2124.69,
-   "trades": 62,
-   "winPct": 31,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "CIRC",
-     "shares": 4749,
-     "entryPrice": 0.1697,
-     "lastPrice": 0.1658
-    }
-   ],
+   "equity": 7735.21,
+   "upDollars": -2264.79,
+   "upPct": -22.6,
+   "realised": -2264.79,
+   "trades": 63,
+   "winPct": 30,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2403,8 +2430,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7593.28,
-   "upDollars": -2406.72,
+   "equity": 7587.42,
+   "upDollars": -2412.58,
    "upPct": -24.1,
    "realised": -2414.36,
    "trades": 30,
@@ -2415,13 +2442,13 @@
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 92.25,
-     "lastPrice": 90.97
+     "lastPrice": 90.945
     },
     {
      "symbol": "MNDR",
      "shares": 602,
      "entryPrice": 1.25,
-     "lastPrice": 1.2797
+     "lastPrice": 1.2703
     }
    ],
    "lastTrade": null
