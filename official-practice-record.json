@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "asOfSession": "2026-11-27",
- "asOfAt": 1795801453581,
+ "asOfSession": "2026-11-30",
+ "asOfAt": 1796035055364,
  "sessionStatus": "in-progress",
- "publishedAt": 1795801453581,
+ "publishedAt": 1796035055364,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -183,6 +183,21 @@
    "realised": 14.45,
    "trades": 5,
    "winPct": 40,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "short-lane-spike80",
+   "name": "PRETEND - Short the +80% spiker",
+   "kind": "official",
+   "startedOn": "2026-10-19",
+   "startingCash": 10000,
+   "equity": 10005.72,
+   "upDollars": 5.72,
+   "upPct": 0.1,
+   "trades": 23,
+   "winPct": 61,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -1932,34 +1947,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "short-lane-spike80",
-   "name": "PRETEND - Short the +80% spiker",
-   "kind": "official",
-   "startedOn": "2026-10-19",
-   "startingCash": 10000,
-   "equity": 9667.62,
-   "upDollars": -332.38,
-   "upPct": -3.3,
-   "trades": 20,
-   "winPct": 60,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "UFG (short)",
-     "shares": -347,
-     "entryPrice": 2.855364,
-     "lastPrice": 2.7001
-    },
-    {
-     "symbol": "DCX (short)",
-     "shares": -979,
-     "entryPrice": 1.0103600000000001,
-     "lastPrice": 1.3213
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-quiet-pullback",
    "name": "His: Quiet pullback",
    "kind": "official",
@@ -2072,40 +2059,11 @@
    "kind": "official",
    "startedOn": "2026-10-14",
    "startingCash": 10000,
-   "equity": 8880.67,
-   "upDollars": -1119.33,
-   "upPct": -11.2,
-   "trades": 51,
-   "winPct": 57,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "BENF (short)",
-     "shares": -790,
-     "entryPrice": 1.118682,
-     "lastPrice": 1.125
-    },
-    {
-     "symbol": "DCX (short)",
-     "shares": -637,
-     "entryPrice": 1.38096,
-     "lastPrice": 1.3213
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-takeoff-any-price",
-   "name": "Takeoff - any price",
-   "kind": "official",
-   "startedOn": "2026-11-12",
-   "startingCash": 10000,
-   "equity": 8840.89,
-   "upDollars": -1159.11,
-   "upPct": -11.6,
-   "realised": -1159.11,
-   "trades": 21,
-   "winPct": 33,
+   "equity": 8976.18,
+   "upDollars": -1023.82,
+   "upPct": -10.2,
+   "trades": 53,
+   "winPct": 58,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -2116,32 +2074,14 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8824.76,
-   "upDollars": -1175.24,
-   "upPct": -11.8,
-   "realised": -1163.78,
-   "trades": 724,
+   "equity": 8887.5,
+   "upDollars": -1112.5,
+   "upPct": -11.1,
+   "realised": -1107.36,
+   "trades": 727,
    "winPct": 42,
-   "open": 8,
+   "open": 5,
    "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 19,
-     "entryPrice": 46.22,
-     "lastPrice": 46.48
-    },
-    {
-     "symbol": "PEP",
-     "shares": 6,
-     "entryPrice": 140.46,
-     "lastPrice": 140.2
-    },
-    {
-     "symbol": "CVS",
-     "shares": 10,
-     "entryPrice": 80.89,
-     "lastPrice": 79.92
-    },
     {
      "symbol": "COP",
      "shares": 6,
@@ -2173,6 +2113,22 @@
      "lastPrice": 129.885
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-takeoff-any-price",
+   "name": "Takeoff - any price",
+   "kind": "official",
+   "startedOn": "2026-11-12",
+   "startingCash": 10000,
+   "equity": 8840.89,
+   "upDollars": -1159.11,
+   "upPct": -11.6,
+   "realised": -1159.11,
+   "trades": 21,
+   "winPct": 33,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2245,51 +2201,14 @@
    "kind": "official",
    "startedOn": "2026-10-26",
    "startingCash": 10000,
-   "equity": 8603.15,
-   "upDollars": -1396.85,
-   "upPct": -14,
-   "realised": -1396.85,
-   "trades": 40,
-   "winPct": 40,
-   "open": 6,
-   "positions": [
-    {
-     "symbol": "KC",
-     "shares": 154,
-     "entryPrice": 6.46,
-     "lastPrice": 6.46
-    },
-    {
-     "symbol": "JD",
-     "shares": 39,
-     "entryPrice": 25.46,
-     "lastPrice": 25.46
-    },
-    {
-     "symbol": "SSL",
-     "shares": 76,
-     "entryPrice": 13.07,
-     "lastPrice": 13.07
-    },
-    {
-     "symbol": "BILI",
-     "shares": 83,
-     "entryPrice": 12,
-     "lastPrice": 12
-    },
-    {
-     "symbol": "SPCM",
-     "shares": 81,
-     "entryPrice": 12.2,
-     "lastPrice": 12.2
-    },
-    {
-     "symbol": "INTU",
-     "shares": 3,
-     "entryPrice": 282.26,
-     "lastPrice": 282.26
-    }
-   ],
+   "equity": 8622.82,
+   "upDollars": -1377.18,
+   "upPct": -13.8,
+   "realised": -1377.18,
+   "trades": 46,
+   "winPct": 43,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2394,9 +2313,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7849.45,
-   "upDollars": -2150.55,
-   "upPct": -21.5,
+   "equity": 7884.55,
+   "upDollars": -2115.45,
+   "upPct": -21.2,
    "realised": -1994.08,
    "trades": 51,
    "winPct": 29,
@@ -2412,7 +2331,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 13.5471
+     "lastPrice": 14.55
     },
     {
      "symbol": "AZTA",
