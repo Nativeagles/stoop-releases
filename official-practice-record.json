@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796042564509,
+ "asOfAt": 1796043466656,
  "sessionStatus": "in-progress",
- "publishedAt": 1796042564509,
+ "publishedAt": 1796043466656,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -2011,21 +2011,14 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9579.72,
-   "upDollars": -420.28,
-   "upPct": -4.2,
-   "realised": -369.6,
-   "trades": 12,
-   "winPct": 17,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "MNDR",
-     "shares": 724,
-     "entryPrice": 1.32,
-     "lastPrice": 1.25
-    }
-   ],
+   "equity": 9565.24,
+   "upDollars": -434.76,
+   "upPct": -4.3,
+   "realised": -434.76,
+   "trades": 13,
+   "winPct": 15,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2050,19 +2043,34 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9126.42,
-   "upDollars": -873.58,
+   "equity": 9133.82,
+   "upDollars": -866.18,
    "upPct": -8.7,
-   "realised": -863.18,
-   "trades": 741,
+   "realised": -866.18,
+   "trades": 742,
    "winPct": 43,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "short-lane-rebreak3",
+   "name": "PRETEND - Short the third breakout",
+   "kind": "official",
+   "startedOn": "2026-10-14",
+   "startingCash": 10000,
+   "equity": 9059.48,
+   "upDollars": -940.52,
+   "upPct": -9.4,
+   "trades": 53,
+   "winPct": 58,
    "open": 1,
    "positions": [
     {
-     "symbol": "CRWV",
-     "shares": 20,
-     "entryPrice": 44.82,
-     "lastPrice": 44.3
+     "symbol": "BGLC (short)",
+     "shares": -550,
+     "entryPrice": 1.63175968,
+     "lastPrice": 1.4803
     }
    ],
    "lastTrade": null
@@ -2079,21 +2087,6 @@
    "realised": -1014.02,
    "trades": 20,
    "winPct": 15,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "short-lane-rebreak3",
-   "name": "PRETEND - Short the third breakout",
-   "kind": "official",
-   "startedOn": "2026-10-14",
-   "startingCash": 10000,
-   "equity": 8976.18,
-   "upDollars": -1023.82,
-   "upPct": -10.2,
-   "trades": 53,
-   "winPct": 58,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -2184,9 +2177,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8591.26,
-   "upDollars": -1408.74,
-   "upPct": -14.1,
+   "equity": 8595.4,
+   "upDollars": -1404.6,
+   "upPct": -14,
    "realised": -1399.58,
    "trades": 22,
    "winPct": 23,
@@ -2196,13 +2189,13 @@
      "symbol": "SNDK",
      "shares": 9,
      "entryPrice": 90.87,
-     "lastPrice": 91.32
+     "lastPrice": 92.548
     },
     {
      "symbol": "MNDR",
      "shares": 671,
      "entryPrice": 1.28,
-     "lastPrice": 1.2603
+     "lastPrice": 1.25
     }
    ],
    "lastTrade": null
@@ -2229,25 +2222,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8252.48,
-   "upDollars": -1747.52,
-   "upPct": -17.5,
-   "realised": -1886.93,
-   "trades": 47,
-   "winPct": 30,
+   "equity": 8196.09,
+   "upDollars": -1803.91,
+   "upPct": -18,
+   "realised": -1790.93,
+   "trades": 48,
+   "winPct": 31,
    "open": 2,
    "positions": [
-    {
-     "symbol": "SLGL",
-     "shares": 4,
-     "entryPrice": 181,
-     "lastPrice": 219.422
-    },
     {
      "symbol": "VESI",
      "shares": 683,
      "entryPrice": 1.21,
-     "lastPrice": 1.1891
+     "lastPrice": 1.191
+    },
+    {
+     "symbol": "SEER",
+     "shares": 450,
+     "entryPrice": 1.79,
+     "lastPrice": 1.79
     }
    ],
    "lastTrade": null
@@ -2258,9 +2251,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8123.04,
-   "upDollars": -1876.96,
-   "upPct": -18.8,
+   "equity": 8169.86,
+   "upDollars": -1830.14,
+   "upPct": -18.3,
    "realised": -1860.55,
    "trades": 41,
    "winPct": 24,
@@ -2270,19 +2263,19 @@
      "symbol": "VESI",
      "shares": 625,
      "entryPrice": 1.23,
-     "lastPrice": 1.1778
+     "lastPrice": 1.191
     },
     {
      "symbol": "SEER",
      "shares": 480,
      "entryPrice": 1.69,
-     "lastPrice": 1.7301
+     "lastPrice": 1.79
     },
     {
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 91.7,
-     "lastPrice": 91.32
+     "lastPrice": 92.548
     }
    ],
    "lastTrade": null
@@ -2293,25 +2286,31 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8003.8,
-   "upDollars": -1996.2,
-   "upPct": -20,
+   "equity": 8048,
+   "upDollars": -1952,
+   "upPct": -19.5,
    "realised": -1983.18,
    "trades": 52,
    "winPct": 15,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "VESI",
      "shares": 646,
      "entryPrice": 1.22,
-     "lastPrice": 1.1778
+     "lastPrice": 1.191
     },
     {
      "symbol": "SEER",
      "shares": 473,
      "entryPrice": 1.7,
-     "lastPrice": 1.7301
+     "lastPrice": 1.79
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 91.63,
+     "lastPrice": 92.548
     }
    ],
    "lastTrade": null
@@ -2322,9 +2321,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7989.55,
-   "upDollars": -2010.45,
-   "upPct": -20.1,
+   "equity": 7980.25,
+   "upDollars": -2019.75,
+   "upPct": -20.2,
    "realised": -2177.22,
    "trades": 52,
    "winPct": 29,
@@ -2340,13 +2339,13 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.47
+     "lastPrice": 14.36
     },
     {
      "symbol": "AZTA",
      "shares": 10,
      "entryPrice": 48,
-     "lastPrice": 49.22
+     "lastPrice": 49.5
     },
     {
      "symbol": "HAWK",
@@ -2370,13 +2369,13 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 23.68
+     "lastPrice": 23.63
     },
     {
      "symbol": "MNDR",
      "shares": 617,
      "entryPrice": 1.32,
-     "lastPrice": 1.2603
+     "lastPrice": 1.25
     }
    ],
    "lastTrade": null
@@ -2387,31 +2386,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7890.17,
-   "upDollars": -2109.83,
-   "upPct": -21.1,
-   "realised": -2104.17,
-   "trades": 43,
-   "winPct": 14,
-   "open": 3,
+   "equity": 7897.51,
+   "upDollars": -2102.49,
+   "upPct": -21,
+   "realised": -2126.07,
+   "trades": 45,
+   "winPct": 13,
+   "open": 2,
    "positions": [
     {
      "symbol": "VESI",
      "shares": 639,
      "entryPrice": 1.22,
-     "lastPrice": 1.1891
+     "lastPrice": 1.191
     },
     {
      "symbol": "SEER",
      "shares": 468,
      "entryPrice": 1.7,
-     "lastPrice": 1.7301
-    },
-    {
-     "symbol": "EVRL",
-     "shares": 730,
-     "entryPrice": 1.06,
-     "lastPrice": 1.06
+     "lastPrice": 1.79
     }
    ],
    "lastTrade": null
@@ -2422,9 +2415,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7838.55,
-   "upDollars": -2161.45,
-   "upPct": -21.6,
+   "equity": 7884.4,
+   "upDollars": -2115.6,
+   "upPct": -21.2,
    "realised": -2121.85,
    "trades": 29,
    "winPct": 24,
@@ -2434,19 +2427,19 @@
      "symbol": "VESI",
      "shares": 610,
      "entryPrice": 1.26,
-     "lastPrice": 1.1778
+     "lastPrice": 1.191
     },
     {
      "symbol": "SEER",
      "shares": 467,
      "entryPrice": 1.7,
-     "lastPrice": 1.7301
+     "lastPrice": 1.79
     },
     {
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 91.76,
-     "lastPrice": 91.32
+     "lastPrice": 92.548
     }
    ],
    "lastTrade": null
@@ -2457,60 +2450,49 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7581.04,
-   "upDollars": -2418.96,
-   "upPct": -24.2,
+   "equity": 7609.9,
+   "upDollars": -2390.1,
+   "upPct": -23.9,
    "realised": -2414.36,
    "trades": 30,
    "winPct": 27,
-   "open": 3,
+   "open": 6,
    "positions": [
     {
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 92.25,
-     "lastPrice": 91.32
+     "lastPrice": 92.548
     },
     {
      "symbol": "MNDR",
      "shares": 602,
      "entryPrice": 1.25,
-     "lastPrice": 1.2603
+     "lastPrice": 1.25
     },
     {
      "symbol": "DOGZ",
      "shares": 1870,
      "entryPrice": 0.405,
-     "lastPrice": 0.4032
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9",
-   "name": "His: Full bar over the 9 (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 7526.71,
-   "upDollars": -2473.29,
-   "upPct": -24.7,
-   "realised": -2459.72,
-   "trades": 67,
-   "winPct": 28,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "SEER",
-     "shares": 441,
-     "entryPrice": 1.69,
-     "lastPrice": 1.7301
+     "lastPrice": 0.4235
     },
     {
-     "symbol": "VESI",
-     "shares": 614,
-     "entryPrice": 1.24,
-     "lastPrice": 1.1891
+     "symbol": "LAES",
+     "shares": 415,
+     "entryPrice": 1.83,
+     "lastPrice": 1.8275
+    },
+    {
+     "symbol": "EVRL",
+     "shares": 717,
+     "entryPrice": 1.06,
+     "lastPrice": 1.0599
+    },
+    {
+     "symbol": "AEHL",
+     "shares": 43,
+     "entryPrice": 17.67,
+     "lastPrice": 17.4
     }
    ],
    "lastTrade": null
@@ -2528,6 +2510,47 @@
    "winPct": 25,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9",
+   "name": "His: Full bar over the 9 (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7473.61,
+   "upDollars": -2526.39,
+   "upPct": -25.3,
+   "realised": -2540.18,
+   "trades": 68,
+   "winPct": 28,
+   "open": 4,
+   "positions": [
+    {
+     "symbol": "SEER",
+     "shares": 441,
+     "entryPrice": 1.69,
+     "lastPrice": 1.79
+    },
+    {
+     "symbol": "VESI",
+     "shares": 614,
+     "entryPrice": 1.24,
+     "lastPrice": 1.191
+    },
+    {
+     "symbol": "AEHL",
+     "shares": 43,
+     "entryPrice": 17.5,
+     "lastPrice": 17.35
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 91.77,
+     "lastPrice": 92.548
+    }
+   ],
    "lastTrade": null
   },
   {
