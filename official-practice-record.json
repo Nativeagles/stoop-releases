@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796036245687,
+ "asOfAt": 1796037148671,
  "sessionStatus": "in-progress",
- "publishedAt": 1796036245687,
+ "publishedAt": 1796037148671,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -48,8 +48,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10129.12,
-   "upDollars": 129.12,
+   "equity": 10130.11,
+   "upDollars": 130.11,
    "upPct": 1.3,
    "realised": 109.71,
    "trades": 21,
@@ -66,7 +66,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.21
+     "lastPrice": 46.3
     }
    ],
    "lastTrade": null
@@ -2043,25 +2043,19 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9135.37,
-   "upDollars": -864.63,
+   "equity": 9140.43,
+   "upDollars": -859.57,
    "upPct": -8.6,
-   "realised": -864.4,
-   "trades": 732,
+   "realised": -854.95,
+   "trades": 734,
    "winPct": 43,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
-     "symbol": "SPCX",
-     "shares": 6,
-     "entryPrice": 133.69,
-     "lastPrice": 133.547
-    },
-    {
-     "symbol": "SNDK",
-     "shares": 9,
-     "entryPrice": 91.43,
-     "lastPrice": 91.5
+     "symbol": "SKHY",
+     "shares": 7,
+     "entryPrice": 128.57,
+     "lastPrice": 127.91
     }
    ],
    "lastTrade": null
@@ -2119,14 +2113,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8701.13,
-   "upDollars": -1298.87,
-   "upPct": -13,
+   "equity": 8689.94,
+   "upDollars": -1310.06,
+   "upPct": -13.1,
    "realised": -1298.87,
    "trades": 21,
    "winPct": 24,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "LAES",
+     "shares": 373,
+     "entryPrice": 2.2,
+     "lastPrice": 2.17
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2210,69 +2211,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-the-stack",
-   "name": "His: The Stack (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8139.45,
-   "upDollars": -1860.55,
-   "upPct": -18.6,
-   "realised": -1860.55,
-   "trades": 41,
-   "winPct": 24,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-fifty-cross",
-   "name": "His: 50 cross (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8066.37,
-   "upDollars": -1933.63,
-   "upPct": -19.3,
-   "realised": -1933.63,
-   "trades": 38,
-   "winPct": 16,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-peek-around-green",
-   "name": "His: Peek around (big green)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8063.76,
-   "upDollars": -1936.24,
-   "upPct": -19.4,
-   "realised": -1926.34,
-   "trades": 42,
-   "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FCHL",
-     "shares": 49531,
-     "entryPrice": 0.0165,
-     "lastPrice": 0.0163
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-takeoff-loose",
    "name": "Takeoff - looser",
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8026.05,
-   "upDollars": -1973.95,
-   "upPct": -19.7,
+   "equity": 8164.67,
+   "upDollars": -1835.33,
+   "upPct": -18.4,
    "realised": -1994.08,
    "trades": 51,
    "winPct": 29,
@@ -2288,7 +2234,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.48
+     "lastPrice": 14.53
     },
     {
      "symbol": "AZTA",
@@ -2300,7 +2246,7 @@
      "symbol": "HAWK",
      "shares": 52,
      "entryPrice": 17.62,
-     "lastPrice": 16.4963
+     "lastPrice": 19.1285
     },
     {
      "symbol": "MNTK",
@@ -2330,6 +2276,38 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-the-stack",
+   "name": "His: The Stack (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8139.45,
+   "upDollars": -1860.55,
+   "upPct": -18.6,
+   "realised": -1860.55,
+   "trades": 41,
+   "winPct": 24,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-peek-around-green",
+   "name": "His: Peek around (big green)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8133.1,
+   "upDollars": -1866.9,
+   "upPct": -18.7,
+   "realised": -1866.9,
+   "trades": 43,
+   "winPct": 30,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-thirty-break",
    "name": "His: 30 MA break (5-min)",
    "kind": "official",
@@ -2341,6 +2319,22 @@
    "realised": -1980.3,
    "trades": 51,
    "winPct": 16,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-fifty-cross",
+   "name": "His: 50 cross (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8006.53,
+   "upDollars": -1993.47,
+   "upPct": -19.9,
+   "realised": -1993.47,
+   "trades": 39,
+   "winPct": 15,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -2367,9 +2361,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7807.89,
-   "upDollars": -2192.11,
-   "upPct": -21.9,
+   "equity": 7709.31,
+   "upDollars": -2290.69,
+   "upPct": -22.9,
    "realised": -2221.2,
    "trades": 28,
    "winPct": 29,
@@ -2379,13 +2373,13 @@
      "symbol": "BGL",
      "shares": 6926,
      "entryPrice": 0.1122,
-     "lastPrice": 0.1164
+     "lastPrice": 0.109
     },
     {
      "symbol": "LAES",
      "shares": 338,
      "entryPrice": 2.31,
-     "lastPrice": 2.31
+     "lastPrice": 2.17
     }
    ],
    "lastTrade": null
@@ -2396,14 +2390,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7639.56,
-   "upDollars": -2360.44,
-   "upPct": -23.6,
+   "equity": 7632,
+   "upDollars": -2368,
+   "upPct": -23.7,
    "realised": -2360.44,
    "trades": 60,
    "winPct": 30,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BFLR",
+     "shares": 37819,
+     "entryPrice": 0.0193,
+     "lastPrice": 0.0191
+    }
+   ],
    "lastTrade": null
   },
   {
