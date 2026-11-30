@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796038050954,
+ "asOfAt": 1796038954725,
  "sessionStatus": "in-progress",
- "publishedAt": 1796038050954,
+ "publishedAt": 1796038954725,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -48,8 +48,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10130.11,
-   "upDollars": 130.11,
+   "equity": 10131.43,
+   "upDollars": 131.43,
    "upPct": 1.3,
    "realised": 109.71,
    "trades": 21,
@@ -66,7 +66,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.3
+     "lastPrice": 46.42
     }
    ],
    "lastTrade": null
@@ -2101,29 +2101,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-doji-turn",
-   "name": "His: Doji turn",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8685.69,
-   "upDollars": -1314.31,
-   "upPct": -13.1,
-   "realised": -1298.87,
-   "trades": 21,
-   "winPct": 24,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "LAES",
-     "shares": 373,
-     "entryPrice": 2.2,
-     "lastPrice": 2.1586
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-clean-orb",
    "name": "His: Clean opening break",
    "kind": "official",
@@ -2153,6 +2130,29 @@
    "winPct": 39,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-doji-turn",
+   "name": "His: Doji turn",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8660.1,
+   "upDollars": -1339.9,
+   "upPct": -13.4,
+   "realised": -1298.87,
+   "trades": 21,
+   "winPct": 24,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "LAES",
+     "shares": 373,
+     "entryPrice": 2.2,
+     "lastPrice": 2.09
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2209,9 +2209,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8165.19,
-   "upDollars": -1834.81,
-   "upPct": -18.3,
+   "equity": 8164.84,
+   "upDollars": -1835.16,
+   "upPct": -18.4,
    "realised": -1994.08,
    "trades": 51,
    "winPct": 29,
@@ -2227,7 +2227,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.54
+     "lastPrice": 14.53
     },
     {
      "symbol": "AZTA",
@@ -2269,6 +2269,29 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-peek-around-green",
+   "name": "His: Peek around (big green)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8146.21,
+   "upDollars": -1853.79,
+   "upPct": -18.5,
+   "realised": -1866.9,
+   "trades": 43,
+   "winPct": 30,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "LICN",
+     "shares": 437,
+     "entryPrice": 1.83,
+     "lastPrice": 1.86
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-the-stack",
    "name": "His: The Stack (5-min)",
    "kind": "official",
@@ -2280,22 +2303,6 @@
    "realised": -1860.55,
    "trades": 41,
    "winPct": 24,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-peek-around-green",
-   "name": "His: Peek around (big green)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8133.1,
-   "upDollars": -1866.9,
-   "upPct": -18.7,
-   "realised": -1866.9,
-   "trades": 43,
-   "winPct": 30,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -2322,14 +2329,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8006.53,
-   "upDollars": -1993.47,
-   "upPct": -19.9,
+   "equity": 8002.7,
+   "upDollars": -1997.3,
+   "upPct": -20,
    "realised": -1993.47,
    "trades": 39,
    "winPct": 15,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "LAES",
+     "shares": 383,
+     "entryPrice": 2.1,
+     "lastPrice": 2.09
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2349,59 +2363,40 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-stall-bottom",
-   "name": "His: Stall at the bottom",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 7693.1,
-   "upDollars": -2306.9,
-   "upPct": -23.1,
-   "realised": -2221.2,
-   "trades": 28,
-   "winPct": 29,
-   "open": 3,
-   "positions": [
-    {
-     "symbol": "BGL",
-     "shares": 6926,
-     "entryPrice": 0.1122,
-     "lastPrice": 0.1071
-    },
-    {
-     "symbol": "LAES",
-     "shares": 338,
-     "entryPrice": 2.31,
-     "lastPrice": 2.1586
-    },
-    {
-     "symbol": "SNDK",
-     "shares": 8,
-     "entryPrice": 92.25,
-     "lastPrice": 92.35
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-full-bar-9",
    "name": "His: Full bar over the 9 (5-min)",
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7598.83,
-   "upDollars": -2401.17,
-   "upPct": -24,
-   "realised": -2458.77,
-   "trades": 61,
-   "winPct": 30,
+   "equity": 7875.31,
+   "upDollars": -2124.69,
+   "upPct": -21.2,
+   "realised": -2124.69,
+   "trades": 62,
+   "winPct": 31,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-stall-bottom",
+   "name": "His: Stall at the bottom",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7584.68,
+   "upDollars": -2415.32,
+   "upPct": -24.2,
+   "realised": -2414.36,
+   "trades": 30,
+   "winPct": 27,
    "open": 1,
    "positions": [
     {
-     "symbol": "LICN",
-     "shares": 576,
-     "entryPrice": 1.29,
-     "lastPrice": 1.39
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 92.25,
+     "lastPrice": 92.13
     }
    ],
    "lastTrade": null
