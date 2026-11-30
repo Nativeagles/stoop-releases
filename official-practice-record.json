@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796048882652,
+ "asOfAt": 1796049785206,
  "sessionStatus": "in-progress",
- "publishedAt": 1796048882652,
+ "publishedAt": 1796049785206,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -13,31 +13,25 @@
    "kind": "official",
    "startedOn": "2026-10-16",
    "startingCash": 10000,
-   "equity": 10314.83,
-   "upDollars": 314.83,
-   "upPct": 3.1,
-   "realised": -263.72,
-   "trades": 64,
-   "winPct": 30,
-   "open": 3,
+   "equity": 10260.18,
+   "upDollars": 260.18,
+   "upPct": 2.6,
+   "realised": 234.72,
+   "trades": 65,
+   "winPct": 31,
+   "open": 2,
    "positions": [
-    {
-     "symbol": "RWM",
-     "shares": 34,
-     "entryPrice": 14.49,
-     "lastPrice": 31.255000000000003
-    },
     {
      "symbol": "KHC",
      "shares": 20,
      "entryPrice": 25.09,
-     "lastPrice": 25.475
+     "lastPrice": 26.035
     },
     {
      "symbol": "TJX",
      "shares": 3,
      "entryPrice": 139.93,
-     "lastPrice": 140.21
+     "lastPrice": 142.115
     }
    ],
    "lastTrade": null
@@ -48,9 +42,9 @@
    "kind": "official",
    "startedOn": "2026-10-19",
    "startingCash": 10000,
-   "equity": 10242.31,
-   "upDollars": 242.31,
-   "upPct": 2.4,
+   "equity": 10260.81,
+   "upDollars": 260.81,
+   "upPct": 2.6,
    "trades": 23,
    "winPct": 61,
    "open": 1,
@@ -59,36 +53,7 @@
      "symbol": "BOXL (short)",
      "shares": -351,
      "entryPrice": 1.4239516200000002,
-     "lastPrice": 0.7499
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-takeoff",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 10148.42,
-   "upDollars": 148.42,
-   "upPct": 1.5,
-   "realised": 109.71,
-   "trades": 21,
-   "winPct": 57,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "SLN",
-     "shares": 50,
-     "entryPrice": 19.6,
-     "lastPrice": 20.13
-    },
-    {
-     "symbol": "BRZE",
-     "shares": 11,
-     "entryPrice": 45.4,
-     "lastPrice": 46.51
+     "lastPrice": 0.697199
     }
    ],
    "lastTrade": null
@@ -99,96 +64,808 @@
    "kind": "official",
    "startedOn": "2026-10-16",
    "startingCash": 10000,
-   "equity": 10110.17,
-   "upDollars": 110.17,
-   "upPct": 1.1,
-   "realised": -972.61,
-   "trades": 36,
-   "winPct": 17,
-   "open": 10,
+   "equity": 10182.49,
+   "upDollars": 182.49,
+   "upPct": 1.8,
+   "realised": -104.1,
+   "trades": 39,
+   "winPct": 21,
+   "open": 18,
    "positions": [
     {
      "symbol": "WMT",
      "shares": 8,
      "entryPrice": 118.7,
-     "lastPrice": 127.91
+     "lastPrice": 130.695
     },
     {
      "symbol": "O",
      "shares": 16,
      "entryPrice": 56.94,
-     "lastPrice": 58.04
-    },
-    {
-     "symbol": "RWM",
-     "shares": 62,
-     "entryPrice": 14.95,
-     "lastPrice": 31.155
+     "lastPrice": 60.07
     },
     {
      "symbol": "DIS",
      "shares": 7,
      "entryPrice": 122.13,
-     "lastPrice": 118.185
+     "lastPrice": 127.625
     },
     {
      "symbol": "KDP",
      "shares": 14,
      "entryPrice": 34.95,
-     "lastPrice": 34.875
+     "lastPrice": 34.955
     },
     {
      "symbol": "PBR",
      "shares": 30,
      "entryPrice": 16.09,
-     "lastPrice": 16.064999999999998
-    },
-    {
-     "symbol": "ALNY",
-     "shares": 3,
-     "entryPrice": 150,
-     "lastPrice": 145.18
+     "lastPrice": 16.845
     },
     {
      "symbol": "INSM",
      "shares": 3,
      "entryPrice": 143,
-     "lastPrice": 141.72
-    },
-    {
-     "symbol": "SPXU",
-     "shares": 12,
-     "entryPrice": 42.33,
-     "lastPrice": 46.06
+     "lastPrice": 170.565
     },
     {
      "symbol": "PCG",
      "shares": 36,
      "entryPrice": 14.05,
-     "lastPrice": 13.765
+     "lastPrice": 14.434999999999999
+    },
+    {
+     "symbol": "NFLX",
+     "shares": 8,
+     "entryPrice": 60.37,
+     "lastPrice": 60.41
+    },
+    {
+     "symbol": "CSCO",
+     "shares": 5,
+     "entryPrice": 98.39,
+     "lastPrice": 98.39500000000001
+    },
+    {
+     "symbol": "CRDO",
+     "shares": 4,
+     "entryPrice": 122.63,
+     "lastPrice": 122.61
+    },
+    {
+     "symbol": "SO",
+     "shares": 5,
+     "entryPrice": 95.12,
+     "lastPrice": 94.98
+    },
+    {
+     "symbol": "UPS",
+     "shares": 4,
+     "entryPrice": 113.4,
+     "lastPrice": 112.975
+    },
+    {
+     "symbol": "PYPL",
+     "shares": 8,
+     "entryPrice": 58.92,
+     "lastPrice": 58.705
+    },
+    {
+     "symbol": "RBLX",
+     "shares": 8,
+     "entryPrice": 58.78,
+     "lastPrice": 57.935
+    },
+    {
+     "symbol": "ASX",
+     "shares": 16,
+     "entryPrice": 33.65,
+     "lastPrice": 33.56
+    },
+    {
+     "symbol": "PCAR",
+     "shares": 4,
+     "entryPrice": 109.64,
+     "lastPrice": 109.28999999999999
+    },
+    {
+     "symbol": "TSCO",
+     "shares": 12,
+     "entryPrice": 39.36,
+     "lastPrice": 39.254999999999995
+    },
+    {
+     "symbol": "ROIV",
+     "shares": 11,
+     "entryPrice": 43.65,
+     "lastPrice": 43.425
     }
    ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-nine-over-twenty-weekly",
-   "name": "His: Rule 3: 9 over 20 (weekly)",
+   "styleId": "auto-practice-takeoff",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 10142.48,
+   "upDollars": 142.48,
+   "upPct": 1.4,
+   "realised": 109.71,
+   "trades": 21,
+   "winPct": 57,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "SLN",
+     "shares": 50,
+     "entryPrice": 19.6,
+     "lastPrice": 20.01
+    },
+    {
+     "symbol": "BRZE",
+     "shares": 11,
+     "entryPrice": 45.4,
+     "lastPrice": 46.515
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-inside-bar-break-2h",
+   "name": "His: Inside bar break (2-hour)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 10020.48,
-   "upDollars": 20.48,
-   "upPct": 0.2,
+   "equity": 10096.38,
+   "upDollars": 96.38,
+   "upPct": 1,
+   "realised": -34.2,
+   "trades": 1,
+   "winPct": 0,
+   "open": 5,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.09,
+     "lastPrice": 130.84
+    },
+    {
+     "symbol": "KO",
+     "shares": 10,
+     "entryPrice": 97.52,
+     "lastPrice": 96.74000000000001
+    },
+    {
+     "symbol": "PEP",
+     "shares": 6,
+     "entryPrice": 142.81,
+     "lastPrice": 142.82999999999998
+    },
+    {
+     "symbol": "MRK",
+     "shares": 7,
+     "entryPrice": 135.33,
+     "lastPrice": 140.08499999999998
+    },
+    {
+     "symbol": "RKT",
+     "shares": 72,
+     "entryPrice": 13.66,
+     "lastPrice": 15.045
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-inside-bar-break-daily",
+   "name": "His: Inside bar break (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10084.24,
+   "upDollars": 84.24,
+   "upPct": 0.8,
    "realised": 0,
    "trades": 0,
    "winPct": null,
    "open": 1,
    "positions": [
     {
-     "symbol": "SPXU",
+     "symbol": "RKT",
+     "shares": 72,
+     "entryPrice": 13.74,
+     "lastPrice": 14.91
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-inside-bar-break-daily-traj",
+   "name": "His: Inside bar break (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10083.52,
+   "upDollars": 83.52,
+   "upPct": 0.8,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "RKT",
+     "shares": 72,
+     "entryPrice": 13.75,
+     "lastPrice": 14.91
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-five-pivots-daily",
+   "name": "Five Pivots (daily)",
+   "kind": "official",
+   "startedOn": "2026-10-16",
+   "startingCash": 10000,
+   "equity": 10066.69,
+   "upDollars": 66.69,
+   "upPct": 0.7,
+   "realised": -202.03,
+   "trades": 43,
+   "winPct": 30,
+   "open": 9,
+   "positions": [
+    {
+     "symbol": "MDLZ",
+     "shares": 7,
+     "entryPrice": 65.56,
+     "lastPrice": 66.86500000000001
+    },
+    {
+     "symbol": "BOX",
+     "shares": 10,
+     "entryPrice": 43.36,
+     "lastPrice": 45.64
+    },
+    {
+     "symbol": "VNT",
+     "shares": 10,
+     "entryPrice": 43.33,
+     "lastPrice": 45.755
+    },
+    {
+     "symbol": "ALC",
+     "shares": 6,
+     "entryPrice": 73.955,
+     "lastPrice": 77.345
+    },
+    {
+     "symbol": "PPC",
+     "shares": 17,
+     "entryPrice": 28.58,
+     "lastPrice": 28.564999999999998
+    },
+    {
+     "symbol": "CNNE",
+     "shares": 28,
+     "entryPrice": 17.35,
+     "lastPrice": 17.285
+    },
+    {
+     "symbol": "TIGR",
+     "shares": 258,
+     "entryPrice": 3.75,
+     "lastPrice": 4.535
+    },
+    {
+     "symbol": "GLDM",
+     "shares": 7,
+     "entryPrice": 71.62,
+     "lastPrice": 71.53999999999999
+    },
+    {
+     "symbol": "SVM",
+     "shares": 67,
+     "entryPrice": 7.43,
+     "lastPrice": 7.3149999999999995
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-weekly",
+   "name": "His: Rule 1: cross the 9 (weekly)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10036.4,
+   "upDollars": 36.4,
+   "upPct": 0.4,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 3,
+   "positions": [
+    {
+     "symbol": "VZ",
      "shares": 21,
-     "entryPrice": 45.8,
-     "lastPrice": 46.775000000000006
+     "entryPrice": 46.62,
+     "lastPrice": 46.435
+    },
+    {
+     "symbol": "KMB",
+     "shares": 9,
+     "entryPrice": 106.96,
+     "lastPrice": 107.715
+    },
+    {
+     "symbol": "O",
+     "shares": 17,
+     "entryPrice": 58.09,
+     "lastPrice": 60.06
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9-2h",
+   "name": "His: Rule 2: full bar over the 9 (2-hour)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10029.24,
+   "upDollars": 29.24,
+   "upPct": 0.3,
+   "realised": -18.81,
+   "trades": 1,
+   "winPct": 0,
+   "open": 9,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.04,
+     "lastPrice": 130.8
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 47.06,
+     "lastPrice": 46.595
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.6,
+     "lastPrice": 22.869999999999997
+    },
+    {
+     "symbol": "SO",
+     "shares": 10,
+     "entryPrice": 94.21,
+     "lastPrice": 94.96000000000001
+    },
+    {
+     "symbol": "DUK",
+     "shares": 7,
+     "entryPrice": 130.97,
+     "lastPrice": 131.57
+    },
+    {
+     "symbol": "ORLY",
+     "shares": 10,
+     "entryPrice": 94.4,
+     "lastPrice": 95.965
+    },
+    {
+     "symbol": "PEP",
+     "shares": 7,
+     "entryPrice": 142,
+     "lastPrice": 142.97
+    },
+    {
+     "symbol": "COP",
+     "shares": 7,
+     "entryPrice": 137.04,
+     "lastPrice": 139.625
+    },
+    {
+     "symbol": "KDP",
+     "shares": 28,
+     "entryPrice": 35.36,
+     "lastPrice": 34.945
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9-2h-traj",
+   "name": "His: Rule 2: full bar over the 9 (2-hour, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10029.22,
+   "upDollars": 29.22,
+   "upPct": 0.3,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "ORLY",
+     "shares": 10,
+     "entryPrice": 94.47,
+     "lastPrice": 96.09
+    },
+    {
+     "symbol": "TJX",
+     "shares": 7,
+     "entryPrice": 140.07,
+     "lastPrice": 141.93
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-two-hundred-cross-daily",
+   "name": "His: The 200 cross (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10025.41,
+   "upDollars": 25.41,
+   "upPct": 0.3,
+   "realised": 17.64,
+   "trades": 1,
+   "winPct": 100,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "EXC",
+     "shares": 21,
+     "entryPrice": 45.96,
+     "lastPrice": 46.33
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-daily",
+   "name": "His: Rule 1: cross the 9 (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.72,
+   "upDollars": 15.72,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.33,
+     "lastPrice": 130.695
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.69,
+     "lastPrice": 46.65
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-daily-traj",
+   "name": "His: Rule 1: cross the 9 (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10016.61,
+   "upDollars": 16.6,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.67,
+     "lastPrice": 46.455
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.42,
+     "lastPrice": 22.9
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9-daily",
+   "name": "His: Rule 2: full bar over the 9 (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.96,
+   "upDollars": 15.96,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.33,
+     "lastPrice": 130.805
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.69,
+     "lastPrice": 46.625
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-gate-20-daily",
+   "name": "His: Rule 1 + 9-over-20 gate (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.75,
+   "upDollars": 15.75,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.34,
+     "lastPrice": 130.845
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.69,
+     "lastPrice": 46.605000000000004
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-gate-20-daily-traj",
+   "name": "His: Rule 1 + 9-over-20 gate (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10018.96,
+   "upDollars": 18.96,
+   "upPct": 0.2,
+   "realised": 23.79,
+   "trades": 1,
+   "winPct": 100,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.67,
+     "lastPrice": 46.44
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-break-even-daily",
+   "name": "His: Rule 1 + break-even stop (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10016.17,
+   "upDollars": 16.17,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.31,
+     "lastPrice": 130.875
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.7,
+     "lastPrice": 46.614999999999995
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-break-even-daily-traj",
+   "name": "His: Rule 1 + break-even stop (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.19,
+   "upDollars": 15.19,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.66,
+     "lastPrice": 46.43
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.42,
+     "lastPrice": 22.875
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-two-bar-exit-daily",
+   "name": "His: Rule 1 + two-bar exit (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10016.07,
+   "upDollars": 16.07,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.31,
+     "lastPrice": 130.86
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.7,
+     "lastPrice": 46.614999999999995
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-two-bar-exit-daily-traj",
+   "name": "His: Rule 1 + two-bar exit (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.91,
+   "upDollars": 15.91,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.66,
+     "lastPrice": 46.475
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.42,
+     "lastPrice": 22.869999999999997
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-exit-20-daily",
+   "name": "His: In on the 9, out on the 20 (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.37,
+   "upDollars": 15.36,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.32,
+     "lastPrice": 130.83
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.7,
+     "lastPrice": 46.595
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-daily",
+   "name": "His: The 9 when the 50 is not on top (daily)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10015.79,
+   "upDollars": 15.78,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 128.35,
+     "lastPrice": 130.755
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.7,
+     "lastPrice": 46.65
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-daily-traj",
+   "name": "His: The 9 when the 50 is not on top (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10017.83,
+   "upDollars": 17.83,
+   "upPct": 0.2,
+   "realised": 23.4,
+   "trades": 1,
+   "winPct": 100,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.68,
+     "lastPrice": 46.415
     }
    ],
    "lastTrade": null
@@ -207,6 +884,58 @@
    "winPct": 40,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-bravo-weekly",
+   "name": "His: Bravo (weekly)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10011.8,
+   "upDollars": 11.8,
+   "upPct": 0.1,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TJX",
+     "shares": 7,
+     "entryPrice": 140.33,
+     "lastPrice": 142.015
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-exit-20-daily-traj",
+   "name": "His: In on the 9, out on the 20 (daily, trajectory up)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10014.35,
+   "upDollars": 14.35,
+   "upPct": 0.1,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.68,
+     "lastPrice": 46.41
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.42,
+     "lastPrice": 22.875
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -270,64 +999,6 @@
    "winPct": null,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9-daily-traj",
-   "name": "His: Rule 2: full bar over the 9 (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 10001.28,
-   "upDollars": 1.28,
-   "upPct": 0,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.67,
-     "lastPrice": 46.495000000000005
-    },
-    {
-     "symbol": "PSQ",
-     "shares": 33,
-     "entryPrice": 29.81,
-     "lastPrice": 29.96
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9-weekly-traj",
-   "name": "His: Rule 2: full bar over the 9 (weekly, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 10001.18,
-   "upDollars": 1.18,
-   "upPct": 0,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "RWM",
-     "shares": 32,
-     "entryPrice": 31.11,
-     "lastPrice": 31.265
-    },
-    {
-     "symbol": "KDP",
-     "shares": 28,
-     "entryPrice": 34.95,
-     "lastPrice": 34.815
-    }
-   ],
    "lastTrade": null
   },
   {
@@ -427,6 +1098,53 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-the-stack-2h",
+   "name": "His: The Stack (2-hour)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 9995.74,
+   "upDollars": -4.26,
+   "upPct": 0,
+   "realised": -30.52,
+   "trades": 3,
+   "winPct": 0,
+   "open": 5,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.04,
+     "lastPrice": 130.8
+    },
+    {
+     "symbol": "TJX",
+     "shares": 7,
+     "entryPrice": 139.91,
+     "lastPrice": 141.975
+    },
+    {
+     "symbol": "VZ",
+     "shares": 10,
+     "entryPrice": 46.81,
+     "lastPrice": 46.599999999999994
+    },
+    {
+     "symbol": "T",
+     "shares": 22,
+     "entryPrice": 22.57,
+     "lastPrice": 22.875
+    },
+    {
+     "symbol": "DUK",
+     "shares": 3,
+     "entryPrice": 130.88,
+     "lastPrice": 131.505
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-the-stack-daily-traj",
    "name": "His: The Stack (daily, trajectory up)",
    "kind": "official",
@@ -472,6 +1190,35 @@
    "winPct": null,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-gate-20-2h",
+   "name": "His: Rule 1 + 9-over-20 gate (2-hour)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 10002.83,
+   "upDollars": 2.83,
+   "upPct": 0,
+   "realised": -14,
+   "trades": 1,
+   "winPct": 0,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.03,
+     "lastPrice": 130.86
+    },
+    {
+     "symbol": "KHC",
+     "shares": 38,
+     "entryPrice": 25.78,
+     "lastPrice": 26.07
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -603,181 +1350,60 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-cross-9-daily",
-   "name": "His: Rule 1: cross the 9 (daily)",
+   "styleId": "auto-practice-his-full-bar-9-weekly",
+   "name": "His: Rule 2: full bar over the 9 (weekly)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9992.93,
-   "upDollars": -7.07,
+   "equity": 9994.79,
+   "upDollars": -5.21,
    "upPct": -0.1,
    "realised": 0,
    "trades": 0,
    "winPct": null,
-   "open": 2,
+   "open": 7,
    "positions": [
     {
-     "symbol": "WMT",
+     "symbol": "PEP",
      "shares": 7,
-     "entryPrice": 128.33,
-     "lastPrice": 127.995
+     "entryPrice": 140.52,
+     "lastPrice": 142.725
     },
     {
      "symbol": "VZ",
      "shares": 21,
-     "entryPrice": 46.69,
-     "lastPrice": 46.465
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-weekly",
-   "name": "His: Rule 1: cross the 9 (weekly)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9992.53,
-   "upDollars": -7.47,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 3,
-   "positions": [
+     "entryPrice": 46.65,
+     "lastPrice": 46.625
+    },
     {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.62,
-     "lastPrice": 46.474999999999994
+     "symbol": "TJX",
+     "shares": 7,
+     "entryPrice": 140.34,
+     "lastPrice": 142.11
+    },
+    {
+     "symbol": "RWM",
+     "shares": 32,
+     "entryPrice": 31.12,
+     "lastPrice": 29.215
+    },
+    {
+     "symbol": "KDP",
+     "shares": 28,
+     "entryPrice": 34.95,
+     "lastPrice": 34.945
     },
     {
      "symbol": "KMB",
      "shares": 9,
-     "entryPrice": 106.96,
-     "lastPrice": 106.61
+     "entryPrice": 107.03,
+     "lastPrice": 107.715
     },
     {
-     "symbol": "O",
-     "shares": 17,
-     "entryPrice": 58.09,
-     "lastPrice": 58.015
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-daily-traj",
-   "name": "His: Rule 1: cross the 9 (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.04,
-   "upDollars": -8.97,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.67,
-     "lastPrice": 46.504999999999995
-    },
-    {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.42,
-     "lastPrice": 22.295
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9-daily",
-   "name": "His: Rule 2: full bar over the 9 (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9992.79,
-   "upDollars": -7.21,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 128.33,
-     "lastPrice": 127.975
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.69,
-     "lastPrice": 46.465
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-gate-20-daily",
-   "name": "His: Rule 1 + 9-over-20 gate (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9992.86,
-   "upDollars": -7.14,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 128.34,
-     "lastPrice": 127.965
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.69,
-     "lastPrice": 46.474999999999994
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-gate-20-daily-traj",
-   "name": "His: Rule 1 + 9-over-20 gate (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.24,
-   "upDollars": -8.76,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.67,
-     "lastPrice": 46.485
-    },
-    {
-     "symbol": "CMCSA",
-     "shares": 39,
-     "entryPrice": 25.06,
-     "lastPrice": 24.935000000000002
+     "symbol": "MO",
+     "shares": 13,
+     "entryPrice": 75.11,
+     "lastPrice": 76.83500000000001
     }
    ],
    "lastTrade": null
@@ -799,145 +1425,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-cross-9-break-even-daily",
-   "name": "His: Rule 1 + break-even stop (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9992.86,
-   "upDollars": -7.14,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 128.31,
-     "lastPrice": 127.995
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.7,
-     "lastPrice": 46.465
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-break-even-daily-traj",
-   "name": "His: Rule 1 + break-even stop (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.04,
-   "upDollars": -8.97,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.66,
-     "lastPrice": 46.495000000000005
-    },
-    {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.42,
-     "lastPrice": 22.295
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-two-bar-exit-daily",
-   "name": "His: Rule 1 + two-bar exit (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9993.28,
-   "upDollars": -6.72,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 128.31,
-     "lastPrice": 128.025
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.7,
-     "lastPrice": 46.474999999999994
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-two-bar-exit-daily-traj",
-   "name": "His: Rule 1 + two-bar exit (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.24,
-   "upDollars": -8.76,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.66,
-     "lastPrice": 46.504999999999995
-    },
-    {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.42,
-     "lastPrice": 22.295
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-bravo-weekly",
-   "name": "His: Bravo (weekly)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9993.77,
-   "upDollars": -6.23,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TJX",
-     "shares": 7,
-     "entryPrice": 140.33,
-     "lastPrice": 139.44
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-bravo-2h-traj",
    "name": "His: Bravo (2-hour, trajectory up)",
    "kind": "official",
@@ -954,146 +1441,36 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-two-hundred-cross-daily",
-   "name": "His: The 200 cross (daily)",
+   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-2h",
+   "name": "His: The 9 when the 50 is not on top (2-hour)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9988.56,
-   "upDollars": -11.44,
+   "equity": 9993.16,
+   "upDollars": -6.84,
    "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "CCI",
-     "shares": 12,
-     "entryPrice": 82.89,
-     "lastPrice": 82.36500000000001
-    },
-    {
-     "symbol": "EXC",
-     "shares": 21,
-     "entryPrice": 45.96,
-     "lastPrice": 45.715
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-exit-20-daily",
-   "name": "His: In on the 9, out on the 20 (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9993.07,
-   "upDollars": -6.93,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
+   "realised": -15.2,
+   "trades": 2,
+   "winPct": 0,
+   "open": 3,
    "positions": [
     {
      "symbol": "WMT",
      "shares": 7,
-     "entryPrice": 128.32,
-     "lastPrice": 128.005
+     "entryPrice": 130.02,
+     "lastPrice": 130.79000000000002
     },
     {
      "symbol": "VZ",
      "shares": 21,
-     "entryPrice": 46.7,
-     "lastPrice": 46.474999999999994
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-exit-20-daily-traj",
-   "name": "His: In on the 9, out on the 20 (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.06,
-   "upDollars": -8.94,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.68,
-     "lastPrice": 46.495000000000005
+     "entryPrice": 47.07,
+     "lastPrice": 46.635
     },
     {
      "symbol": "T",
      "shares": 44,
-     "entryPrice": 22.42,
-     "lastPrice": 22.305
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-daily",
-   "name": "His: The 9 when the 50 is not on top (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9993,
-   "upDollars": -7,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 128.35,
-     "lastPrice": 127.995
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.7,
-     "lastPrice": 46.485
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-daily-traj",
-   "name": "His: The 9 when the 50 is not on top (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9991.57,
-   "upDollars": -8.43,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.68,
-     "lastPrice": 46.455
-    },
-    {
-     "symbol": "CMCSA",
-     "shares": 39,
-     "entryPrice": 25.07,
-     "lastPrice": 24.975
+     "entryPrice": 22.6,
+     "lastPrice": 22.875
     }
    ],
    "lastTrade": null
@@ -1115,147 +1492,13 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-inside-bar-break-daily",
-   "name": "His: Inside bar break (daily)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9993.16,
-   "upDollars": -6.84,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "RKT",
-     "shares": 72,
-     "entryPrice": 13.74,
-     "lastPrice": 13.645
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-inside-bar-break-daily-traj",
-   "name": "His: Inside bar break (daily, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9992.44,
-   "upDollars": -7.56,
-   "upPct": -0.1,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "RKT",
-     "shares": 72,
-     "entryPrice": 13.75,
-     "lastPrice": 13.645
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9-weekly",
-   "name": "His: Rule 2: full bar over the 9 (weekly)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9982.2,
-   "upDollars": -17.8,
-   "upPct": -0.2,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 7,
-   "positions": [
-    {
-     "symbol": "PEP",
-     "shares": 7,
-     "entryPrice": 140.52,
-     "lastPrice": 140.35000000000002
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 46.65,
-     "lastPrice": 46.465
-    },
-    {
-     "symbol": "TJX",
-     "shares": 7,
-     "entryPrice": 140.34,
-     "lastPrice": 139.79
-    },
-    {
-     "symbol": "RWM",
-     "shares": 32,
-     "entryPrice": 31.12,
-     "lastPrice": 31.225
-    },
-    {
-     "symbol": "KDP",
-     "shares": 28,
-     "entryPrice": 34.95,
-     "lastPrice": 34.765
-    },
-    {
-     "symbol": "KMB",
-     "shares": 9,
-     "entryPrice": 107.03,
-     "lastPrice": 106.52000000000001
-    },
-    {
-     "symbol": "MO",
-     "shares": 13,
-     "entryPrice": 75.11,
-     "lastPrice": 74.92
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9-2h-traj",
-   "name": "His: Rule 2: full bar over the 9 (2-hour, trajectory up)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9976.74,
-   "upDollars": -23.26,
-   "upPct": -0.2,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "ORLY",
-     "shares": 10,
-     "entryPrice": 94.47,
-     "lastPrice": 92.55000305175781
-    },
-    {
-     "symbol": "TJX",
-     "shares": 7,
-     "entryPrice": 140.07,
-     "lastPrice": 139.49
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-two-hundred-cross-2h",
    "name": "His: The 200 cross (2-hour)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9977.7,
-   "upDollars": -22.3,
+   "equity": 9977.17,
+   "upDollars": -22.83,
    "upPct": -0.2,
    "realised": -10.02,
    "trades": 1,
@@ -1266,7 +1509,7 @@
      "symbol": "VZ",
      "shares": 21,
      "entryPrice": 47.04,
-     "lastPrice": 46.45500183105469
+     "lastPrice": 46.43
     }
    ],
    "lastTrade": null
@@ -1285,6 +1528,35 @@
    "winPct": 0,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-exit-20-2h",
+   "name": "His: In on the 9, out on the 20 (2-hour)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 9982.37,
+   "upDollars": -17.63,
+   "upPct": -0.2,
+   "realised": -13.36,
+   "trades": 3,
+   "winPct": 33,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.03,
+     "lastPrice": 130.785
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 47.07,
+     "lastPrice": 46.614999999999995
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -1320,6 +1592,47 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-nine-over-twenty-2h",
+   "name": "His: Rule 3: 9 over 20 (2-hour)",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 9969.93,
+   "upDollars": -30.07,
+   "upPct": -0.3,
+   "realised": -49.3,
+   "trades": 4,
+   "winPct": 0,
+   "open": 4,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 7,
+     "entryPrice": 130.04,
+     "lastPrice": 130.8
+    },
+    {
+     "symbol": "VZ",
+     "shares": 21,
+     "entryPrice": 46.81,
+     "lastPrice": 46.61
+    },
+    {
+     "symbol": "T",
+     "shares": 44,
+     "entryPrice": 22.57,
+     "lastPrice": 22.875
+    },
+    {
+     "symbol": "DUK",
+     "shares": 7,
+     "entryPrice": 130.87,
+     "lastPrice": 131.54000000000002
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-cross-9-break-even-2h-traj",
    "name": "His: Rule 1 + break-even stop (2-hour, trajectory up)",
    "kind": "official",
@@ -1336,30 +1649,60 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-cross-9-gate-20-2h",
-   "name": "His: Rule 1 + 9-over-20 gate (2-hour)",
+   "styleId": "auto-practice-deal-day-pivot-daily",
+   "name": "Deal Day Pivot (daily)",
    "kind": "official",
-   "startedOn": "2026-11-20",
+   "startedOn": "2026-10-26",
    "startingCash": 10000,
-   "equity": 9955.67,
-   "upDollars": -44.33,
+   "equity": 9958.87,
+   "upDollars": -41.13,
    "upPct": -0.4,
-   "realised": -14,
-   "trades": 1,
-   "winPct": 0,
-   "open": 2,
+   "realised": -280.97,
+   "trades": 37,
+   "winPct": 30,
+   "open": 7,
    "positions": [
     {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.03,
-     "lastPrice": 127.94999694824219
+     "symbol": "BOX",
+     "shares": 11,
+     "entryPrice": 43.36,
+     "lastPrice": 45.64
     },
     {
-     "symbol": "KHC",
-     "shares": 38,
-     "entryPrice": 25.78,
-     "lastPrice": 25.365000000000002
+     "symbol": "VNT",
+     "shares": 11,
+     "entryPrice": 43.58,
+     "lastPrice": 45.755
+    },
+    {
+     "symbol": "RDN",
+     "shares": 13,
+     "entryPrice": 36.95,
+     "lastPrice": 36.94
+    },
+    {
+     "symbol": "TIGR",
+     "shares": 255,
+     "entryPrice": 3.79,
+     "lastPrice": 4.535
+    },
+    {
+     "symbol": "GLDM",
+     "shares": 13,
+     "entryPrice": 71.61,
+     "lastPrice": 71.535
+    },
+    {
+     "symbol": "UGL",
+     "shares": 29,
+     "entryPrice": 33.84,
+     "lastPrice": 33.775000000000006
+    },
+    {
+     "symbol": "XERS",
+     "shares": 55,
+     "entryPrice": 17.8,
+     "lastPrice": 17.87
     }
    ],
    "lastTrade": null
@@ -1381,35 +1724,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-cross-9-exit-20-2h",
-   "name": "His: In on the 9, out on the 20 (2-hour)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9959.58,
-   "upDollars": -40.42,
-   "upPct": -0.4,
-   "realised": -13.36,
-   "trades": 3,
-   "winPct": 33,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.03,
-     "lastPrice": 127.94999694824219
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 47.07,
-     "lastPrice": 46.474999999999994
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-cross-9-exit-20-2h-traj",
    "name": "His: In on the 9, out on the 20 (2-hour, trajectory up)",
    "kind": "official",
@@ -1426,189 +1740,42 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-pattern-follow-daily",
-   "name": "Pattern Follow (daily)",
-   "kind": "official",
-   "startedOn": "2026-10-16",
-   "startingCash": 10000,
-   "equity": 9953.91,
-   "upDollars": -46.09,
-   "upPct": -0.5,
-   "realised": -1118.56,
-   "trades": 12,
-   "winPct": 8,
-   "open": 7,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 8,
-     "entryPrice": 118.82,
-     "lastPrice": 127.925
-    },
-    {
-     "symbol": "KO",
-     "shares": 10,
-     "entryPrice": 92.96,
-     "lastPrice": 97.015
-    },
-    {
-     "symbol": "NEE",
-     "shares": 11,
-     "entryPrice": 82.16,
-     "lastPrice": 83.655
-    },
-    {
-     "symbol": "WFC",
-     "shares": 11,
-     "entryPrice": 85.16,
-     "lastPrice": 78.91
-    },
-    {
-     "symbol": "PEP",
-     "shares": 5,
-     "entryPrice": 138.89,
-     "lastPrice": 140.365
-    },
-    {
-     "symbol": "RWM",
-     "shares": 62,
-     "entryPrice": 14.95,
-     "lastPrice": 31.145
-    },
-    {
-     "symbol": "KDP",
-     "shares": 1,
-     "entryPrice": 34.95,
-     "lastPrice": 34.875
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-cross-9-fifty-not-on-top-2h",
-   "name": "His: The 9 when the 50 is not on top (2-hour)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9945.48,
-   "upDollars": -54.52,
-   "upPct": -0.5,
-   "realised": -15.2,
-   "trades": 2,
-   "winPct": 0,
-   "open": 3,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.02,
-     "lastPrice": 127.94999694824219
-    },
-    {
-     "symbol": "VZ",
-     "shares": 21,
-     "entryPrice": 47.07,
-     "lastPrice": 46.485
-    },
-    {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.6,
-     "lastPrice": 22.314999999999998
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-the-stack-2h",
-   "name": "His: The Stack (2-hour)",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 9937.06,
-   "upDollars": -62.94,
-   "upPct": -0.6,
-   "realised": -30.52,
-   "trades": 3,
-   "winPct": 0,
-   "open": 5,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.04,
-     "lastPrice": 127.94999694824219
-    },
-    {
-     "symbol": "TJX",
-     "shares": 7,
-     "entryPrice": 139.91,
-     "lastPrice": 139.3699951171875
-    },
-    {
-     "symbol": "VZ",
-     "shares": 10,
-     "entryPrice": 46.81,
-     "lastPrice": 46.45500183105469
-    },
-    {
-     "symbol": "T",
-     "shares": 22,
-     "entryPrice": 22.57,
-     "lastPrice": 22.274999618530273
-    },
-    {
-     "symbol": "DUK",
-     "shares": 3,
-     "entryPrice": 130.88,
-     "lastPrice": 129.55499267578125
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-five-steps-daily",
    "name": "Five Steps (daily)",
    "kind": "official",
    "startedOn": "2026-10-16",
    "startingCash": 10000,
-   "equity": 9927.18,
-   "upDollars": -72.82,
-   "upPct": -0.7,
-   "realised": -115.26,
-   "trades": 27,
-   "winPct": 33,
-   "open": 5,
+   "equity": 9953.24,
+   "upDollars": -46.76,
+   "upPct": -0.5,
+   "realised": -73.98,
+   "trades": 28,
+   "winPct": 36,
+   "open": 4,
    "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 4,
-     "entryPrice": 121.53,
-     "lastPrice": 127.89
-    },
     {
      "symbol": "PEP",
      "shares": 3,
      "entryPrice": 140.27,
-     "lastPrice": 140.37
+     "lastPrice": 142.66000000000003
     },
     {
      "symbol": "CL",
      "shares": 5,
      "entryPrice": 98.9,
-     "lastPrice": 98.67
+     "lastPrice": 99.18
     },
     {
      "symbol": "DIS",
      "shares": 8,
      "entryPrice": 122.69,
-     "lastPrice": 118.185
+     "lastPrice": 127.635
     },
     {
      "symbol": "PSQ",
      "shares": 34,
      "entryPrice": 28.31,
-     "lastPrice": 29.895
+     "lastPrice": 27.695
     }
    ],
    "lastTrade": null
@@ -1619,9 +1786,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9930.78,
-   "upDollars": -69.22,
-   "upPct": -0.7,
+   "equity": 9954.9,
+   "upDollars": -45.1,
+   "upPct": -0.5,
    "realised": -40.9,
    "trades": 4,
    "winPct": 0,
@@ -1631,13 +1798,13 @@
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 130.06,
-     "lastPrice": 127.94999694824219
+     "lastPrice": 130.765
     },
     {
      "symbol": "VZ",
      "shares": 21,
      "entryPrice": 47.08,
-     "lastPrice": 46.435
+     "lastPrice": 46.644999999999996
     }
    ],
    "lastTrade": null
@@ -1648,9 +1815,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9930.26,
-   "upDollars": -69.74,
-   "upPct": -0.7,
+   "equity": 9953.96,
+   "upDollars": -46.04,
+   "upPct": -0.5,
    "realised": -41.84,
    "trades": 4,
    "winPct": 0,
@@ -1660,101 +1827,71 @@
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 130.03,
-     "lastPrice": 127.94999694824219
+     "lastPrice": 130.825
     },
     {
      "symbol": "VZ",
      "shares": 21,
      "entryPrice": 47.08,
-     "lastPrice": 46.445
+     "lastPrice": 46.614999999999995
     }
    ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-inside-bar-break-2h",
-   "name": "His: Inside bar break (2-hour)",
+   "styleId": "auto-practice-his-full-bar-9-weekly-traj",
+   "name": "His: Rule 2: full bar over the 9 (weekly, trajectory up)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9924.3,
-   "upDollars": -75.7,
-   "upPct": -0.8,
-   "realised": -34.2,
-   "trades": 1,
-   "winPct": 0,
-   "open": 5,
+   "equity": 9940.64,
+   "upDollars": -59.36,
+   "upPct": -0.6,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
    "positions": [
     {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.09,
-     "lastPrice": 127.94999694824219
+     "symbol": "RWM",
+     "shares": 32,
+     "entryPrice": 31.11,
+     "lastPrice": 29.255000000000003
     },
     {
-     "symbol": "KO",
-     "shares": 10,
-     "entryPrice": 97.52,
-     "lastPrice": 96.935
-    },
-    {
-     "symbol": "PEP",
-     "shares": 6,
-     "entryPrice": 142.81,
-     "lastPrice": 140.5
-    },
-    {
-     "symbol": "MRK",
-     "shares": 7,
-     "entryPrice": 135.33,
-     "lastPrice": 133.38
-    },
-    {
-     "symbol": "RKT",
-     "shares": 72,
-     "entryPrice": 13.66,
-     "lastPrice": 13.754999999999999
+     "symbol": "KDP",
+     "shares": 28,
+     "entryPrice": 34.95,
+     "lastPrice": 34.95
     }
    ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-nine-over-twenty-2h",
-   "name": "His: Rule 3: 9 over 20 (2-hour)",
+   "styleId": "auto-practice-his-full-bar-9-daily-traj",
+   "name": "His: Rule 2: full bar over the 9 (daily, trajectory up)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9906.43,
-   "upDollars": -93.57,
-   "upPct": -0.9,
-   "realised": -49.3,
-   "trades": 4,
-   "winPct": 0,
-   "open": 4,
+   "equity": 9925.38,
+   "upDollars": -74.62,
+   "upPct": -0.7,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 2,
    "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.04,
-     "lastPrice": 127.94999694824219
-    },
     {
      "symbol": "VZ",
      "shares": 21,
-     "entryPrice": 46.81,
-     "lastPrice": 46.45500183105469
+     "entryPrice": 46.67,
+     "lastPrice": 46.44
     },
     {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.57,
-     "lastPrice": 22.274999618530273
-    },
-    {
-     "symbol": "DUK",
-     "shares": 7,
-     "entryPrice": 130.87,
-     "lastPrice": 129.55499267578125
+     "symbol": "PSQ",
+     "shares": 33,
+     "entryPrice": 29.81,
+     "lastPrice": 27.695
     }
    ],
    "lastTrade": null
@@ -1765,9 +1902,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9894.36,
-   "upDollars": -105.64,
-   "upPct": -1.1,
+   "equity": 9918.33,
+   "upDollars": -81.67,
+   "upPct": -0.8,
    "realised": -70.56,
    "trades": 3,
    "winPct": 0,
@@ -1777,19 +1914,96 @@
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 130.03,
-     "lastPrice": 127.94999694824219
+     "lastPrice": 130.91
     },
     {
      "symbol": "KO",
      "shares": 10,
      "entryPrice": 97.49,
-     "lastPrice": 96.75
+     "lastPrice": 96.75999999999999
     },
     {
      "symbol": "VZ",
      "shares": 21,
      "entryPrice": 47.08,
-     "lastPrice": 46.45500183105469
+     "lastPrice": 46.605000000000004
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-pattern-follow-daily",
+   "name": "Pattern Follow (daily)",
+   "kind": "official",
+   "startedOn": "2026-10-16",
+   "startingCash": 10000,
+   "equity": 9912.36,
+   "upDollars": -87.64,
+   "upPct": -0.9,
+   "realised": -1153.87,
+   "trades": 13,
+   "winPct": 8,
+   "open": 10,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 8,
+     "entryPrice": 118.82,
+     "lastPrice": 130.735
+    },
+    {
+     "symbol": "KO",
+     "shares": 10,
+     "entryPrice": 92.96,
+     "lastPrice": 96.86
+    },
+    {
+     "symbol": "NEE",
+     "shares": 11,
+     "entryPrice": 82.16,
+     "lastPrice": 84.83000000000001
+    },
+    {
+     "symbol": "PEP",
+     "shares": 5,
+     "entryPrice": 138.89,
+     "lastPrice": 143.01999999999998
+    },
+    {
+     "symbol": "RWM",
+     "shares": 62,
+     "entryPrice": 14.95,
+     "lastPrice": 29.205
+    },
+    {
+     "symbol": "KDP",
+     "shares": 1,
+     "entryPrice": 34.95,
+     "lastPrice": 34.975
+    },
+    {
+     "symbol": "NFLX",
+     "shares": 16,
+     "entryPrice": 60.45,
+     "lastPrice": 60.435
+    },
+    {
+     "symbol": "CSCO",
+     "shares": 10,
+     "entryPrice": 98.29,
+     "lastPrice": 98.39
+    },
+    {
+     "symbol": "DIS",
+     "shares": 7,
+     "entryPrice": 127.84,
+     "lastPrice": 127.625
+    },
+    {
+     "symbol": "CRDO",
+     "shares": 8,
+     "entryPrice": 122.76,
+     "lastPrice": 122.61
     }
    ],
    "lastTrade": null
@@ -1800,9 +2014,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9882.83,
-   "upDollars": -117.17,
-   "upPct": -1.2,
+   "equity": 9905.96,
+   "upDollars": -94.04,
+   "upPct": -0.9,
    "realised": -98.52,
    "trades": 8,
    "winPct": 0,
@@ -1812,202 +2026,36 @@
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 129.52,
-     "lastPrice": 127.94999694824219
+     "lastPrice": 130.85000000000002
     },
     {
      "symbol": "VZ",
      "shares": 21,
      "entryPrice": 46.82,
-     "lastPrice": 46.45500183105469
+     "lastPrice": 46.59
     }
    ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-full-bar-9-2h",
-   "name": "His: Rule 2: full bar over the 9 (2-hour)",
+   "styleId": "auto-practice-his-nine-over-twenty-weekly",
+   "name": "His: Rule 3: 9 over 20 (weekly)",
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9864.07,
-   "upDollars": -135.93,
-   "upPct": -1.4,
-   "realised": -18.81,
-   "trades": 1,
-   "winPct": 0,
-   "open": 9,
+   "equity": 9844.08,
+   "upDollars": -155.92,
+   "upPct": -1.6,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 1,
    "positions": [
     {
-     "symbol": "WMT",
-     "shares": 7,
-     "entryPrice": 130.04,
-     "lastPrice": 127.94999694824219
-    },
-    {
-     "symbol": "VZ",
+     "symbol": "SPXU",
      "shares": 21,
-     "entryPrice": 47.06,
-     "lastPrice": 46.45500183105469
-    },
-    {
-     "symbol": "T",
-     "shares": 44,
-     "entryPrice": 22.6,
-     "lastPrice": 22.274999618530273
-    },
-    {
-     "symbol": "SO",
-     "shares": 10,
-     "entryPrice": 94.21,
-     "lastPrice": 93.0199966430664
-    },
-    {
-     "symbol": "DUK",
-     "shares": 7,
-     "entryPrice": 130.97,
-     "lastPrice": 129.55499267578125
-    },
-    {
-     "symbol": "ORLY",
-     "shares": 10,
-     "entryPrice": 94.4,
-     "lastPrice": 92.55000305175781
-    },
-    {
-     "symbol": "PEP",
-     "shares": 7,
-     "entryPrice": 142,
-     "lastPrice": 140.3249969482422
-    },
-    {
-     "symbol": "COP",
-     "shares": 7,
-     "entryPrice": 137.04,
-     "lastPrice": 135.87
-    },
-    {
-     "symbol": "KDP",
-     "shares": 28,
-     "entryPrice": 35.36,
-     "lastPrice": 34.815
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-five-pivots-daily",
-   "name": "Five Pivots (daily)",
-   "kind": "official",
-   "startedOn": "2026-10-16",
-   "startingCash": 10000,
-   "equity": 9769.19,
-   "upDollars": -230.81,
-   "upPct": -2.3,
-   "realised": -202.03,
-   "trades": 43,
-   "winPct": 30,
-   "open": 7,
-   "positions": [
-    {
-     "symbol": "MDLZ",
-     "shares": 7,
-     "entryPrice": 65.56,
-     "lastPrice": 66.275
-    },
-    {
-     "symbol": "BOX",
-     "shares": 10,
-     "entryPrice": 43.36,
-     "lastPrice": 43.894999999999996
-    },
-    {
-     "symbol": "VNT",
-     "shares": 10,
-     "entryPrice": 43.33,
-     "lastPrice": 42.725
-    },
-    {
-     "symbol": "ALC",
-     "shares": 6,
-     "entryPrice": 73.955,
-     "lastPrice": 74.235
-    },
-    {
-     "symbol": "PPC",
-     "shares": 17,
-     "entryPrice": 28.58,
-     "lastPrice": 28.64
-    },
-    {
-     "symbol": "CNNE",
-     "shares": 28,
-     "entryPrice": 17.35,
-     "lastPrice": 16.855
-    },
-    {
-     "symbol": "TIGR",
-     "shares": 258,
-     "entryPrice": 3.75,
-     "lastPrice": 3.665
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-deal-day-pivot-daily",
-   "name": "Deal Day Pivot (daily)",
-   "kind": "official",
-   "startedOn": "2026-10-26",
-   "startingCash": 10000,
-   "equity": 9583.16,
-   "upDollars": -416.84,
-   "upPct": -4.2,
-   "realised": -402.08,
-   "trades": 34,
-   "winPct": 24,
-   "open": 7,
-   "positions": [
-    {
-     "symbol": "ADC",
-     "shares": 7,
-     "entryPrice": 67.2,
-     "lastPrice": 71.015
-    },
-    {
-     "symbol": "LTH",
-     "shares": 11,
-     "entryPrice": 44.87,
-     "lastPrice": 46.31
-    },
-    {
-     "symbol": "BOX",
-     "shares": 11,
-     "entryPrice": 43.36,
-     "lastPrice": 43.894999999999996
-    },
-    {
-     "symbol": "VNT",
-     "shares": 11,
-     "entryPrice": 43.58,
-     "lastPrice": 42.725
-    },
-    {
-     "symbol": "RDN",
-     "shares": 13,
-     "entryPrice": 36.95,
-     "lastPrice": 36.815
-    },
-    {
-     "symbol": "RYTM",
-     "shares": 8,
-     "entryPrice": 115.07,
-     "lastPrice": 112.55000000000001
-    },
-    {
-     "symbol": "TIGR",
-     "shares": 255,
-     "entryPrice": 3.79,
-     "lastPrice": 3.665
+     "entryPrice": 45.8,
+     "lastPrice": 38.375
     }
    ],
    "lastTrade": null
@@ -2018,14 +2066,21 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9526.69,
-   "upDollars": -473.31,
-   "upPct": -4.7,
-   "realised": -473.31,
-   "trades": 14,
-   "winPct": 14,
-   "open": 0,
-   "positions": [],
+   "equity": 9524.95,
+   "upDollars": -475.05,
+   "upPct": -4.8,
+   "realised": -475.05,
+   "trades": 16,
+   "winPct": 19,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "DOGZ",
+     "shares": 2303,
+     "entryPrice": 0.42,
+     "lastPrice": 0.42
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2050,14 +2105,75 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9097.57,
-   "upDollars": -902.43,
+   "equity": 9101.23,
+   "upDollars": -898.77,
    "upPct": -9,
    "realised": -902.43,
    "trades": 749,
    "winPct": 42,
-   "open": 0,
-   "positions": [],
+   "open": 10,
+   "positions": [
+    {
+     "symbol": "SPCX",
+     "shares": 6,
+     "entryPrice": 135.73,
+     "lastPrice": 135.0447
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 93.52,
+     "lastPrice": 94.25
+    },
+    {
+     "symbol": "MRVL",
+     "shares": 6,
+     "entryPrice": 146.21,
+     "lastPrice": 145.47
+    },
+    {
+     "symbol": "ORCL",
+     "shares": 8,
+     "entryPrice": 110.36,
+     "lastPrice": 109.92
+    },
+    {
+     "symbol": "NBIS",
+     "shares": 9,
+     "entryPrice": 94.5,
+     "lastPrice": 94.46
+    },
+    {
+     "symbol": "CRWV",
+     "shares": 19,
+     "entryPrice": 45.86,
+     "lastPrice": 46.875
+    },
+    {
+     "symbol": "WMT",
+     "shares": 6,
+     "entryPrice": 130.46,
+     "lastPrice": 130.76
+    },
+    {
+     "symbol": "NFLX",
+     "shares": 15,
+     "entryPrice": 60.27,
+     "lastPrice": 60.255
+    },
+    {
+     "symbol": "CSCO",
+     "shares": 9,
+     "entryPrice": 98.36,
+     "lastPrice": 97.88
+    },
+    {
+     "symbol": "KLAC",
+     "shares": 6,
+     "entryPrice": 146.39,
+     "lastPrice": 145.22
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2066,9 +2182,9 @@
    "kind": "official",
    "startedOn": "2026-10-14",
    "startingCash": 10000,
-   "equity": 9104.8,
-   "upDollars": -895.2,
-   "upPct": -9,
+   "equity": 9059.64,
+   "upDollars": -940.36,
+   "upPct": -9.4,
    "trades": 53,
    "winPct": 58,
    "open": 1,
@@ -2077,7 +2193,7 @@
      "symbol": "BGLC (short)",
      "shares": -550,
      "entryPrice": 1.63175968,
-     "lastPrice": 1.3979
+     "lastPrice": 1.48
     }
    ],
    "lastTrade": null
@@ -2174,8 +2290,45 @@
    "realised": -1377.18,
    "trades": 46,
    "winPct": 43,
-   "open": 0,
-   "positions": [],
+   "open": 6,
+   "positions": [
+    {
+     "symbol": "AKAN",
+     "shares": 220,
+     "entryPrice": 4.53,
+     "lastPrice": 4.53
+    },
+    {
+     "symbol": "LIFE",
+     "shares": 31,
+     "entryPrice": 31.68,
+     "lastPrice": 31.68
+    },
+    {
+     "symbol": "LFST",
+     "shares": 71,
+     "entryPrice": 14,
+     "lastPrice": 14
+    },
+    {
+     "symbol": "SHOP",
+     "shares": 7,
+     "entryPrice": 135.12,
+     "lastPrice": 135.12
+    },
+    {
+     "symbol": "EXK",
+     "shares": 150,
+     "entryPrice": 6.64,
+     "lastPrice": 6.64
+    },
+    {
+     "symbol": "SVM",
+     "shares": 137,
+     "entryPrice": 7.28,
+     "lastPrice": 7.28
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2184,37 +2337,43 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8563.69,
-   "upDollars": -1436.31,
-   "upPct": -14.4,
+   "equity": 8599.02,
+   "upDollars": -1400.98,
+   "upPct": -14,
    "realised": -1399.58,
    "trades": 22,
    "winPct": 23,
-   "open": 4,
+   "open": 5,
    "positions": [
     {
      "symbol": "SNDK",
      "shares": 9,
      "entryPrice": 90.87,
-     "lastPrice": 90.39
+     "lastPrice": 93.57
     },
     {
      "symbol": "MNDR",
      "shares": 671,
      "entryPrice": 1.28,
-     "lastPrice": 1.1897
+     "lastPrice": 1.2701
     },
     {
      "symbol": "LIND",
      "shares": 21,
      "entryPrice": 40.32,
-     "lastPrice": 40.32
+     "lastPrice": 40.33
     },
     {
      "symbol": "LAES",
      "shares": 472,
      "entryPrice": 1.82,
-     "lastPrice": 1.8797
+     "lastPrice": 1.84
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 522,
+     "entryPrice": 1.69,
+     "lastPrice": 1.635
     }
    ],
    "lastTrade": null
@@ -2225,153 +2384,25 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8383.55,
-   "upDollars": -1616.45,
-   "upPct": -16.2,
+   "equity": 8320.91,
+   "upDollars": -1679.09,
+   "upPct": -16.8,
    "realised": -1616.45,
    "trades": 16,
    "winPct": 13,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thirty-break",
-   "name": "His: 30 MA break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8144.38,
-   "upDollars": -1855.62,
-   "upPct": -18.6,
-   "realised": -2011.84,
-   "trades": 63,
-   "winPct": 16,
-   "open": 5,
+   "open": 2,
    "positions": [
-    {
-     "symbol": "SEER",
-     "shares": 473,
-     "entryPrice": 1.7,
-     "lastPrice": 1.82
-    },
     {
      "symbol": "DDC",
-     "shares": 917,
-     "entryPrice": 0.8294,
-     "lastPrice": 0.9684
+     "shares": 783,
+     "entryPrice": 1.1,
+     "lastPrice": 1.02
     },
     {
-     "symbol": "LICN",
-     "shares": 574,
-     "entryPrice": 1.42,
-     "lastPrice": 1.3712
-    },
-    {
-     "symbol": "LAES",
-     "shares": 427,
-     "entryPrice": 1.87,
-     "lastPrice": 1.87
-    },
-    {
-     "symbol": "LGHL",
-     "shares": 788,
-     "entryPrice": 1.01,
-     "lastPrice": 1.01
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-peek-around-green",
-   "name": "His: Peek around (big green)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8005.65,
-   "upDollars": -1994.35,
-   "upPct": -19.9,
-   "realised": -1990.14,
-   "trades": 51,
-   "winPct": 29,
-   "open": 5,
-   "positions": [
-    {
-     "symbol": "SEER",
-     "shares": 450,
-     "entryPrice": 1.79,
-     "lastPrice": 1.82
-    },
-    {
-     "symbol": "TARA",
-     "shares": 253,
-     "entryPrice": 3.235,
-     "lastPrice": 3.27
-    },
-    {
-     "symbol": "LAES",
-     "shares": 439,
-     "entryPrice": 1.83,
-     "lastPrice": 1.8399
-    },
-    {
-     "symbol": "INLF",
-     "shares": 283,
-     "entryPrice": 2.84,
-     "lastPrice": 2.78
-    },
-    {
-     "symbol": "HCAI",
-     "shares": 199,
-     "entryPrice": 4.03,
-     "lastPrice": 3.96
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-the-stack",
-   "name": "His: The Stack (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8008.31,
-   "upDollars": -1991.69,
-   "upPct": -19.9,
-   "realised": -2048.73,
-   "trades": 45,
-   "winPct": 22,
-   "open": 5,
-   "positions": [
-    {
-     "symbol": "SEER",
-     "shares": 480,
-     "entryPrice": 1.69,
-     "lastPrice": 1.82
-    },
-    {
-     "symbol": "PMVP",
-     "shares": 582,
-     "entryPrice": 1.33,
-     "lastPrice": 1.2332
-    },
-    {
-     "symbol": "RMSG",
-     "shares": 3491,
-     "entryPrice": 0.2262,
-     "lastPrice": 0.2114
-    },
-    {
-     "symbol": "DDC",
-     "shares": 923,
-     "entryPrice": 0.8499,
-     "lastPrice": 0.9684
-    },
-    {
-     "symbol": "VESI",
-     "shares": 673,
-     "entryPrice": 1.18,
-     "lastPrice": 1.17
+     "symbol": "APUS",
+     "shares": 206,
+     "entryPrice": 4.09,
+     "lastPrice": 4.09
     }
    ],
    "lastTrade": null
@@ -2382,102 +2413,214 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7940.26,
-   "upDollars": -2059.74,
-   "upPct": -20.6,
+   "equity": 8088.39,
+   "upDollars": -1911.61,
+   "upPct": -19.1,
    "realised": -2263.6,
    "trades": 53,
    "winPct": 28,
-   "open": 7,
+   "open": 10,
    "positions": [
     {
      "symbol": "LINC",
      "shares": 24,
      "entryPrice": 21.32,
-     "lastPrice": 22.1645
+     "lastPrice": 22.295
     },
     {
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.45
+     "lastPrice": 14.62
     },
     {
      "symbol": "AZTA",
      "shares": 10,
      "entryPrice": 48,
-     "lastPrice": 49.5
+     "lastPrice": 48.935
     },
     {
      "symbol": "HAWK",
      "shares": 52,
      "entryPrice": 17.62,
-     "lastPrice": 18.5
+     "lastPrice": 18.57
     },
     {
      "symbol": "ACM",
      "shares": 11,
      "entryPrice": 80.48,
-     "lastPrice": 83.24
+     "lastPrice": 83.53
     },
     {
      "symbol": "TROO",
      "shares": 543,
      "entryPrice": 1.51,
-     "lastPrice": 1.5
+     "lastPrice": 1.59
     },
     {
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 23.51
+     "lastPrice": 23.96
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 522,
+     "entryPrice": 1.54,
+     "lastPrice": 1.635
+    },
+    {
+     "symbol": "BRAI",
+     "shares": 406,
+     "entryPrice": 2.02,
+     "lastPrice": 2.025
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 39,
+     "entryPrice": 20.8,
+     "lastPrice": 21.32
     }
    ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-nine-over-twenty",
-   "name": "His: 9 over 20 (5-min)",
+   "styleId": "auto-practice-his-thirty-break",
+   "name": "His: 30 MA break (5-min)",
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7737.1,
-   "upDollars": -2262.9,
-   "upPct": -22.6,
-   "realised": -2329.61,
-   "trades": 33,
-   "winPct": 21,
-   "open": 5,
+   "equity": 8069.88,
+   "upDollars": -1930.12,
+   "upPct": -19.3,
+   "realised": -2024.59,
+   "trades": 70,
+   "winPct": 19,
+   "open": 7,
    "positions": [
     {
      "symbol": "SEER",
-     "shares": 467,
+     "shares": 473,
      "entryPrice": 1.7,
-     "lastPrice": 1.82
+     "lastPrice": 1.8891
     },
     {
-     "symbol": "PMVP",
-     "shares": 578,
-     "entryPrice": 1.3,
-     "lastPrice": 1.2332
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 91.52,
+     "lastPrice": 94.045
     },
     {
-     "symbol": "RMSG",
-     "shares": 3373,
-     "entryPrice": 0.2262,
-     "lastPrice": 0.2114
+     "symbol": "SHAZ",
+     "shares": 39,
+     "entryPrice": 20.84,
+     "lastPrice": 21.32
     },
     {
-     "symbol": "DDC",
-     "shares": 892,
-     "entryPrice": 0.8499,
-     "lastPrice": 0.9684
+     "symbol": "BTQ",
+     "shares": 502,
+     "entryPrice": 1.69,
+     "lastPrice": 1.635
     },
     {
-     "symbol": "VESI",
-     "shares": 650,
-     "entryPrice": 1.18,
-     "lastPrice": 1.17
+     "symbol": "MNDR",
+     "shares": 635,
+     "entryPrice": 1.28,
+     "lastPrice": 1.2701
+    },
+    {
+     "symbol": "BGL",
+     "shares": 7451,
+     "entryPrice": 0.0909,
+     "lastPrice": 0.0909
+    },
+    {
+     "symbol": "LICN",
+     "shares": 484,
+     "entryPrice": 1.4,
+     "lastPrice": 1.4
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-peek-around-green",
+   "name": "His: Peek around (big green)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7774.63,
+   "upDollars": -2225.37,
+   "upPct": -22.3,
+   "realised": -2316.09,
+   "trades": 55,
+   "winPct": 27,
+   "open": 4,
+   "positions": [
+    {
+     "symbol": "SEER",
+     "shares": 450,
+     "entryPrice": 1.79,
+     "lastPrice": 1.8891
+    },
+    {
+     "symbol": "BRAI",
+     "shares": 419,
+     "entryPrice": 1.89,
+     "lastPrice": 2.025
+    },
+    {
+     "symbol": "WFF",
+     "shares": 600,
+     "entryPrice": 1.29,
+     "lastPrice": 1.28
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 37,
+     "entryPrice": 21.44,
+     "lastPrice": 21.32
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-the-stack",
+   "name": "His: The Stack (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7768.35,
+   "upDollars": -2231.65,
+   "upPct": -22.3,
+   "realised": -2258.37,
+   "trades": 49,
+   "winPct": 22,
+   "open": 4,
+   "positions": [
+    {
+     "symbol": "SEER",
+     "shares": 480,
+     "entryPrice": 1.69,
+     "lastPrice": 1.8891
+    },
+    {
+     "symbol": "INTZ",
+     "shares": 2757,
+     "entryPrice": 0.3066,
+     "lastPrice": 0.2975
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 472,
+     "entryPrice": 1.68,
+     "lastPrice": 1.635
+    },
+    {
+     "symbol": "DOGZ",
+     "shares": 1876,
+     "entryPrice": 0.432,
+     "lastPrice": 0.42
     }
    ],
    "lastTrade": null
@@ -2488,31 +2631,49 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7621.47,
-   "upDollars": -2378.53,
-   "upPct": -23.8,
-   "realised": -2441.51,
-   "trades": 50,
-   "winPct": 12,
-   "open": 3,
+   "equity": 7580.39,
+   "upDollars": -2419.61,
+   "upPct": -24.2,
+   "realised": -2485.79,
+   "trades": 52,
+   "winPct": 13,
+   "open": 6,
    "positions": [
     {
      "symbol": "SEER",
      "shares": 468,
      "entryPrice": 1.7,
-     "lastPrice": 1.82
+     "lastPrice": 1.8891
     },
     {
-     "symbol": "VESI",
-     "shares": 656,
-     "entryPrice": 1.16,
-     "lastPrice": 1.17
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 90.55,
+     "lastPrice": 94.045
     },
     {
-     "symbol": "DDC",
-     "shares": 865,
-     "entryPrice": 0.8343,
-     "lastPrice": 0.8346
+     "symbol": "ARQQ",
+     "shares": 48,
+     "entryPrice": 16.5,
+     "lastPrice": 15.75
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 37,
+     "entryPrice": 21,
+     "lastPrice": 21.32
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 476,
+     "entryPrice": 1.69,
+     "lastPrice": 1.635
+    },
+    {
+     "symbol": "MNDR",
+     "shares": 599,
+     "entryPrice": 1.27,
+     "lastPrice": 1.2701
     }
    ],
    "lastTrade": null
@@ -2538,73 +2699,120 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7461.52,
-   "upDollars": -2538.48,
-   "upPct": -25.4,
-   "realised": -2509.61,
-   "trades": 33,
-   "winPct": 27,
+   "equity": 7499.69,
+   "upDollars": -2500.31,
+   "upPct": -25,
+   "realised": -2456.91,
+   "trades": 34,
+   "winPct": 29,
    "open": 10,
    "positions": [
     {
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 92.25,
-     "lastPrice": 90.4
+     "lastPrice": 93.57
     },
     {
      "symbol": "MNDR",
      "shares": 602,
      "entryPrice": 1.25,
-     "lastPrice": 1.1897
+     "lastPrice": 1.2701
     },
     {
      "symbol": "DOGZ",
      "shares": 1870,
      "entryPrice": 0.405,
-     "lastPrice": 0.4089
+     "lastPrice": 0.42
     },
     {
      "symbol": "LAES",
      "shares": 415,
      "entryPrice": 1.83,
-     "lastPrice": 1.8797
+     "lastPrice": 1.84
     },
     {
      "symbol": "SGRX",
      "shares": 286,
      "entryPrice": 2.62,
-     "lastPrice": 2.4903
+     "lastPrice": 2.44
     },
     {
      "symbol": "LICN",
      "shares": 522,
      "entryPrice": 1.42,
-     "lastPrice": 1.4112
+     "lastPrice": 1.395
     },
     {
      "symbol": "SEER",
      "shares": 411,
      "entryPrice": 1.82,
-     "lastPrice": 1.8201
+     "lastPrice": 1.8891
     },
     {
      "symbol": "TARA",
      "shares": 230,
      "entryPrice": 3.235,
-     "lastPrice": 3.28
-    },
-    {
-     "symbol": "AEHL",
-     "shares": 31,
-     "entryPrice": 20.29,
-     "lastPrice": 21.29
+     "lastPrice": 3.0212
     },
     {
      "symbol": "SMMT",
      "shares": 11,
      "entryPrice": 17.76,
-     "lastPrice": 17.27
+     "lastPrice": 17.4
+    },
+    {
+     "symbol": "VESI",
+     "shares": 600,
+     "entryPrice": 1.14,
+     "lastPrice": 1.125
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-nine-over-twenty",
+   "name": "His: 9 over 20 (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7447.67,
+   "upDollars": -2552.33,
+   "upPct": -25.5,
+   "realised": -2534.34,
+   "trades": 37,
+   "winPct": 22,
+   "open": 5,
+   "positions": [
+    {
+     "symbol": "SEER",
+     "shares": 467,
+     "entryPrice": 1.7,
+     "lastPrice": 1.8891
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 461,
+     "entryPrice": 1.72,
+     "lastPrice": 1.635
+    },
+    {
+     "symbol": "ARQQ",
+     "shares": 46,
+     "entryPrice": 16.66,
+     "lastPrice": 15.75
+    },
+    {
+     "symbol": "INTZ",
+     "shares": 2653,
+     "entryPrice": 0.3066,
+     "lastPrice": 0.2975
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 37,
+     "entryPrice": 21.35,
+     "lastPrice": 21.32
     }
    ],
    "lastTrade": null
@@ -2647,49 +2855,73 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6742.73,
-   "upDollars": -3257.27,
-   "upPct": -32.6,
-   "realised": -3413.24,
-   "trades": 82,
+   "equity": 6572.68,
+   "upDollars": -3427.32,
+   "upPct": -34.3,
+   "realised": -3482.57,
+   "trades": 86,
    "winPct": 24,
-   "open": 6,
+   "open": 10,
    "positions": [
     {
      "symbol": "SEER",
      "shares": 441,
      "entryPrice": 1.69,
-     "lastPrice": 1.82
+     "lastPrice": 1.8891
     },
     {
      "symbol": "DOGZ",
      "shares": 1628,
      "entryPrice": 0.409,
-     "lastPrice": 0.4089
+     "lastPrice": 0.42
     },
     {
-     "symbol": "DDC",
-     "shares": 773,
-     "entryPrice": 0.844,
-     "lastPrice": 0.9684
+     "symbol": "BRAI",
+     "shares": 350,
+     "entryPrice": 2.01,
+     "lastPrice": 2.025
     },
     {
-     "symbol": "LAES",
-     "shares": 356,
-     "entryPrice": 1.87,
-     "lastPrice": 1.8797
+     "symbol": "CIRC",
+     "shares": 3799,
+     "entryPrice": 0.1802,
+     "lastPrice": 0.182
     },
     {
      "symbol": "AEHL",
-     "shares": 31,
-     "entryPrice": 21.37,
-     "lastPrice": 21.29
+     "shares": 27,
+     "entryPrice": 22.75,
+     "lastPrice": 22.22
     },
     {
-     "symbol": "HCAI",
-     "shares": 167,
-     "entryPrice": 3.95,
-     "lastPrice": 3.96
+     "symbol": "BTQ",
+     "shares": 401,
+     "entryPrice": 1.7,
+     "lastPrice": 1.635
+    },
+    {
+     "symbol": "WFF",
+     "shares": 527,
+     "entryPrice": 1.29,
+     "lastPrice": 1.28
+    },
+    {
+     "symbol": "QUCY",
+     "shares": 837,
+     "entryPrice": 0.84,
+     "lastPrice": 0.8198
+    },
+    {
+     "symbol": "SMMT",
+     "shares": 21,
+     "entryPrice": 17.75,
+     "lastPrice": 17.75
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 17,
+     "entryPrice": 21.45,
+     "lastPrice": 21.45
     }
    ],
    "lastTrade": null
