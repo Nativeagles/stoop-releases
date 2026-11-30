@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796035342227,
+ "asOfAt": 1796036245687,
  "sessionStatus": "in-progress",
- "publishedAt": 1796035342227,
+ "publishedAt": 1796036245687,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -2043,19 +2043,25 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9087.07,
-   "upDollars": -912.93,
-   "upPct": -9.1,
-   "realised": -907.6,
-   "trades": 731,
+   "equity": 9135.37,
+   "upDollars": -864.63,
+   "upPct": -8.6,
+   "realised": -864.4,
+   "trades": 732,
    "winPct": 43,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
-     "symbol": "ORCL",
-     "shares": 8,
-     "entryPrice": 103.9,
-     "lastPrice": 103.2338
+     "symbol": "SPCX",
+     "shares": 6,
+     "entryPrice": 133.69,
+     "lastPrice": 133.547
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 91.43,
+     "lastPrice": 91.5
     }
    ],
    "lastTrade": null
@@ -2220,22 +2226,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-peek-around-green",
-   "name": "His: Peek around (big green)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 8073.66,
-   "upDollars": -1926.34,
-   "upPct": -19.3,
-   "realised": -1926.34,
-   "trades": 42,
-   "winPct": 29,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-fifty-cross",
    "name": "His: 50 cross (5-min)",
    "kind": "official",
@@ -2252,13 +2242,36 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-peek-around-green",
+   "name": "His: Peek around (big green)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8063.76,
+   "upDollars": -1936.24,
+   "upPct": -19.4,
+   "realised": -1926.34,
+   "trades": 42,
+   "winPct": 29,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "FCHL",
+     "shares": 49531,
+     "entryPrice": 0.0165,
+     "lastPrice": 0.0163
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-takeoff-loose",
    "name": "Takeoff - looser",
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8030.04,
-   "upDollars": -1969.96,
+   "equity": 8026.05,
+   "upDollars": -1973.95,
    "upPct": -19.7,
    "realised": -1994.08,
    "trades": 51,
@@ -2275,7 +2288,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.55
+     "lastPrice": 14.48
     },
     {
      "symbol": "AZTA",
@@ -2299,7 +2312,7 @@
      "symbol": "ACM",
      "shares": 11,
      "entryPrice": 80.48,
-     "lastPrice": 84.39
+     "lastPrice": 84.25
     },
     {
      "symbol": "TROO",
@@ -2354,14 +2367,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7778.8,
-   "upDollars": -2221.2,
-   "upPct": -22.2,
+   "equity": 7807.89,
+   "upDollars": -2192.11,
+   "upPct": -21.9,
    "realised": -2221.2,
    "trades": 28,
    "winPct": 29,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "BGL",
+     "shares": 6926,
+     "entryPrice": 0.1122,
+     "lastPrice": 0.1164
+    },
+    {
+     "symbol": "LAES",
+     "shares": 338,
+     "entryPrice": 2.31,
+     "lastPrice": 2.31
+    }
+   ],
    "lastTrade": null
   },
   {
