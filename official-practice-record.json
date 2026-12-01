@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-11-30",
- "asOfAt": 1796084340308,
+ "asOfAt": 1796085242233,
  "sessionStatus": "in-progress",
- "publishedAt": 1796084340308,
+ "publishedAt": 1796085242233,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -182,8 +182,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10122.06,
-   "upDollars": 122.06,
+   "equity": 10120.47,
+   "upDollars": 120.47,
    "upPct": 1.2,
    "realised": 89.63,
    "trades": 22,
@@ -200,7 +200,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.575
+     "lastPrice": 46.4311
     }
    ],
    "lastTrade": null
@@ -2721,8 +2721,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9164.7,
-   "upDollars": -835.3,
+   "equity": 9156.48,
+   "upDollars": -843.52,
    "upPct": -8.4,
    "realised": -833.11,
    "trades": 807,
@@ -2733,102 +2733,37 @@
      "symbol": "SPDN",
      "shares": 102,
      "entryPrice": 8.88,
-     "lastPrice": 8.8316
+     "lastPrice": 8.8596
     },
     {
      "symbol": "CSCO",
      "shares": 9,
      "entryPrice": 98.14,
-     "lastPrice": 98.65
+     "lastPrice": 98.6
     },
     {
      "symbol": "ORCL",
      "shares": 3,
      "entryPrice": 111.23,
-     "lastPrice": 111.12
+     "lastPrice": 110.85
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 48.79,
-     "lastPrice": 48.8123
+     "lastPrice": 48.75
     },
     {
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 65.92498978124291,
-     "lastPrice": 65.97
+     "lastPrice": 65.84
     },
     {
      "symbol": "SNDK",
      "shares": 10,
      "entryPrice": 90.05,
-     "lastPrice": 89.8
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-doji-turn",
-   "name": "His: Doji turn",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 9018,
-   "upDollars": -982,
-   "upPct": -9.8,
-   "realised": -1208.83,
-   "trades": 30,
-   "winPct": 33,
-   "open": 8,
-   "positions": [
-    {
-     "symbol": "SNDK",
-     "shares": 9,
-     "entryPrice": 90.87,
-     "lastPrice": 89.8
-    },
-    {
-     "symbol": "LIND",
-     "shares": 21,
-     "entryPrice": 40.32,
-     "lastPrice": 40.95
-    },
-    {
-     "symbol": "BTQ",
-     "shares": 522,
-     "entryPrice": 1.69,
-     "lastPrice": 1.7881
-    },
-    {
-     "symbol": "SEER",
-     "shares": 446,
-     "entryPrice": 1.93,
-     "lastPrice": 1.8
-    },
-    {
-     "symbol": "SHAZ",
-     "shares": 36,
-     "entryPrice": 22.73,
-     "lastPrice": 22.76
-    },
-    {
-     "symbol": "APUS",
-     "shares": 189,
-     "entryPrice": 3.87,
-     "lastPrice": 4.03
-    },
-    {
-     "symbol": "MEDS",
-     "shares": 509,
-     "entryPrice": 1.74,
-     "lastPrice": 1.6701
-    },
-    {
-     "symbol": "LOOP",
-     "shares": 5813,
-     "entryPrice": 0.1577,
-     "lastPrice": 0.198
+     "lastPrice": 89.1
     }
    ],
    "lastTrade": null
@@ -2847,6 +2782,65 @@
    "winPct": 24,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-doji-turn",
+   "name": "His: Doji turn",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 8945.83,
+   "upDollars": -1054.17,
+   "upPct": -10.5,
+   "realised": -1050.13,
+   "trades": 31,
+   "winPct": 35,
+   "open": 7,
+   "positions": [
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 90.87,
+     "lastPrice": 89.1
+    },
+    {
+     "symbol": "LIND",
+     "shares": 21,
+     "entryPrice": 40.32,
+     "lastPrice": 40.56
+    },
+    {
+     "symbol": "BTQ",
+     "shares": 522,
+     "entryPrice": 1.69,
+     "lastPrice": 1.82
+    },
+    {
+     "symbol": "SEER",
+     "shares": 446,
+     "entryPrice": 1.93,
+     "lastPrice": 1.8
+    },
+    {
+     "symbol": "SHAZ",
+     "shares": 36,
+     "entryPrice": 22.73,
+     "lastPrice": 22.49
+    },
+    {
+     "symbol": "APUS",
+     "shares": 189,
+     "entryPrice": 3.87,
+     "lastPrice": 4.169
+    },
+    {
+     "symbol": "MEDS",
+     "shares": 509,
+     "entryPrice": 1.74,
+     "lastPrice": 1.64
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2871,9 +2865,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8776.02,
-   "upDollars": -1223.98,
-   "upPct": -12.2,
+   "equity": 8794.81,
+   "upDollars": -1205.19,
+   "upPct": -12.1,
    "realised": -1453.29,
    "trades": 26,
    "winPct": 31,
@@ -2883,13 +2877,13 @@
      "symbol": "DAVA",
      "shares": 501,
      "entryPrice": 1.69,
-     "lastPrice": 1.85
+     "lastPrice": 1.8524
     },
     {
      "symbol": "SHAZ",
      "shares": 38,
      "entryPrice": 22.49,
-     "lastPrice": 22.76
+     "lastPrice": 22.49
     },
     {
      "symbol": "SUPX",
@@ -2901,31 +2895,31 @@
      "symbol": "SMMT",
      "shares": 46,
      "entryPrice": 18.5,
-     "lastPrice": 20.0423
+     "lastPrice": 20.08
     },
     {
      "symbol": "PDYN",
      "shares": 273,
      "entryPrice": 3.14,
-     "lastPrice": 3.33
+     "lastPrice": 3.34
     },
     {
      "symbol": "CBIO",
      "shares": 38,
      "entryPrice": 18.44,
-     "lastPrice": 20.3563
+     "lastPrice": 20.4997
     },
     {
      "symbol": "SLGL",
      "shares": 4,
      "entryPrice": 192.29,
-     "lastPrice": 192
+     "lastPrice": 193.87
     },
     {
      "symbol": "BTQ",
      "shares": 484,
      "entryPrice": 1.8,
-     "lastPrice": 1.7984
+     "lastPrice": 1.82
     }
    ],
    "lastTrade": null
@@ -3003,9 +2997,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8264.63,
-   "upDollars": -1735.37,
-   "upPct": -17.4,
+   "equity": 8265.83,
+   "upDollars": -1734.17,
+   "upPct": -17.3,
    "realised": -1775.85,
    "trades": 24,
    "winPct": 29,
@@ -3015,7 +3009,7 @@
      "symbol": "SHAZ",
      "shares": 38,
      "entryPrice": 22.6,
-     "lastPrice": 22.83
+     "lastPrice": 22.49
     },
     {
      "symbol": "SEER",
@@ -3027,31 +3021,31 @@
      "symbol": "SMMT",
      "shares": 47,
      "entryPrice": 18.43,
-     "lastPrice": 20.0423
+     "lastPrice": 20.08
     },
     {
      "symbol": "CGTX",
      "shares": 839,
      "entryPrice": 0.9879,
-     "lastPrice": 0.97
+     "lastPrice": 0.959
     },
     {
      "symbol": "LIND",
      "shares": 21,
      "entryPrice": 40.49,
-     "lastPrice": 40.95
+     "lastPrice": 40.56
     },
     {
      "symbol": "BTQ",
      "shares": 506,
      "entryPrice": 1.74,
-     "lastPrice": 1.7984
+     "lastPrice": 1.82
     },
     {
      "symbol": "MNDR",
      "shares": 628,
      "entryPrice": 1.35,
-     "lastPrice": 1.32
+     "lastPrice": 1.35
     }
    ],
    "lastTrade": null
@@ -3062,9 +3056,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7913.53,
-   "upDollars": -2086.47,
-   "upPct": -20.9,
+   "equity": 7970.71,
+   "upDollars": -2029.29,
+   "upPct": -20.3,
    "realised": -2519.38,
    "trades": 54,
    "winPct": 28,
@@ -3074,31 +3068,31 @@
      "symbol": "LINC",
      "shares": 24,
      "entryPrice": 21.32,
-     "lastPrice": 22
+     "lastPrice": 22.98
     },
     {
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.8113
+     "lastPrice": 14.83
     },
     {
      "symbol": "AZTA",
      "shares": 10,
      "entryPrice": 48,
-     "lastPrice": 50
+     "lastPrice": 49.76
     },
     {
      "symbol": "HAWK",
      "shares": 52,
      "entryPrice": 17.62,
-     "lastPrice": 18.82
+     "lastPrice": 19.0502
     },
     {
      "symbol": "ACM",
      "shares": 11,
      "entryPrice": 80.48,
-     "lastPrice": 82
+     "lastPrice": 83.07
     },
     {
      "symbol": "TROO",
@@ -3110,19 +3104,19 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 23.25
+     "lastPrice": 23.3958
     },
     {
      "symbol": "BTQ",
      "shares": 522,
      "entryPrice": 1.54,
-     "lastPrice": 1.7881
+     "lastPrice": 1.82
     },
     {
      "symbol": "SHAZ",
      "shares": 39,
      "entryPrice": 20.8,
-     "lastPrice": 22.76
+     "lastPrice": 22.49
     }
    ],
    "lastTrade": null
@@ -3133,9 +3127,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7597.22,
-   "upDollars": -2402.78,
-   "upPct": -24,
+   "equity": 7526.71,
+   "upDollars": -2473.29,
+   "upPct": -24.7,
    "realised": -2318.71,
    "trades": 50,
    "winPct": 36,
@@ -3145,7 +3139,7 @@
      "symbol": "SNDK",
      "shares": 8,
      "entryPrice": 92.25,
-     "lastPrice": 89.8
+     "lastPrice": 89.1
     },
     {
      "symbol": "SEER",
@@ -3157,25 +3151,25 @@
      "symbol": "LIND",
      "shares": 19,
      "entryPrice": 40.41,
-     "lastPrice": 40.95
+     "lastPrice": 40.56
     },
     {
      "symbol": "CGTX",
      "shares": 762,
      "entryPrice": 1.04,
-     "lastPrice": 0.97
+     "lastPrice": 0.959
     },
     {
      "symbol": "SMMT",
      "shares": 40,
      "entryPrice": 19.45,
-     "lastPrice": 20.0423
+     "lastPrice": 20.08
     },
     {
      "symbol": "ANT",
      "shares": 7,
      "entryPrice": 104.99,
-     "lastPrice": 104.9
+     "lastPrice": 104.1207
     },
     {
      "symbol": "LAES",
@@ -3187,13 +3181,13 @@
      "symbol": "MEDS",
      "shares": 460,
      "entryPrice": 1.68,
-     "lastPrice": 1.6701
+     "lastPrice": 1.64
     },
     {
      "symbol": "DOGZ",
      "shares": 1253,
      "entryPrice": 0.6074,
-     "lastPrice": 0.5951
+     "lastPrice": 0.5701
     }
    ],
    "lastTrade": null
@@ -3219,25 +3213,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7515.78,
-   "upDollars": -2484.22,
-   "upPct": -24.8,
-   "realised": -2459.71,
-   "trades": 72,
+   "equity": 7498.35,
+   "upDollars": -2501.65,
+   "upPct": -25,
+   "realised": -2466.29,
+   "trades": 73,
    "winPct": 26,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "MEDS",
      "shares": 442,
      "entryPrice": 1.72,
-     "lastPrice": 1.6701
-    },
-    {
-     "symbol": "ANT",
-     "shares": 7,
-     "entryPrice": 105.25,
-     "lastPrice": 104.9
+     "lastPrice": 1.64
     }
    ],
    "lastTrade": null
@@ -3280,21 +3268,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7057.82,
-   "upDollars": -2942.18,
+   "equity": 7056.32,
+   "upDollars": -2943.68,
    "upPct": -29.4,
-   "realised": -2940.08,
-   "trades": 129,
+   "realised": -2943.68,
+   "trades": 130,
    "winPct": 20,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "ANT",
-     "shares": 6,
-     "entryPrice": 105.25,
-     "lastPrice": 104.9
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3319,25 +3300,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6978.26,
-   "upDollars": -3021.74,
-   "upPct": -30.2,
-   "realised": -3023.88,
-   "trades": 62,
-   "winPct": 26,
-   "open": 2,
+   "equity": 6962.08,
+   "upDollars": -3037.92,
+   "upPct": -30.4,
+   "realised": -3029.52,
+   "trades": 63,
+   "winPct": 25,
+   "open": 1,
    "positions": [
     {
      "symbol": "MEDS",
      "shares": 420,
      "entryPrice": 1.66,
-     "lastPrice": 1.6701
-    },
-    {
-     "symbol": "ANT",
-     "shares": 6,
-     "entryPrice": 105.25,
-     "lastPrice": 104.9
+     "lastPrice": 1.64
     }
    ],
    "lastTrade": null
@@ -3348,25 +3323,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6692.94,
-   "upDollars": -3307.06,
-   "upPct": -33.1,
-   "realised": -3527.03,
-   "trades": 116,
-   "winPct": 29,
+   "equity": 6602.77,
+   "upDollars": -3397.23,
+   "upPct": -34,
+   "realised": -3364.83,
+   "trades": 117,
+   "winPct": 30,
    "open": 2,
    "positions": [
-    {
-     "symbol": "LOOP",
-     "shares": 4372,
-     "entryPrice": 0.1479,
-     "lastPrice": 0.1991
-    },
     {
      "symbol": "MEDS",
      "shares": 391,
      "entryPrice": 1.68,
-     "lastPrice": 1.6701
+     "lastPrice": 1.64
+    },
+    {
+     "symbol": "LOOP",
+     "shares": 3352,
+     "entryPrice": 0.198,
+     "lastPrice": 0.193
     }
    ],
    "lastTrade": null
@@ -3377,9 +3352,9 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 6208.93,
-   "upDollars": -3791.07,
-   "upPct": -37.9,
+   "equity": 6223.27,
+   "upDollars": -3776.73,
+   "upPct": -37.8,
    "realised": -3762.39,
    "trades": 115,
    "winPct": 27,
@@ -3389,7 +3364,7 @@
      "symbol": "MNDR",
      "shares": 478,
      "entryPrice": 1.38,
-     "lastPrice": 1.32
+     "lastPrice": 1.35
     }
    ],
    "lastTrade": null
