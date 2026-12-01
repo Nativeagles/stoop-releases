@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-01",
- "asOfAt": 1796118690533,
+ "asOfAt": 1796119592676,
  "sessionStatus": "in-progress",
- "publishedAt": 1796118690533,
+ "publishedAt": 1796119592676,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -182,9 +182,9 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10120.47,
-   "upDollars": 120.47,
-   "upPct": 1.2,
+   "equity": 10111.99,
+   "upDollars": 111.99,
+   "upPct": 1.1,
    "realised": 89.63,
    "trades": 22,
    "winPct": 55,
@@ -200,7 +200,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.4311
+     "lastPrice": 45.6603
     }
    ],
    "lastTrade": null
@@ -2721,49 +2721,43 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9163.75,
-   "upDollars": -836.25,
+   "equity": 9161.88,
+   "upDollars": -838.12,
    "upPct": -8.4,
-   "realised": -837.68,
-   "trades": 815,
+   "realised": -842.48,
+   "trades": 816,
    "winPct": 43,
-   "open": 6,
+   "open": 5,
    "positions": [
     {
      "symbol": "SPDN",
      "shares": 102,
      "entryPrice": 8.88,
-     "lastPrice": 8.85
+     "lastPrice": 8.8401
     },
     {
      "symbol": "CSCO",
      "shares": 9,
      "entryPrice": 98.14,
-     "lastPrice": 98.6145
+     "lastPrice": 98.59
     },
     {
      "symbol": "ORCL",
      "shares": 3,
      "entryPrice": 111.23,
-     "lastPrice": 111.76
+     "lastPrice": 112.1
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 48.79,
-     "lastPrice": 48.86
+     "lastPrice": 48.82
     },
     {
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 65.92498978124291,
-     "lastPrice": 66
-    },
-    {
-     "symbol": "IREN",
-     "shares": 60,
-     "entryPrice": 15.22,
-     "lastPrice": 15.16
+     "lastPrice": 66.02
     }
    ],
    "lastTrade": null
@@ -2785,29 +2779,13 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-takeoff-any-price",
-   "name": "Takeoff - any price",
-   "kind": "official",
-   "startedOn": "2026-11-12",
-   "startingCash": 10000,
-   "equity": 8866.41,
-   "upDollars": -1133.59,
-   "upPct": -11.3,
-   "realised": -1133.59,
-   "trades": 23,
-   "winPct": 35,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-doji-turn",
    "name": "His: Doji turn",
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8808.98,
-   "upDollars": -1191.02,
+   "equity": 8807.91,
+   "upDollars": -1192.09,
    "upPct": -11.9,
    "realised": -1197.42,
    "trades": 38,
@@ -2818,9 +2796,25 @@
      "symbol": "LOOP",
      "shares": 5331,
      "entryPrice": 0.16,
-     "lastPrice": 0.1612
+     "lastPrice": 0.161
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-takeoff-any-price",
+   "name": "Takeoff - any price",
+   "kind": "official",
+   "startedOn": "2026-11-12",
+   "startingCash": 10000,
+   "equity": 8769.21,
+   "upDollars": -1230.79,
+   "upPct": -12.3,
+   "realised": -1230.79,
+   "trades": 24,
+   "winPct": 33,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2928,9 +2922,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8003.47,
-   "upDollars": -1996.53,
-   "upPct": -20,
+   "equity": 7935.64,
+   "upDollars": -2064.36,
+   "upPct": -20.6,
    "realised": -2519.38,
    "trades": 54,
    "winPct": 28,
@@ -2982,19 +2976,19 @@
      "symbol": "BTQ",
      "shares": 522,
      "entryPrice": 1.54,
-     "lastPrice": 1.86
+     "lastPrice": 1.8504
     },
     {
      "symbol": "SHAZ",
      "shares": 39,
      "entryPrice": 20.8,
-     "lastPrice": 22.06
+     "lastPrice": 22.08
     },
     {
      "symbol": "JEM",
      "shares": 264,
      "entryPrice": 3.01,
-     "lastPrice": 3.21
+     "lastPrice": 2.9691
     }
    ],
    "lastTrade": null
@@ -3020,25 +3014,31 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7443.23,
-   "upDollars": -2556.77,
-   "upPct": -25.6,
+   "equity": 7433.62,
+   "upDollars": -2566.38,
+   "upPct": -25.7,
    "realised": -2560.91,
    "trades": 59,
    "winPct": 34,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "LOOP",
      "shares": 4600,
      "entryPrice": 0.1603,
-     "lastPrice": 0.1612
+     "lastPrice": 0.161
     },
     {
      "symbol": "CIRC",
      "shares": 1996,
      "entryPrice": 0.3705,
-     "lastPrice": 0.3705
+     "lastPrice": 0.3636
+    },
+    {
+     "symbol": "MEDS",
+     "shares": 470,
+     "entryPrice": 1.58,
+     "lastPrice": 1.5908
     }
    ],
    "lastTrade": null
@@ -3065,21 +3065,14 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 7238.89,
-   "upDollars": -2761.11,
-   "upPct": -27.6,
-   "realised": -2774.49,
-   "trades": 23,
-   "winPct": 9,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TDIC",
-     "shares": 443,
-     "entryPrice": 1.48,
-     "lastPrice": 1.5102
-    }
-   ],
+   "equity": 7269.81,
+   "upDollars": -2730.19,
+   "upPct": -27.3,
+   "realised": -2730.19,
+   "trades": 24,
+   "winPct": 13,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3152,21 +3145,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6559.11,
-   "upDollars": -3440.89,
-   "upPct": -34.4,
-   "realised": -3411.2,
-   "trades": 119,
+   "equity": 6483.45,
+   "upDollars": -3516.55,
+   "upPct": -35.2,
+   "realised": -3516.55,
+   "trades": 120,
    "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "LICN",
-     "shares": 245,
-     "entryPrice": 2.75,
-     "lastPrice": 2.6288
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3191,21 +3177,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6179.42,
-   "upDollars": -3820.58,
-   "upPct": -38.2,
-   "realised": -3820.58,
-   "trades": 178,
+   "equity": 6048.89,
+   "upDollars": -3951.11,
+   "upPct": -39.5,
+   "realised": -3951.11,
+   "trades": 180,
    "winPct": 27,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "ELPW",
-     "shares": 780,
-     "entryPrice": 0.7743,
-     "lastPrice": 0.7743
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
