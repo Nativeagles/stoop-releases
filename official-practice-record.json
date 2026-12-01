@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-01",
- "asOfAt": 1796116736505,
+ "asOfAt": 1796118690533,
  "sessionStatus": "in-progress",
- "publishedAt": 1796116736505,
+ "publishedAt": 1796118690533,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -603,22 +603,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-peek-around",
-   "name": "His: Peek around",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 10019.4,
-   "upDollars": 19.4,
-   "upPct": 0.2,
-   "realised": 19.4,
-   "trades": 6,
-   "winPct": 50,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-cross-9-daily",
    "name": "His: Rule 1: cross the 9 (daily)",
    "kind": "official",
@@ -842,6 +826,22 @@
      "lastPrice": 47.085
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-peek-around",
+   "name": "His: Peek around",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 10009.51,
+   "upDollars": 9.51,
+   "upPct": 0.1,
+   "realised": 9.51,
+   "trades": 7,
+   "winPct": 43,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2721,13 +2721,13 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9165.52,
-   "upDollars": -834.48,
-   "upPct": -8.3,
-   "realised": -838.25,
-   "trades": 813,
+   "equity": 9163.75,
+   "upDollars": -836.25,
+   "upPct": -8.4,
+   "realised": -837.68,
+   "trades": 815,
    "winPct": 43,
-   "open": 5,
+   "open": 6,
    "positions": [
     {
      "symbol": "SPDN",
@@ -2739,25 +2739,31 @@
      "symbol": "CSCO",
      "shares": 9,
      "entryPrice": 98.14,
-     "lastPrice": 98.43
+     "lastPrice": 98.6145
     },
     {
      "symbol": "ORCL",
      "shares": 3,
      "entryPrice": 111.23,
-     "lastPrice": 111.79
+     "lastPrice": 111.76
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 48.79,
-     "lastPrice": 48.87
+     "lastPrice": 48.86
     },
     {
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 65.92498978124291,
-     "lastPrice": 66.01
+     "lastPrice": 66
+    },
+    {
+     "symbol": "IREN",
+     "shares": 60,
+     "entryPrice": 15.22,
+     "lastPrice": 15.16
     }
    ],
    "lastTrade": null
@@ -2800,9 +2806,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8795.65,
-   "upDollars": -1204.35,
-   "upPct": -12,
+   "equity": 8808.98,
+   "upDollars": -1191.02,
+   "upPct": -11.9,
    "realised": -1197.42,
    "trades": 38,
    "winPct": 34,
@@ -2812,7 +2818,7 @@
      "symbol": "LOOP",
      "shares": 5331,
      "entryPrice": 0.16,
-     "lastPrice": 0.1587
+     "lastPrice": 0.1612
     }
    ],
    "lastTrade": null
@@ -2922,13 +2928,13 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7940.57,
-   "upDollars": -2059.43,
-   "upPct": -20.6,
+   "equity": 8003.47,
+   "upDollars": -1996.53,
+   "upPct": -20,
    "realised": -2519.38,
    "trades": 54,
    "winPct": 28,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "LINC",
@@ -2940,7 +2946,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.6519
+     "lastPrice": 14.73
     },
     {
      "symbol": "AZTA",
@@ -2976,13 +2982,19 @@
      "symbol": "BTQ",
      "shares": 522,
      "entryPrice": 1.54,
-     "lastPrice": 1.8541
+     "lastPrice": 1.86
     },
     {
      "symbol": "SHAZ",
      "shares": 39,
      "entryPrice": 20.8,
-     "lastPrice": 21.95
+     "lastPrice": 22.06
+    },
+    {
+     "symbol": "JEM",
+     "shares": 264,
+     "entryPrice": 3.01,
+     "lastPrice": 3.21
     }
    ],
    "lastTrade": null
@@ -3008,42 +3020,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7431.73,
-   "upDollars": -2568.27,
-   "upPct": -25.7,
+   "equity": 7443.23,
+   "upDollars": -2556.77,
+   "upPct": -25.6,
    "realised": -2560.91,
    "trades": 59,
    "winPct": 34,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "LOOP",
      "shares": 4600,
      "entryPrice": 0.1603,
-     "lastPrice": 0.1587
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thin-wake-up",
-   "name": "His: Thin name wakes up",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 7417.38,
-   "upDollars": -2582.62,
-   "upPct": -25.8,
-   "realised": -2592.97,
-   "trades": 22,
-   "winPct": 9,
-   "open": 1,
-   "positions": [
+     "lastPrice": 0.1612
+    },
     {
-     "symbol": "SRTM",
-     "shares": 941,
-     "entryPrice": 0.719,
-     "lastPrice": 0.73
+     "symbol": "CIRC",
+     "shares": 1996,
+     "entryPrice": 0.3705,
+     "lastPrice": 0.3705
     }
    ],
    "lastTrade": null
@@ -3062,6 +3057,29 @@
    "winPct": 25,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-thin-wake-up",
+   "name": "His: Thin name wakes up",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 7238.89,
+   "upDollars": -2761.11,
+   "upPct": -27.6,
+   "realised": -2774.49,
+   "trades": 23,
+   "winPct": 9,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TDIC",
+     "shares": 443,
+     "entryPrice": 1.48,
+     "lastPrice": 1.5102
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3086,21 +3104,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7060.88,
-   "upDollars": -2939.12,
-   "upPct": -29.4,
-   "realised": -2939.49,
-   "trades": 131,
-   "winPct": 21,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "MEDS",
-     "shares": 405,
-     "entryPrice": 1.69,
-     "lastPrice": 1.6909
-    }
-   ],
+   "equity": 6999.76,
+   "upDollars": -3000.24,
+   "upPct": -30,
+   "realised": -3000.24,
+   "trades": 132,
+   "winPct": 20,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3141,41 +3152,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6588.8,
-   "upDollars": -3411.2,
-   "upPct": -34.1,
+   "equity": 6559.11,
+   "upDollars": -3440.89,
+   "upPct": -34.4,
    "realised": -3411.2,
    "trades": 119,
    "winPct": 29,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9",
-   "name": "His: Full bar over the 9 (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 6375.63,
-   "upDollars": -3624.37,
-   "upPct": -36.2,
-   "realised": -3637.06,
-   "trades": 175,
-   "winPct": 27,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
-     "symbol": "JEM",
-     "shares": 167,
-     "entryPrice": 3.51,
-     "lastPrice": 3.31
-    },
-    {
-     "symbol": "CDT",
-     "shares": 2845,
-     "entryPrice": 0.2036,
-     "lastPrice": 0.2198
+     "symbol": "LICN",
+     "shares": 245,
+     "entryPrice": 2.75,
+     "lastPrice": 2.6288
     }
    ],
    "lastTrade": null
@@ -3194,6 +3183,29 @@
    "winPct": 27,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9",
+   "name": "His: Full bar over the 9 (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 6179.42,
+   "upDollars": -3820.58,
+   "upPct": -38.2,
+   "realised": -3820.58,
+   "trades": 178,
+   "winPct": 27,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "ELPW",
+     "shares": 780,
+     "entryPrice": 0.7743,
+     "lastPrice": 0.7743
+    }
+   ],
    "lastTrade": null
   },
   {
