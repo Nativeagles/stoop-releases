@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-01",
- "asOfAt": 1796165817532,
+ "asOfAt": 1796166720742,
  "sessionStatus": "in-progress",
- "publishedAt": 1796165817532,
+ "publishedAt": 1796166720742,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,9 +28,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 10260.36,
-   "upDollars": 260.36,
-   "upPct": 2.6,
+   "equity": 10295.84,
+   "upDollars": 295.84,
+   "upPct": 3,
    "realised": 297.99,
    "trades": 4,
    "winPct": 50,
@@ -40,19 +40,19 @@
      "symbol": "OMH",
      "shares": 47,
      "entryPrice": 10.77,
-     "lastPrice": 9.88
+     "lastPrice": 9.97
     },
     {
      "symbol": "VGAS",
      "shares": 235,
      "entryPrice": 2.19,
-     "lastPrice": 2.2494
+     "lastPrice": 2.3201
     },
     {
      "symbol": "LAES",
      "shares": 244,
      "entryPrice": 2.11,
-     "lastPrice": 2.07
+     "lastPrice": 2.13
     }
    ],
    "lastTrade": null
@@ -63,8 +63,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 10260.08,
-   "upDollars": 260.08,
+   "equity": 10257.37,
+   "upDollars": 257.37,
    "upPct": 2.6,
    "realised": 167.26,
    "trades": 2,
@@ -75,7 +75,7 @@
      "symbol": "GTLB",
      "shares": 17,
      "entryPrice": 55.25,
-     "lastPrice": 60.71
+     "lastPrice": 60.5503
     }
    ],
    "lastTrade": null
@@ -418,37 +418,49 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 10191.42,
-   "upDollars": 191.42,
+   "equity": 10186.38,
+   "upDollars": 186.38,
    "upPct": 1.9,
    "realised": 96.57,
    "trades": 5,
    "winPct": 20,
-   "open": 4,
+   "open": 6,
    "positions": [
     {
      "symbol": "GLAS",
      "shares": 411,
      "entryPrice": 2.44,
-     "lastPrice": 2.4601
+     "lastPrice": 2.46
     },
     {
      "symbol": "GTLB",
      "shares": 17,
      "entryPrice": 54.81,
-     "lastPrice": 60.71
+     "lastPrice": 60.5503
     },
     {
      "symbol": "AMBR",
      "shares": 393,
      "entryPrice": 1.2849,
-     "lastPrice": 1.25
+     "lastPrice": 1.2699
     },
     {
      "symbol": "SRFM",
      "shares": 849,
      "entryPrice": 0.5999,
-     "lastPrice": 0.5999
+     "lastPrice": 0.5966
+    },
+    {
+     "symbol": "JEM",
+     "shares": 31,
+     "entryPrice": 15.82,
+     "lastPrice": 15.77
+    },
+    {
+     "symbol": "BYAH",
+     "shares": 283,
+     "entryPrice": 1.81,
+     "lastPrice": 1.7897
     }
    ],
    "lastTrade": null
@@ -622,8 +634,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 10102.68,
-   "upDollars": 102.68,
+   "equity": 10099.97,
+   "upDollars": 99.97,
    "upPct": 1,
    "realised": 0,
    "trades": 0,
@@ -634,7 +646,7 @@
      "symbol": "GTLB",
      "shares": 17,
      "entryPrice": 54.67,
-     "lastPrice": 60.71
+     "lastPrice": 60.5503
     }
    ],
    "lastTrade": null
@@ -1386,8 +1398,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10003.1,
-   "upDollars": 3.1,
+   "equity": 10002.99,
+   "upDollars": 2.99,
    "upPct": 0,
    "realised": -24.81,
    "trades": 23,
@@ -1404,7 +1416,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.21
+     "lastPrice": 46.2
     }
    ],
    "lastTrade": null
@@ -1815,6 +1827,53 @@
    "winPct": null,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-shelf-matching",
+   "name": "His: Shelf v: matching lows",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9996.33,
+   "upDollars": -3.67,
+   "upPct": 0,
+   "realised": 18.43,
+   "trades": 4,
+   "winPct": 25,
+   "open": 5,
+   "positions": [
+    {
+     "symbol": "BIAF",
+     "shares": 345,
+     "entryPrice": 2.79,
+     "lastPrice": 2.7
+    },
+    {
+     "symbol": "OMH",
+     "shares": 46,
+     "entryPrice": 10.77,
+     "lastPrice": 10.01
+    },
+    {
+     "symbol": "VGAS",
+     "shares": 223,
+     "entryPrice": 2.24,
+     "lastPrice": 2.3201
+    },
+    {
+     "symbol": "LAES",
+     "shares": 473,
+     "entryPrice": 2.11,
+     "lastPrice": 2.13
+    },
+    {
+     "symbol": "BYAH",
+     "shares": 553,
+     "entryPrice": 1.81,
+     "lastPrice": 1.84
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -2409,6 +2468,53 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-trend-break-5",
+   "name": "His: Trend line v: break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9967.67,
+   "upDollars": -32.33,
+   "upPct": -0.3,
+   "realised": -54.38,
+   "trades": 5,
+   "winPct": 20,
+   "open": 5,
+   "positions": [
+    {
+     "symbol": "OMH",
+     "shares": 47,
+     "entryPrice": 10.53,
+     "lastPrice": 9.97
+    },
+    {
+     "symbol": "VGAS",
+     "shares": 449,
+     "entryPrice": 2.22,
+     "lastPrice": 2.3201
+    },
+    {
+     "symbol": "JEM",
+     "shares": 62,
+     "entryPrice": 15.82,
+     "lastPrice": 15.89
+    },
+    {
+     "symbol": "LAES",
+     "shares": 468,
+     "entryPrice": 2.12,
+     "lastPrice": 2.13
+    },
+    {
+     "symbol": "CBRS",
+     "shares": 8,
+     "entryPrice": 116.7,
+     "lastPrice": 116
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-the-stack-2h-traj",
    "name": "His: The Stack (2-hour, trajectory up)",
    "kind": "official",
@@ -2862,76 +2968,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-trend-break-5",
-   "name": "His: Trend line v: break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9933.98,
-   "upDollars": -66.02,
-   "upPct": -0.7,
-   "realised": -54.38,
-   "trades": 5,
-   "winPct": 20,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "OMH",
-     "shares": 47,
-     "entryPrice": 10.53,
-     "lastPrice": 10.0015
-    },
-    {
-     "symbol": "VGAS",
-     "shares": 449,
-     "entryPrice": 2.22,
-     "lastPrice": 2.2494
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-shelf-matching",
-   "name": "His: Shelf v: matching lows",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9931.75,
-   "upDollars": -68.25,
-   "upPct": -0.7,
-   "realised": 18.43,
-   "trades": 4,
-   "winPct": 25,
-   "open": 4,
-   "positions": [
-    {
-     "symbol": "BIAF",
-     "shares": 345,
-     "entryPrice": 2.79,
-     "lastPrice": 2.69
-    },
-    {
-     "symbol": "OMH",
-     "shares": 46,
-     "entryPrice": 10.77,
-     "lastPrice": 10.0015
-    },
-    {
-     "symbol": "VGAS",
-     "shares": 223,
-     "entryPrice": 2.24,
-     "lastPrice": 2.2494
-    },
-    {
-     "symbol": "LAES",
-     "shares": 473,
-     "entryPrice": 2.11,
-     "lastPrice": 2.07
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-full-bar-9-weekly",
    "name": "His: Rule 2: full bar over the 9 (weekly)",
    "kind": "official",
@@ -3036,8 +3072,8 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-peek-big15",
-   "name": "His: Peek around v: big 1.5x",
+   "styleId": "auto-practice-his-v-peek-little3",
+   "name": "His: Peek around v: little = a third",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
@@ -3052,19 +3088,26 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-peek-little3",
-   "name": "His: Peek around v: little = a third",
+   "styleId": "auto-practice-his-v-peek-big15",
+   "name": "His: Peek around v: big 1.5x",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9909.49,
-   "upDollars": -90.51,
-   "upPct": -0.9,
+   "equity": 9892.15,
+   "upDollars": -107.85,
+   "upPct": -1.1,
    "realised": -90.51,
    "trades": 1,
    "winPct": 0,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TPST",
+     "shares": 2115,
+     "entryPrice": 0.4694,
+     "lastPrice": 0.4612
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3261,6 +3304,35 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-trend-touch-15",
+   "name": "His: Trend line v: touch (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9668.62,
+   "upDollars": -331.38,
+   "upPct": -3.3,
+   "realised": -296.51,
+   "trades": 6,
+   "winPct": 17,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "CRNC",
+     "shares": 60,
+     "entryPrice": 8.2,
+     "lastPrice": 7.93
+    },
+    {
+     "symbol": "LOOP",
+     "shares": 5490,
+     "entryPrice": 0.1791,
+     "lastPrice": 0.1757
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-peek-around",
    "name": "His: Peek around",
    "kind": "official",
@@ -3284,43 +3356,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-trend-touch-15",
-   "name": "His: Trend line v: touch (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9651.56,
-   "upDollars": -348.44,
-   "upPct": -3.5,
-   "realised": -296.51,
-   "trades": 6,
-   "winPct": 17,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "CRNC",
-     "shares": 60,
-     "entryPrice": 8.2,
-     "lastPrice": 7.8286
-    },
-    {
-     "symbol": "LOOP",
-     "shares": 5490,
-     "entryPrice": 0.1791,
-     "lastPrice": 0.1737
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-trend-break-15",
    "name": "His: Trend line v: break (15-min)",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9518.48,
-   "upDollars": -481.52,
-   "upPct": -4.8,
+   "equity": 9525.12,
+   "upDollars": -474.88,
+   "upPct": -4.7,
    "realised": -393.33,
    "trades": 4,
    "winPct": 0,
@@ -3330,7 +3373,7 @@
      "symbol": "TPST",
      "shares": 1951,
      "entryPrice": 0.503,
-     "lastPrice": 0.457801
+     "lastPrice": 0.4612
     }
    ],
    "lastTrade": null
@@ -3341,37 +3384,43 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9386.2,
-   "upDollars": -613.8,
-   "upPct": -6.1,
+   "equity": 9447.38,
+   "upDollars": -552.62,
+   "upPct": -5.5,
    "realised": -531.59,
    "trades": 5,
    "winPct": 0,
-   "open": 4,
+   "open": 5,
    "positions": [
     {
      "symbol": "GTLB",
      "shares": 17,
      "entryPrice": 58.45,
-     "lastPrice": 60.71
+     "lastPrice": 60.5503
     },
     {
      "symbol": "TPST",
      "shares": 1043,
      "entryPrice": 0.4811,
-     "lastPrice": 0.457801
+     "lastPrice": 0.4599
     },
     {
      "symbol": "OMH",
      "shares": 91,
      "entryPrice": 10.77,
-     "lastPrice": 9.88
+     "lastPrice": 9.97
     },
     {
      "symbol": "SRFM",
      "shares": 1704,
      "entryPrice": 0.578,
-     "lastPrice": 0.569
+     "lastPrice": 0.5978
+    },
+    {
+     "symbol": "LAES",
+     "shares": 444,
+     "entryPrice": 2.12,
+     "lastPrice": 2.13
     }
    ],
    "lastTrade": null
@@ -3413,11 +3462,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9152.05,
-   "upDollars": -847.95,
-   "upPct": -8.5,
-   "realised": -840.69,
-   "trades": 903,
+   "equity": 9169.31,
+   "upDollars": -830.69,
+   "upPct": -8.3,
+   "realised": -837.27,
+   "trades": 904,
    "winPct": 42,
    "open": 9,
    "positions": [
@@ -3425,13 +3474,13 @@
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 90.65,
-     "lastPrice": 90.1
+     "lastPrice": 90.29
     },
     {
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 141.21,
-     "lastPrice": 141.8
+     "lastPrice": 142.38
     },
     {
      "symbol": "BABA",
@@ -3443,13 +3492,13 @@
      "symbol": "MCHP",
      "shares": 14,
      "entryPrice": 64.44,
-     "lastPrice": 64.23
+     "lastPrice": 64.3
     },
     {
      "symbol": "BKNG",
      "shares": 6,
      "entryPrice": 150.68,
-     "lastPrice": 151.3901
+     "lastPrice": 151.3
     },
     {
      "symbol": "NEE",
@@ -3461,19 +3510,19 @@
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 127.595,
-     "lastPrice": 127.662
+     "lastPrice": 127.8925
     },
     {
      "symbol": "SOXX",
      "shares": 6,
      "entryPrice": 143,
-     "lastPrice": 142.0975
+     "lastPrice": 142.61
     },
     {
-     "symbol": "CRWV",
-     "shares": 18,
-     "entryPrice": 49.88,
-     "lastPrice": 49.77
+     "symbol": "CSCO",
+     "shares": 9,
+     "entryPrice": 101.8,
+     "lastPrice": 101.95
     }
    ],
    "lastTrade": null
@@ -3484,9 +3533,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 9045.1,
-   "upDollars": -954.9,
-   "upPct": -9.5,
+   "equity": 9035.78,
+   "upDollars": -964.22,
+   "upPct": -9.6,
    "realised": -882.89,
    "trades": 39,
    "winPct": 38,
@@ -3496,37 +3545,37 @@
      "symbol": "CBRS",
      "shares": 6,
      "entryPrice": 122.77,
-     "lastPrice": 115.19
+     "lastPrice": 116
     },
     {
      "symbol": "BE",
      "shares": 3,
      "entryPrice": 226.2,
-     "lastPrice": 222.27
+     "lastPrice": 222.6
     },
     {
      "symbol": "ABTC",
      "shares": 148,
      "entryPrice": 5.6,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     },
     {
      "symbol": "DEFT",
      "shares": 2371,
      "entryPrice": 0.35,
-     "lastPrice": 0.3442
+     "lastPrice": 0.3441
     },
     {
      "symbol": "MEDS",
      "shares": 655,
      "entryPrice": 1.35,
-     "lastPrice": 1.2999
+     "lastPrice": 1.2503
     },
     {
      "symbol": "LOOP",
      "shares": 5057,
      "entryPrice": 0.1756,
-     "lastPrice": 0.1737
+     "lastPrice": 0.176
     }
    ],
    "lastTrade": null
@@ -3600,13 +3649,13 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8742.2,
-   "upDollars": -1257.8,
-   "upPct": -12.6,
-   "realised": -1325.3,
-   "trades": 44,
-   "winPct": 41,
-   "open": 8,
+   "equity": 8668.38,
+   "upDollars": -1331.62,
+   "upPct": -13.3,
+   "realised": -1237.41,
+   "trades": 45,
+   "winPct": 42,
+   "open": 7,
    "positions": [
     {
      "symbol": "BTCS",
@@ -3618,43 +3667,37 @@
      "symbol": "EMAT",
      "shares": 768,
      "entryPrice": 1.1,
-     "lastPrice": 1.16
+     "lastPrice": 1.12
     },
     {
      "symbol": "CBRS",
      "shares": 6,
      "entryPrice": 125.74,
-     "lastPrice": 115.19
+     "lastPrice": 116
     },
     {
      "symbol": "ABTC",
      "shares": 144,
      "entryPrice": 5.64,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     },
     {
      "symbol": "DEFT",
      "shares": 2371,
      "entryPrice": 0.355,
-     "lastPrice": 0.3442
-    },
-    {
-     "symbol": "TWG",
-     "shares": 517,
-     "entryPrice": 1.58,
-     "lastPrice": 1.87
+     "lastPrice": 0.3441
     },
     {
      "symbol": "MEDS",
      "shares": 21,
      "entryPrice": 1.34,
-     "lastPrice": 1.2999
+     "lastPrice": 1.26
     },
     {
      "symbol": "LOOP",
      "shares": 4695,
      "entryPrice": 0.1815,
-     "lastPrice": 0.1737
+     "lastPrice": 0.1757
     }
    ],
    "lastTrade": null
@@ -3697,9 +3740,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 8486.62,
-   "upDollars": -1513.38,
-   "upPct": -15.1,
+   "equity": 8470.49,
+   "upDollars": -1529.51,
+   "upPct": -15.3,
    "realised": -1476.25,
    "trades": 60,
    "winPct": 37,
@@ -3709,13 +3752,13 @@
      "symbol": "DEFT",
      "shares": 2633,
      "entryPrice": 0.3471,
-     "lastPrice": 0.3442
+     "lastPrice": 0.3441
     },
     {
      "symbol": "ABTC",
      "shares": 152,
      "entryPrice": 5.58,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     },
     {
      "symbol": "BTCS",
@@ -3727,25 +3770,25 @@
      "symbol": "MEDS",
      "shares": 664,
      "entryPrice": 1.3,
-     "lastPrice": 1.2999
+     "lastPrice": 1.26
     },
     {
      "symbol": "BIAF",
      "shares": 322,
      "entryPrice": 2.65,
-     "lastPrice": 2.69
+     "lastPrice": 2.7
     },
     {
      "symbol": "GLAS",
      "shares": 350,
      "entryPrice": 2.43,
-     "lastPrice": 2.4601
+     "lastPrice": 2.49
     },
     {
      "symbol": "XHLD",
      "shares": 1012,
      "entryPrice": 0.909,
-     "lastPrice": 0.8791
+     "lastPrice": 0.855
     },
     {
      "symbol": "LICN",
@@ -3757,13 +3800,13 @@
      "symbol": "LAES",
      "shares": 243,
      "entryPrice": 2.2,
-     "lastPrice": 2.07
+     "lastPrice": 2.13
     },
     {
      "symbol": "OMH",
      "shares": 79,
      "entryPrice": 10.51,
-     "lastPrice": 10.0015
+     "lastPrice": 10.01
     }
    ],
    "lastTrade": null
@@ -3790,9 +3833,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8170.9,
-   "upDollars": -1829.1,
-   "upPct": -18.3,
+   "equity": 8161.39,
+   "upDollars": -1838.61,
+   "upPct": -18.4,
    "realised": -2311.3,
    "trades": 58,
    "winPct": 31,
@@ -3808,7 +3851,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.75
+     "lastPrice": 14.8
     },
     {
      "symbol": "AZTA",
@@ -3844,13 +3887,13 @@
      "symbol": "SHAZ",
      "shares": 39,
      "entryPrice": 20.8,
-     "lastPrice": 25.25
+     "lastPrice": 25.14
     },
     {
      "symbol": "ANVS",
      "shares": 711,
      "entryPrice": 1.17,
-     "lastPrice": 1.2798
+     "lastPrice": 1.27
     }
    ],
    "lastTrade": null
@@ -3861,8 +3904,8 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 7813.57,
-   "upDollars": -2186.43,
+   "equity": 7807.89,
+   "upDollars": -2192.11,
    "upPct": -21.9,
    "realised": -2182.64,
    "trades": 33,
@@ -3879,7 +3922,7 @@
      "symbol": "BFRI",
      "shares": 1495,
      "entryPrice": 0.5381,
-     "lastPrice": 0.5725
+     "lastPrice": 0.568698
     }
    ],
    "lastTrade": null
@@ -3905,9 +3948,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7304.19,
-   "upDollars": -2695.81,
-   "upPct": -27,
+   "equity": 7342.62,
+   "upDollars": -2657.38,
+   "upPct": -26.6,
    "realised": -2713.07,
    "trades": 89,
    "winPct": 34,
@@ -3917,61 +3960,61 @@
      "symbol": "CBRS",
      "shares": 6,
      "entryPrice": 118.5,
-     "lastPrice": 115.19
+     "lastPrice": 116
     },
     {
      "symbol": "INFQ",
      "shares": 88,
      "entryPrice": 8.35,
-     "lastPrice": 7.95
+     "lastPrice": 7.96
     },
     {
      "symbol": "ANT",
      "shares": 6,
      "entryPrice": 104,
-     "lastPrice": 108.5
+     "lastPrice": 109
     },
     {
      "symbol": "BE",
      "shares": 2,
      "entryPrice": 224.1,
-     "lastPrice": 222.27
+     "lastPrice": 222.6
     },
     {
      "symbol": "ABTC",
      "shares": 123,
      "entryPrice": 5.95,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     },
     {
      "symbol": "SRFM",
      "shares": 1410,
      "entryPrice": 0.5272439038406284,
-     "lastPrice": 0.5998
+     "lastPrice": 0.5966
     },
     {
      "symbol": "BIAF",
      "shares": 264,
      "entryPrice": 2.78,
-     "lastPrice": 2.69
+     "lastPrice": 2.6997
     },
     {
      "symbol": "INHD",
      "shares": 231,
      "entryPrice": 2.66,
-     "lastPrice": 2.6
+     "lastPrice": 2.69
     },
     {
      "symbol": "OMH",
      "shares": 71,
      "entryPrice": 9.9,
-     "lastPrice": 9.88
+     "lastPrice": 9.97
     },
     {
      "symbol": "GTLB",
      "shares": 7,
      "entryPrice": 61.52,
-     "lastPrice": 60.71
+     "lastPrice": 60.5503
     }
    ],
    "lastTrade": null
@@ -3998,25 +4041,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6505.5,
-   "upDollars": -3494.5,
-   "upPct": -34.9,
-   "realised": -3605,
-   "trades": 124,
+   "equity": 6462.85,
+   "upDollars": -3537.15,
+   "upPct": -35.4,
+   "realised": -3556.35,
+   "trades": 125,
    "winPct": 26,
-   "open": 2,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "SRFM",
-     "shares": 1353,
-     "entryPrice": 0.5287747765254567,
-     "lastPrice": 0.5998
-    },
     {
      "symbol": "ABTC",
      "shares": 120,
      "entryPrice": 5.76,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     }
    ],
    "lastTrade": null
@@ -4043,25 +4080,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6276.43,
-   "upDollars": -3723.57,
-   "upPct": -37.2,
-   "realised": -3828.41,
-   "trades": 114,
+   "equity": 6255.33,
+   "upDollars": -3744.67,
+   "upPct": -37.4,
+   "realised": -3761.92,
+   "trades": 115,
    "winPct": 25,
-   "open": 2,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "SRFM",
-     "shares": 1298,
-     "entryPrice": 0.5287747765254567,
-     "lastPrice": 0.5998
-    },
     {
      "symbol": "ABTC",
      "shares": 115,
      "entryPrice": 5.77,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     }
    ],
    "lastTrade": null
@@ -4072,31 +4103,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 6065.59,
-   "upDollars": -3934.41,
-   "upPct": -39.3,
-   "realised": -3996.08,
-   "trades": 182,
+   "equity": 6003.34,
+   "upDollars": -3996.66,
+   "upPct": -40,
+   "realised": -4008.71,
+   "trades": 184,
    "winPct": 16,
-   "open": 4,
+   "open": 3,
    "positions": [
-    {
-     "symbol": "ARAY",
-     "shares": 141,
-     "entryPrice": 4.58,
-     "lastPrice": 4.98
-    },
     {
      "symbol": "ABTC",
      "shares": 108,
      "entryPrice": 5.79,
-     "lastPrice": 5.88
+     "lastPrice": 5.92
     },
     {
      "symbol": "BNAI",
      "shares": 41,
      "entryPrice": 15.74,
-     "lastPrice": 15.46
+     "lastPrice": 15.52
     },
     {
      "symbol": "DRUG",
