@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-04",
- "asOfAt": 1796383263367,
+ "asOfAt": 1796384166302,
  "sessionStatus": "in-progress",
- "publishedAt": 1796383263367,
+ "publishedAt": 1796384166302,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -792,9 +792,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 10198.76,
-   "upDollars": 198.76,
-   "upPct": 2,
+   "equity": 10177.16,
+   "upDollars": 177.16,
+   "upPct": 1.8,
    "realised": 210.18,
    "trades": 39,
    "winPct": 36,
@@ -804,7 +804,7 @@
      "symbol": "GPRO",
      "shares": 834,
      "entryPrice": 0.5761,
-     "lastPrice": 0.5624
+     "lastPrice": 0.5365
     }
    ],
    "lastTrade": null
@@ -4268,61 +4268,67 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 9003.11,
-   "upDollars": -996.89,
+   "equity": 8995.98,
+   "upDollars": -1004.02,
    "upPct": -10,
    "realised": -875.46,
    "trades": 1041,
    "winPct": 42,
-   "open": 8,
+   "open": 9,
    "positions": [
     {
      "symbol": "ORCL",
      "shares": 8,
      "entryPrice": 107.84,
-     "lastPrice": 101.4
+     "lastPrice": 101.8658
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 94.85,
-     "lastPrice": 95.7588
+     "lastPrice": 95.73
     },
     {
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 139.51,
-     "lastPrice": 139.9875
+     "lastPrice": 139.98
     },
     {
      "symbol": "BABA",
      "shares": 10,
      "entryPrice": 87.29,
-     "lastPrice": 85.9135
+     "lastPrice": 85.88
     },
     {
      "symbol": "SMCI",
      "shares": 35,
      "entryPrice": 25.98,
-     "lastPrice": 24.94
+     "lastPrice": 24.95
     },
     {
      "symbol": "MCHP",
      "shares": 13,
      "entryPrice": 67,
-     "lastPrice": 64.0671
+     "lastPrice": 63.58
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 87.9,
-     "lastPrice": 87.345
+     "lastPrice": 87.35
     },
     {
      "symbol": "WMT",
      "shares": 7,
      "entryPrice": 126.19970752747906,
-     "lastPrice": 128.04
+     "lastPrice": 128.08
+    },
+    {
+     "symbol": "MSTR",
+     "shares": 12,
+     "entryPrice": 69.96,
+     "lastPrice": 69.58
     }
    ],
    "lastTrade": null
@@ -4413,21 +4419,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 8511.55,
-   "upDollars": -1488.45,
-   "upPct": -14.9,
-   "realised": -1475.92,
-   "trades": 47,
-   "winPct": 26,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "YMAT",
-     "shares": 2124,
-     "entryPrice": 0.4011,
-     "lastPrice": 0.3952
-    }
-   ],
+   "equity": 8467.8,
+   "upDollars": -1532.2,
+   "upPct": -15.3,
+   "realised": -1532.2,
+   "trades": 48,
+   "winPct": 25,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4436,9 +4435,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8231.37,
-   "upDollars": -1768.63,
-   "upPct": -17.7,
+   "equity": 8238.38,
+   "upDollars": -1761.62,
+   "upPct": -17.6,
    "realised": -2081.09,
    "trades": 65,
    "winPct": 34,
@@ -4484,19 +4483,42 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 136.0767
+     "lastPrice": 135.1743
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 36.71
+     "lastPrice": 36.94
     },
     {
      "symbol": "QNT",
      "shares": 15,
      "entryPrice": 51.21,
-     "lastPrice": 53.35
+     "lastPrice": 53.75
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-trend-break-15",
+   "name": "His: Trend line v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 7864.23,
+   "upDollars": -2135.77,
+   "upPct": -21.4,
+   "realised": -2261.59,
+   "trades": 74,
+   "winPct": 28,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "ABTS",
+     "shares": 5543,
+     "entryPrice": 0.1281,
+     "lastPrice": 0.1508
     }
    ],
    "lastTrade": null
@@ -4518,71 +4540,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-shelf-prior-low",
-   "name": "His: Shelf v: low before the flush",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 7783.71,
-   "upDollars": -2216.29,
-   "upPct": -22.2,
-   "realised": -2115.79,
-   "trades": 120,
-   "winPct": 28,
-   "open": 4,
-   "positions": [
-    {
-     "symbol": "DFNS",
-     "shares": 560,
-     "entryPrice": 1.41,
-     "lastPrice": 1.3988
-    },
-    {
-     "symbol": "POLA",
-     "shares": 2566,
-     "entryPrice": 0.3044,
-     "lastPrice": 0.2966
-    },
-    {
-     "symbol": "JEM",
-     "shares": 350,
-     "entryPrice": 2.24,
-     "lastPrice": 2.07
-    },
-    {
-     "symbol": "EVRL",
-     "shares": 492,
-     "entryPrice": 1.59,
-     "lastPrice": 1.5601
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-trend-break-15",
-   "name": "His: Trend line v: break (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 7738.41,
-   "upDollars": -2261.59,
-   "upPct": -22.6,
-   "realised": -2261.59,
-   "trades": 74,
-   "winPct": 28,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-trend-break-5",
    "name": "His: Trend line v: break (5-min)",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7630.1,
-   "upDollars": -2369.9,
-   "upPct": -23.7,
+   "equity": 7644.97,
+   "upDollars": -2355.03,
+   "upPct": -23.6,
    "realised": -2344.86,
    "trades": 143,
    "winPct": 28,
@@ -4592,7 +4557,42 @@
      "symbol": "POLA",
      "shares": 2479,
      "entryPrice": 0.3067,
-     "lastPrice": 0.2966
+     "lastPrice": 0.3026
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-shelf-prior-low",
+   "name": "His: Shelf v: low before the flush",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 7638.57,
+   "upDollars": -2361.43,
+   "upPct": -23.6,
+   "realised": -2292.61,
+   "trades": 122,
+   "winPct": 28,
+   "open": 3,
+   "positions": [
+    {
+     "symbol": "DFNS",
+     "shares": 560,
+     "entryPrice": 1.41,
+     "lastPrice": 1.35
+    },
+    {
+     "symbol": "POLA",
+     "shares": 2566,
+     "entryPrice": 0.3044,
+     "lastPrice": 0.3026
+    },
+    {
+     "symbol": "EVRL",
+     "shares": 510,
+     "entryPrice": 1.5,
+     "lastPrice": 1.44
     }
    ],
    "lastTrade": null
@@ -4634,25 +4634,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7357.32,
-   "upDollars": -2642.68,
-   "upPct": -26.4,
-   "realised": -2624.2,
-   "trades": 126,
+   "equity": 7315.71,
+   "upDollars": -2684.29,
+   "upPct": -26.8,
+   "realised": -2662.93,
+   "trades": 127,
    "winPct": 27,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "DFNS",
      "shares": 534,
      "entryPrice": 1.4,
-     "lastPrice": 1.3988
-    },
-    {
-     "symbol": "GPRO",
-     "shares": 1274,
-     "entryPrice": 0.5764,
-     "lastPrice": 0.5624
+     "lastPrice": 1.36
     }
    ],
    "lastTrade": null
@@ -4695,11 +4689,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6922.6,
-   "upDollars": -3077.4,
-   "upPct": -30.8,
-   "realised": -3062.91,
-   "trades": 140,
+   "equity": 6802.74,
+   "upDollars": -3197.26,
+   "upPct": -32,
+   "realised": -3165.51,
+   "trades": 141,
    "winPct": 34,
    "open": 2,
    "positions": [
@@ -4707,13 +4701,13 @@
      "symbol": "POLA",
      "shares": 2274,
      "entryPrice": 0.3058,
-     "lastPrice": 0.2966
+     "lastPrice": 0.2972
     },
     {
      "symbol": "YMAT",
      "shares": 1693,
      "entryPrice": 0.3975,
-     "lastPrice": 0.4013
+     "lastPrice": 0.3903
     }
    ],
    "lastTrade": null
@@ -4740,11 +4734,11 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 6550.09,
-   "upDollars": -3449.91,
-   "upPct": -34.5,
-   "realised": -3449.91,
-   "trades": 73,
+   "equity": 6453.21,
+   "upDollars": -3546.79,
+   "upPct": -35.5,
+   "realised": -3546.79,
+   "trades": 74,
    "winPct": 27,
    "open": 0,
    "positions": [],
@@ -4756,25 +4750,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6386.44,
-   "upDollars": -3613.56,
-   "upPct": -36.1,
-   "realised": -3597.35,
-   "trades": 163,
+   "equity": 6431.46,
+   "upDollars": -3568.54,
+   "upPct": -35.7,
+   "realised": -3571.87,
+   "trades": 165,
    "winPct": 20,
    "open": 2,
    "positions": [
     {
-     "symbol": "GPRO",
-     "shares": 1120,
-     "entryPrice": 0.57,
-     "lastPrice": 0.5624
+     "symbol": "SXTC",
+     "shares": 161,
+     "entryPrice": 3.99,
+     "lastPrice": 4.0826
     },
     {
-     "symbol": "EHGO",
-     "shares": 154,
-     "entryPrice": 4.16,
-     "lastPrice": 4.11
+     "symbol": "DPU",
+     "shares": 585,
+     "entryPrice": 1.1,
+     "lastPrice": 1.0802
     }
    ],
    "lastTrade": null
@@ -4849,11 +4843,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 4779.16,
-   "upDollars": -5220.84,
-   "upPct": -52.2,
-   "realised": -5220.84,
-   "trades": 238,
+   "equity": 4722.04,
+   "upDollars": -5277.96,
+   "upPct": -52.8,
+   "realised": -5277.96,
+   "trades": 239,
    "winPct": 26,
    "open": 0,
    "positions": [],
@@ -4865,25 +4859,37 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 4437.6,
-   "upDollars": -5562.4,
-   "upPct": -55.6,
-   "realised": -5561.03,
-   "trades": 210,
+   "equity": 4352.64,
+   "upDollars": -5647.36,
+   "upPct": -56.5,
+   "realised": -5616.17,
+   "trades": 211,
    "winPct": 33,
-   "open": 2,
+   "open": 4,
    "positions": [
     {
      "symbol": "YMAT",
      "shares": 1164,
      "entryPrice": 0.3956,
-     "lastPrice": 0.3952
+     "lastPrice": 0.3903
     },
     {
      "symbol": "GPRO",
      "shares": 790,
      "entryPrice": 0.563548264536174,
-     "lastPrice": 0.5624
+     "lastPrice": 0.5365
+    },
+    {
+     "symbol": "BFLR",
+     "shares": 30369,
+     "entryPrice": 0.0146,
+     "lastPrice": 0.0147
+    },
+    {
+     "symbol": "INV",
+     "shares": 3043,
+     "entryPrice": 0.14,
+     "lastPrice": 0.1378
     }
    ],
    "lastTrade": null
@@ -4894,11 +4900,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3771.52,
-   "upDollars": -6228.48,
-   "upPct": -62.3,
-   "realised": -6228.48,
-   "trades": 374,
+   "equity": 3758.46,
+   "upDollars": -6241.54,
+   "upPct": -62.4,
+   "realised": -6241.54,
+   "trades": 375,
    "winPct": 18,
    "open": 0,
    "positions": [],
@@ -4926,25 +4932,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3288.38,
-   "upDollars": -6711.62,
-   "upPct": -67.1,
-   "realised": -6710.03,
-   "trades": 356,
+   "equity": 3258.43,
+   "upDollars": -6741.57,
+   "upPct": -67.4,
+   "realised": -6737.52,
+   "trades": 358,
    "winPct": 28,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
-     "symbol": "POLA",
-     "shares": 1097,
-     "entryPrice": 0.2982,
-     "lastPrice": 0.2966
-    },
-    {
      "symbol": "YMAT",
-     "shares": 822,
-     "entryPrice": 0.4011,
-     "lastPrice": 0.4013
+     "shares": 826,
+     "entryPrice": 0.3952,
+     "lastPrice": 0.3903
     }
    ],
    "lastTrade": null
@@ -4971,19 +4971,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2959.9,
-   "upDollars": -7040.1,
-   "upPct": -70.4,
-   "realised": -7057.86,
-   "trades": 523,
+   "equity": 2968,
+   "upDollars": -7032,
+   "upPct": -70.3,
+   "realised": -7011.24,
+   "trades": 524,
    "winPct": 25,
    "open": 1,
    "positions": [
     {
-     "symbol": "EHGO",
-     "shares": 74,
-     "entryPrice": 3.87,
-     "lastPrice": 4.11
+     "symbol": "ABTS",
+     "shares": 1940,
+     "entryPrice": 0.1615,
+     "lastPrice": 0.1508
     }
    ],
    "lastTrade": null
