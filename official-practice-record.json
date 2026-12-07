@@ -1,41 +1,12 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-07",
- "asOfAt": 1796634585978,
+ "asOfAt": 1796635489399,
  "sessionStatus": "in-progress",
- "publishedAt": 1796634585978,
+ "publishedAt": 1796635489399,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
-  {
-   "styleId": "auto-practice-takeoff",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 10895.54,
-   "upDollars": 895.54,
-   "upPct": 9,
-   "realised": 864.95,
-   "trades": 27,
-   "winPct": 48,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "SLN",
-     "shares": 50,
-     "entryPrice": 19.6,
-     "lastPrice": 19.95
-    },
-    {
-     "symbol": "BRZE",
-     "shares": 11,
-     "entryPrice": 45.4,
-     "lastPrice": 46.59
-    }
-   ],
-   "lastTrade": null
-  },
   {
    "styleId": "short-lane-spike80",
    "name": "PRETEND - Short the +80% spiker",
@@ -49,6 +20,35 @@
    "winPct": 63,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-takeoff",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 10886.8,
+   "upDollars": 886.8,
+   "upPct": 8.9,
+   "realised": 864.95,
+   "trades": 27,
+   "winPct": 48,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "SLN",
+     "shares": 50,
+     "entryPrice": 19.6,
+     "lastPrice": 19.7752
+    },
+    {
+     "symbol": "BRZE",
+     "shares": 11,
+     "entryPrice": 45.4,
+     "lastPrice": 46.59
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3887,29 +3887,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-flat-top-5",
-   "name": "His: Flat top v: break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 8975.55,
-   "upDollars": -1024.45,
-   "upPct": -10.2,
-   "realised": -1072.42,
-   "trades": 41,
-   "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TAOP",
-     "shares": 3838,
-     "entryPrice": 0.2084,
-     "lastPrice": 0.2209
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-takeoff-any-price",
    "name": "Takeoff - any price",
    "kind": "official",
@@ -3926,30 +3903,53 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-flat-top-5",
+   "name": "His: Flat top v: break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 8938.33,
+   "upDollars": -1061.67,
+   "upPct": -10.6,
+   "realised": -1072.42,
+   "trades": 41,
+   "winPct": 29,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TAOP",
+     "shares": 3838,
+     "entryPrice": 0.2084,
+     "lastPrice": 0.2112
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-cookie-monster-liquid",
    "name": "Cookie Monster (liquid list)",
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8822.15,
-   "upDollars": -1177.85,
+   "equity": 8824.25,
+   "upDollars": -1175.75,
    "upPct": -11.8,
    "realised": -1173.7,
    "trades": 1107,
    "winPct": 42,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 144.95,
-     "lastPrice": 144.67
+     "lastPrice": 144.7916
     },
     {
      "symbol": "SPDN",
      "shares": 92,
      "entryPrice": 8.94,
-     "lastPrice": 8.93
+     "lastPrice": 8.919
     },
     {
      "symbol": "CVS",
@@ -3961,13 +3961,13 @@
      "symbol": "BKNG",
      "shares": 5,
      "entryPrice": 150.5,
-     "lastPrice": 150.66
+     "lastPrice": 150.87
     },
     {
      "symbol": "NEE",
      "shares": 10,
      "entryPrice": 87.44,
-     "lastPrice": 87.5
+     "lastPrice": 87.46
     },
     {
      "symbol": "T",
@@ -3985,13 +3985,19 @@
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 64.615,
-     "lastPrice": 64.46
+     "lastPrice": 64.6
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.8,
-     "lastPrice": 46.8507
+     "lastPrice": 46.86
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 137.09,
+     "lastPrice": 137.0465
     }
    ],
    "lastTrade": null
@@ -4093,9 +4099,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8171.72,
-   "upDollars": -1828.28,
-   "upPct": -18.3,
+   "equity": 8176.36,
+   "upDollars": -1823.64,
+   "upPct": -18.2,
    "realised": -2097.74,
    "trades": 67,
    "winPct": 34,
@@ -4111,7 +4117,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.97
+     "lastPrice": 15.09
     },
     {
      "symbol": "AZTA",
@@ -4129,7 +4135,7 @@
      "symbol": "ACM",
      "shares": 11,
      "entryPrice": 80.48,
-     "lastPrice": 77.7549
+     "lastPrice": 78
     },
     {
      "symbol": "GAP",
@@ -4141,13 +4147,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 145
+     "lastPrice": 146
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 37.834
+     "lastPrice": 37.5318
     }
    ],
    "lastTrade": null
@@ -4158,14 +4164,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7598.84,
-   "upDollars": -2401.16,
+   "equity": 7598.99,
+   "upDollars": -2401.01,
    "upPct": -24,
    "realised": -2401.16,
    "trades": 29,
    "winPct": 17,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "WFF",
+     "shares": 723,
+     "entryPrice": 1.04,
+     "lastPrice": 1.0402
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4200,22 +4213,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-trend-break-15",
-   "name": "His: Trend line v: break (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 6667.89,
-   "upDollars": -3332.11,
-   "upPct": -33.3,
-   "realised": -3332.11,
-   "trades": 108,
-   "winPct": 31,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-clean-orb",
    "name": "His: Clean opening break",
    "kind": "official",
@@ -4245,6 +4242,29 @@
    "winPct": 19,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-trend-break-15",
+   "name": "His: Trend line v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 6550.22,
+   "upDollars": -3449.78,
+   "upPct": -34.5,
+   "realised": -3400.72,
+   "trades": 109,
+   "winPct": 30,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "AMOD",
+     "shares": 6290,
+     "entryPrice": 0.1005,
+     "lastPrice": 0.0927
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4301,9 +4321,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6178.49,
-   "upDollars": -3821.51,
-   "upPct": -38.2,
+   "equity": 6152.88,
+   "upDollars": -3847.12,
+   "upPct": -38.5,
    "realised": -3859,
    "trades": 187,
    "winPct": 26,
@@ -4313,25 +4333,9 @@
      "symbol": "TAOP",
      "shares": 2640,
      "entryPrice": 0.2067,
-     "lastPrice": 0.2209
+     "lastPrice": 0.2112
     }
    ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thin-wake-up",
-   "name": "His: Thin name wakes up",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 5951.15,
-   "upDollars": -4048.85,
-   "upPct": -40.5,
-   "realised": -4048.85,
-   "trades": 85,
-   "winPct": 27,
-   "open": 0,
-   "positions": [],
    "lastTrade": null
   },
   {
@@ -4367,36 +4371,46 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-thin-wake-up",
+   "name": "His: Thin name wakes up",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 5844.09,
+   "upDollars": -4155.91,
+   "upPct": -41.6,
+   "realised": -4155.91,
+   "trades": 86,
+   "winPct": 27,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-v-neckline-reclaim",
    "name": "His: Neckline v: reclaim",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5721.46,
-   "upDollars": -4278.54,
-   "upPct": -42.8,
-   "realised": -4284.22,
-   "trades": 202,
+   "equity": 5574.92,
+   "upDollars": -4425.08,
+   "upPct": -44.3,
+   "realised": -4392.98,
+   "trades": 204,
    "winPct": 33,
-   "open": 3,
+   "open": 2,
    "positions": [
-    {
-     "symbol": "ZCMD",
-     "shares": 1142,
-     "entryPrice": 0.45,
-     "lastPrice": 0.4601
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 6132,
-     "entryPrice": 0.0951,
-     "lastPrice": 0.0968
-    },
     {
      "symbol": "WFF",
      "shares": 539,
      "entryPrice": 1.06,
-     "lastPrice": 1.0298
+     "lastPrice": 1.0402
+    },
+    {
+     "symbol": "GSUN",
+     "shares": 3457,
+     "entryPrice": 0.1682,
+     "lastPrice": 0.162
     }
    ],
    "lastTrade": null
@@ -4407,25 +4421,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5516.99,
-   "upDollars": -4483.01,
-   "upPct": -44.8,
-   "realised": -4477.08,
-   "trades": 176,
+   "equity": 5509.45,
+   "upDollars": -4490.55,
+   "upPct": -44.9,
+   "realised": -4445.92,
+   "trades": 178,
    "winPct": 25,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "TAOP",
      "shares": 2374,
      "entryPrice": 0.23,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 5807,
-     "entryPrice": 0.0941,
-     "lastPrice": 0.0968
+     "lastPrice": 0.2112
     }
    ],
    "lastTrade": null
@@ -4452,14 +4460,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 4778.7,
-   "upDollars": -5221.3,
-   "upPct": -52.2,
+   "equity": 4774.24,
+   "upDollars": -5225.76,
+   "upPct": -52.3,
    "realised": -5221.3,
    "trades": 165,
    "winPct": 30,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "WFF",
+     "shares": 455,
+     "entryPrice": 1.05,
+     "lastPrice": 1.0402
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4484,25 +4499,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 4008,
-   "upDollars": -5992,
-   "upPct": -59.9,
-   "realised": -6027.52,
-   "trades": 290,
-   "winPct": 28,
-   "open": 2,
+   "equity": 3910.69,
+   "upDollars": -6089.31,
+   "upPct": -60.9,
+   "realised": -6096.99,
+   "trades": 292,
+   "winPct": 27,
+   "open": 1,
    "positions": [
     {
      "symbol": "TAOP",
      "shares": 1707,
      "entryPrice": 0.2067,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 4177,
-     "entryPrice": 0.0941,
-     "lastPrice": 0.0968
+     "lastPrice": 0.2112
     }
    ],
    "lastTrade": null
@@ -4529,31 +4538,31 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3532.13,
-   "upDollars": -6467.87,
-   "upPct": -64.7,
-   "realised": -6472.39,
-   "trades": 276,
-   "winPct": 25,
+   "equity": 3427.26,
+   "upDollars": -6572.74,
+   "upPct": -65.7,
+   "realised": -6529.36,
+   "trades": 278,
+   "winPct": 24,
    "open": 3,
    "positions": [
-    {
-     "symbol": "ZCMD",
-     "shares": 705,
-     "entryPrice": 0.4499,
-     "lastPrice": 0.4601
-    },
     {
      "symbol": "TAOP",
      "shares": 1516,
      "entryPrice": 0.23,
-     "lastPrice": 0.2209
+     "lastPrice": 0.2112
     },
     {
-     "symbol": "AMOD",
-     "shares": 3709,
-     "entryPrice": 0.0938,
-     "lastPrice": 0.0968
+     "symbol": "JEM",
+     "shares": 244,
+     "entryPrice": 1.4,
+     "lastPrice": 1.339
+    },
+    {
+     "symbol": "GSUN",
+     "shares": 2115,
+     "entryPrice": 0.1682,
+     "lastPrice": 0.1682
     }
    ],
    "lastTrade": null
@@ -4564,31 +4573,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3165.61,
-   "upDollars": -6834.39,
-   "upPct": -68.3,
-   "realised": -6835.69,
-   "trades": 405,
+   "equity": 3123.73,
+   "upDollars": -6876.27,
+   "upPct": -68.8,
+   "realised": -6850.7,
+   "trades": 408,
    "winPct": 18,
-   "open": 3,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "ZCMD",
-     "shares": 632,
-     "entryPrice": 0.4532,
-     "lastPrice": 0.4601
-    },
     {
      "symbol": "TAOP",
      "shares": 1360,
      "entryPrice": 0.23,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 3327,
-     "entryPrice": 0.094,
-     "lastPrice": 0.0968
+     "lastPrice": 0.2112
     }
    ],
    "lastTrade": null
@@ -4615,14 +4612,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2746.3,
-   "upDollars": -7253.7,
+   "equity": 2751.68,
+   "upDollars": -7248.32,
    "upPct": -72.5,
    "realised": -7253.7,
    "trades": 389,
    "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 78,
+     "entryPrice": 3.42,
+     "lastPrice": 3.489
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4631,25 +4635,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2640.5,
-   "upDollars": -7359.5,
-   "upPct": -73.6,
-   "realised": -7356.66,
-   "trades": 590,
+   "equity": 2561.3,
+   "upDollars": -7438.7,
+   "upPct": -74.4,
+   "realised": -7417.35,
+   "trades": 592,
    "winPct": 20,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "TAOP",
      "shares": 1136,
      "entryPrice": 0.23,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 2779,
-     "entryPrice": 0.0941,
-     "lastPrice": 0.0968
+     "lastPrice": 0.2112
     }
    ],
    "lastTrade": null
@@ -4660,31 +4658,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2381.26,
-   "upDollars": -7618.74,
-   "upPct": -76.2,
-   "realised": -7622.19,
-   "trades": 566,
+   "equity": 2317.3,
+   "upDollars": -7682.7,
+   "upPct": -76.8,
+   "realised": -7663.49,
+   "trades": 568,
    "winPct": 24,
-   "open": 3,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "ZCMD",
-     "shares": 475,
-     "entryPrice": 0.448,
-     "lastPrice": 0.4601
-    },
     {
      "symbol": "TAOP",
      "shares": 1022,
      "entryPrice": 0.23,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 2500,
-     "entryPrice": 0.094,
-     "lastPrice": 0.0968
+     "lastPrice": 0.2112
     }
    ],
    "lastTrade": null
@@ -4695,11 +4681,11 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 1548.3,
-   "upDollars": -8451.7,
-   "upPct": -84.5,
-   "realised": -8451.7,
-   "trades": 385,
+   "equity": 1555.17,
+   "upDollars": -8444.83,
+   "upPct": -84.4,
+   "realised": -8444.83,
+   "trades": 386,
    "winPct": 14,
    "open": 0,
    "positions": [],
