@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "asOfSession": "2026-12-07",
- "asOfAt": 1796691507949,
+ "asOfSession": "2026-12-08",
+ "asOfAt": 1796720844122,
  "sessionStatus": "in-progress",
- "publishedAt": 1796691507949,
+ "publishedAt": 1796720844122,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3575,77 +3575,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-cookie-monster-liquid",
-   "name": "Cookie Monster (liquid list)",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 8715.39,
-   "upDollars": -1284.61,
-   "upPct": -12.8,
-   "realised": -1262.53,
-   "trades": 1155,
-   "winPct": 42,
-   "open": 9,
-   "positions": [
-    {
-     "symbol": "MRK",
-     "shares": 6,
-     "entryPrice": 144.95,
-     "lastPrice": 142.8957
-    },
-    {
-     "symbol": "SPDN",
-     "shares": 92,
-     "entryPrice": 8.94,
-     "lastPrice": 9.03
-    },
-    {
-     "symbol": "CVS",
-     "shares": 10,
-     "entryPrice": 86.06,
-     "lastPrice": 83.93
-    },
-    {
-     "symbol": "NEE",
-     "shares": 10,
-     "entryPrice": 87.44,
-     "lastPrice": 87.02
-    },
-    {
-     "symbol": "PFE",
-     "shares": 30,
-     "entryPrice": 28.85,
-     "lastPrice": 28.92
-    },
-    {
-     "symbol": "NFLX",
-     "shares": 13,
-     "entryPrice": 58.88,
-     "lastPrice": 59.22
-    },
-    {
-     "symbol": "KO",
-     "shares": 4,
-     "entryPrice": 96.34,
-     "lastPrice": 96.4999
-    },
-    {
-     "symbol": "C",
-     "shares": 3,
-     "entryPrice": 115.26,
-     "lastPrice": 115.0214
-    },
-    {
-     "symbol": "TJX",
-     "shares": 2,
-     "entryPrice": 137.25,
-     "lastPrice": 137.76
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-gap-fill",
    "name": "Gap-Down Fill",
    "kind": "official",
@@ -3717,6 +3646,83 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-cookie-monster-liquid",
+   "name": "Cookie Monster (liquid list)",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 8703.42,
+   "upDollars": -1296.58,
+   "upPct": -13,
+   "realised": -1262.53,
+   "trades": 1155,
+   "winPct": 42,
+   "open": 10,
+   "positions": [
+    {
+     "symbol": "MRK",
+     "shares": 6,
+     "entryPrice": 144.95,
+     "lastPrice": 143.05
+    },
+    {
+     "symbol": "SPDN",
+     "shares": 92,
+     "entryPrice": 8.94,
+     "lastPrice": 8.97
+    },
+    {
+     "symbol": "CVS",
+     "shares": 10,
+     "entryPrice": 86.06,
+     "lastPrice": 83.7025
+    },
+    {
+     "symbol": "NEE",
+     "shares": 10,
+     "entryPrice": 87.44,
+     "lastPrice": 87.03
+    },
+    {
+     "symbol": "PFE",
+     "shares": 30,
+     "entryPrice": 28.85,
+     "lastPrice": 28.8636
+    },
+    {
+     "symbol": "NFLX",
+     "shares": 13,
+     "entryPrice": 58.88,
+     "lastPrice": 59.1967
+    },
+    {
+     "symbol": "KO",
+     "shares": 4,
+     "entryPrice": 96.34,
+     "lastPrice": 95.9
+    },
+    {
+     "symbol": "C",
+     "shares": 3,
+     "entryPrice": 115.26,
+     "lastPrice": 115.24
+    },
+    {
+     "symbol": "TJX",
+     "shares": 2,
+     "entryPrice": 137.25,
+     "lastPrice": 137.27
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 134.2,
+     "lastPrice": 134.12
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-cookie-monster-full",
    "name": "Cookie Monster (all readings)",
    "kind": "official",
@@ -3770,9 +3776,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7753.13,
-   "upDollars": -2246.87,
-   "upPct": -22.5,
+   "equity": 7787.97,
+   "upDollars": -2212.03,
+   "upPct": -22.1,
    "realised": -2334.28,
    "trades": 70,
    "winPct": 33,
@@ -3788,7 +3794,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.2007
+     "lastPrice": 14.31
     },
     {
      "symbol": "AZTA",
@@ -3812,19 +3818,19 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 20.2266
+     "lastPrice": 20.37
     },
     {
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 140.3557
+     "lastPrice": 144.07
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.6
+     "lastPrice": 34.8912
     }
    ],
    "lastTrade": null
@@ -3888,8 +3894,15 @@
    "realised": -3611.27,
    "trades": 104,
    "winPct": 24,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 208,
+     "entryPrice": 3.1,
+     "lastPrice": 3.1
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4010,14 +4023,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5359.55,
-   "upDollars": -4640.45,
+   "equity": 5364.87,
+   "upDollars": -4635.13,
    "upPct": -46.4,
    "realised": -4640.45,
    "trades": 232,
    "winPct": 27,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "DAIC",
+     "shares": 967,
+     "entryPrice": 0.5482,
+     "lastPrice": 0.5537
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4122,14 +4142,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3454.17,
-   "upDollars": -6545.83,
-   "upPct": -65.5,
+   "equity": 3463.96,
+   "upDollars": -6536.04,
+   "upPct": -65.4,
    "realised": -6545.83,
    "trades": 337,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "OLOX",
+     "shares": 1614,
+     "entryPrice": 0.2076,
+     "lastPrice": 0.2136
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 1089,
+     "entryPrice": 0.3091,
+     "lastPrice": 0.3092
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4154,14 +4187,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2802.97,
-   "upDollars": -7197.03,
+   "equity": 2799.67,
+   "upDollars": -7200.33,
    "upPct": -72,
    "realised": -7197.03,
    "trades": 321,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "OLOX",
+     "shares": 1309,
+     "entryPrice": 0.2051,
+     "lastPrice": 0.2136
+    },
+    {
+     "symbol": "LGHL",
+     "shares": 259,
+     "entryPrice": 1.03,
+     "lastPrice": 0.9743
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4186,14 +4232,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2537,
-   "upDollars": -7463,
-   "upPct": -74.6,
+   "equity": 2545.73,
+   "upDollars": -7454.27,
+   "upPct": -74.5,
    "realised": -7463,
    "trades": 482,
    "winPct": 18,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "OLOX",
+     "shares": 1185,
+     "entryPrice": 0.2063,
+     "lastPrice": 0.2136
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 800,
+     "entryPrice": 0.3091,
+     "lastPrice": 0.3092
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4208,8 +4267,15 @@
    "realised": -7815.56,
    "trades": 435,
    "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 71,
+     "entryPrice": 3.12,
+     "lastPrice": 3.12
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4218,14 +4284,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2103.32,
-   "upDollars": -7896.68,
-   "upPct": -79,
+   "equity": 2109.11,
+   "upDollars": -7890.89,
+   "upPct": -78.9,
    "realised": -7896.68,
    "trades": 677,
    "winPct": 20,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "OLOX",
+     "shares": 982,
+     "entryPrice": 0.2077,
+     "lastPrice": 0.2136
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 663,
+     "entryPrice": 0.3091,
+     "lastPrice": 0.3091
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4234,14 +4313,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1850.6,
-   "upDollars": -8149.4,
-   "upPct": -81.5,
+   "equity": 1868.03,
+   "upDollars": -8131.97,
+   "upPct": -81.3,
    "realised": -8149.4,
    "trades": 604,
    "winPct": 23,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "OLOX",
+     "shares": 2161,
+     "entryPrice": 0.2056,
+     "lastPrice": 0.2136
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 1469,
+     "entryPrice": 0.3091,
+     "lastPrice": 0.3092
+    }
+   ],
    "lastTrade": null
   },
   {
