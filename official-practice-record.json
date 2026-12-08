@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-08",
- "asOfAt": 1796726262067,
+ "asOfAt": 1796727165339,
  "sessionStatus": "in-progress",
- "publishedAt": 1796726262067,
+ "publishedAt": 1796727165339,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,9 +28,9 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10884.28,
-   "upDollars": 884.28,
-   "upPct": 8.8,
+   "equity": 10897.39,
+   "upDollars": 897.39,
+   "upPct": 9,
    "realised": 864.95,
    "trades": 27,
    "winPct": 48,
@@ -52,7 +52,7 @@
      "symbol": "FGL",
      "shares": 544,
      "entryPrice": 1,
-     "lastPrice": 0.9759
+     "lastPrice": 1
     }
    ],
    "lastTrade": null
@@ -1280,6 +1280,29 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-fifty-touch",
+   "name": "His: 50 retest v: touch",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9970.52,
+   "upDollars": -29.48,
+   "upPct": -0.3,
+   "realised": -55.4,
+   "trades": 42,
+   "winPct": 38,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 324,
+     "entryPrice": 3.03,
+     "lastPrice": 3.11
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-cross-9-daily",
    "name": "His: Rule 1: cross the 9 (daily)",
    "kind": "official",
@@ -1838,29 +1861,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-fifty-touch",
-   "name": "His: 50 retest v: touch",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9931.64,
-   "upDollars": -68.36,
-   "upPct": -0.7,
-   "realised": -55.4,
-   "trades": 42,
-   "winPct": 38,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TWG",
-     "shares": 324,
-     "entryPrice": 3.03,
-     "lastPrice": 2.99
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-the-stack-daily-traj",
    "name": "His: The Stack (daily, trajectory up)",
    "kind": "official",
@@ -2109,6 +2109,22 @@
      "lastPrice": 112.405
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-peek-big3",
+   "name": "His: Peek around v: big 3x",
+   "kind": "official",
+   "startedOn": "2026-12-02",
+   "startingCash": 10000,
+   "equity": 9913.43,
+   "upDollars": -86.57,
+   "upPct": -0.9,
+   "realised": -86.57,
+   "trades": 14,
+   "winPct": 43,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -2425,29 +2441,6 @@
      "shares": 55,
      "entryPrice": 17.77,
      "lastPrice": 17.715
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-peek-big3",
-   "name": "His: Peek around v: big 3x",
-   "kind": "official",
-   "startedOn": "2026-12-02",
-   "startingCash": 10000,
-   "equity": 9894.19,
-   "upDollars": -105.81,
-   "upPct": -1.1,
-   "realised": -121.2,
-   "trades": 13,
-   "winPct": 38,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FFAI",
-     "shares": 9619,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
     }
    ],
    "lastTrade": null
@@ -2943,6 +2936,29 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-fifty-near",
+   "name": "His: 50 retest v: within 1%",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9827.74,
+   "upDollars": -172.26,
+   "upPct": -1.7,
+   "realised": -207.46,
+   "trades": 55,
+   "winPct": 35,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 320,
+     "entryPrice": 3,
+     "lastPrice": 3.11
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "short-lane-rebreak3",
    "name": "PRETEND - Short the third breakout",
    "kind": "official",
@@ -3124,29 +3140,6 @@
      "shares": 7,
      "entryPrice": 139.11,
      "lastPrice": 137.32999999999998
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-fifty-near",
-   "name": "His: 50 retest v: within 1%",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9789.34,
-   "upDollars": -210.66,
-   "upPct": -2.1,
-   "realised": -207.46,
-   "trades": 55,
-   "winPct": 35,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TWG",
-     "shares": 320,
-     "entryPrice": 3,
-     "lastPrice": 2.99
     }
    ],
    "lastTrade": null
@@ -3511,21 +3504,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9433.04,
-   "upDollars": -566.96,
-   "upPct": -5.7,
-   "realised": -581.64,
-   "trades": 14,
-   "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FFAI",
-     "shares": 9170,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
-    }
-   ],
+   "equity": 9440.37,
+   "upDollars": -559.63,
+   "upPct": -5.6,
+   "realised": -559.63,
+   "trades": 15,
+   "winPct": 33,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3534,9 +3520,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9229.23,
-   "upDollars": -770.77,
-   "upPct": -7.7,
+   "equity": 9265.83,
+   "upDollars": -734.17,
+   "upPct": -7.3,
    "realised": -749.42,
    "trades": 40,
    "winPct": 30,
@@ -3546,7 +3532,7 @@
      "symbol": "TWG",
      "shares": 305,
      "entryPrice": 3.06,
-     "lastPrice": 2.99
+     "lastPrice": 3.11
     }
    ],
    "lastTrade": null
@@ -3557,21 +3543,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 9146.25,
-   "upDollars": -853.75,
-   "upPct": -8.5,
-   "realised": -867.97,
-   "trades": 42,
-   "winPct": 36,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FFAI",
-     "shares": 8891,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
-    }
-   ],
+   "equity": 9164.04,
+   "upDollars": -835.96,
+   "upPct": -8.4,
+   "realised": -835.96,
+   "trades": 43,
+   "winPct": 37,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3586,6 +3565,22 @@
    "realised": -988.09,
    "trades": 38,
    "winPct": 24,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-peek-big15",
+   "name": "His: Peek around v: big 1.5x",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 8711.96,
+   "upDollars": -1288.04,
+   "upPct": -12.9,
+   "realised": -1288.04,
+   "trades": 43,
+   "winPct": 28,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -3667,13 +3662,13 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8702.04,
-   "upDollars": -1297.96,
+   "equity": 8698.6,
+   "upDollars": -1301.4,
    "upPct": -13,
-   "realised": -1272.49,
-   "trades": 1159,
+   "realised": -1272.97,
+   "trades": 1160,
    "winPct": 42,
-   "open": 10,
+   "open": 9,
    "positions": [
     {
      "symbol": "MRK",
@@ -3685,7 +3680,7 @@
      "symbol": "SPDN",
      "shares": 92,
      "entryPrice": 8.94,
-     "lastPrice": 8.99
+     "lastPrice": 8.9901
     },
     {
      "symbol": "CVS",
@@ -3697,7 +3692,7 @@
      "symbol": "NEE",
      "shares": 10,
      "entryPrice": 87.44,
-     "lastPrice": 87.18
+     "lastPrice": 87.3202
     },
     {
      "symbol": "PFE",
@@ -3709,13 +3704,13 @@
      "symbol": "NFLX",
      "shares": 13,
      "entryPrice": 58.88,
-     "lastPrice": 59.1837
+     "lastPrice": 59.1688
     },
     {
      "symbol": "KO",
      "shares": 4,
      "entryPrice": 96.34,
-     "lastPrice": 96.01
+     "lastPrice": 96.03
     },
     {
      "symbol": "C",
@@ -3727,36 +3722,7 @@
      "symbol": "TJX",
      "shares": 2,
      "entryPrice": 137.25,
-     "lastPrice": 138.4
-    },
-    {
-     "symbol": "NVDA",
-     "shares": 6,
-     "entryPrice": 132.76,
-     "lastPrice": 132.6727
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-peek-big15",
-   "name": "His: Peek around v: big 1.5x",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 8695.05,
-   "upDollars": -1304.95,
-   "upPct": -13,
-   "realised": -1318.47,
-   "trades": 42,
-   "winPct": 26,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FFAI",
-     "shares": 8453,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
+     "lastPrice": 136.01
     }
    ],
    "lastTrade": null
@@ -3783,25 +3749,19 @@
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 8590.03,
-   "upDollars": -1409.97,
-   "upPct": -14.1,
-   "realised": -1349.62,
-   "trades": 35,
-   "winPct": 29,
-   "open": 2,
+   "equity": 8531.16,
+   "upDollars": -1468.84,
+   "upPct": -14.7,
+   "realised": -1477.4,
+   "trades": 36,
+   "winPct": 28,
+   "open": 1,
    "positions": [
     {
      "symbol": "FGL",
      "shares": 865,
      "entryPrice": 0.9901,
-     "lastPrice": 0.9759
-    },
-    {
-     "symbol": "ZBAO",
-     "shares": 6085,
-     "entryPrice": 0.14,
-     "lastPrice": 0.1321
+     "lastPrice": 1
     }
    ],
    "lastTrade": null
@@ -3844,9 +3804,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7784.09,
-   "upDollars": -2215.91,
-   "upPct": -22.2,
+   "equity": 7774.3,
+   "upDollars": -2225.7,
+   "upPct": -22.3,
    "realised": -2334.28,
    "trades": 70,
    "winPct": 33,
@@ -3862,7 +3822,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.3
+     "lastPrice": 14.2628
     },
     {
      "symbol": "AZTA",
@@ -3898,7 +3858,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.9466
+     "lastPrice": 34.5928
     }
    ],
    "lastTrade": null
@@ -3956,9 +3916,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6302.41,
-   "upDollars": -3697.59,
-   "upPct": -37,
+   "equity": 6327.37,
+   "upDollars": -3672.63,
+   "upPct": -36.7,
    "realised": -3674.71,
    "trades": 105,
    "winPct": 24,
@@ -3968,7 +3928,7 @@
      "symbol": "TWG",
      "shares": 208,
      "entryPrice": 3.1,
-     "lastPrice": 2.99
+     "lastPrice": 3.11
     }
    ],
    "lastTrade": null
@@ -4027,9 +3987,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5696.42,
-   "upDollars": -4303.58,
-   "upPct": -43,
+   "equity": 5684.7,
+   "upDollars": -4315.3,
+   "upPct": -43.2,
    "realised": -4312.86,
    "trades": 230,
    "winPct": 29,
@@ -4039,7 +3999,7 @@
      "symbol": "POAS",
      "shares": 232,
      "entryPrice": 2.31,
-     "lastPrice": 2.35
+     "lastPrice": 2.2995
     }
    ],
    "lastTrade": null
@@ -4050,14 +4010,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5519.94,
-   "upDollars": -4480.06,
-   "upPct": -44.8,
+   "equity": 5530.74,
+   "upDollars": -4469.26,
+   "upPct": -44.7,
    "realised": -4480.06,
    "trades": 136,
    "winPct": 29,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TWG",
+     "shares": 180,
+     "entryPrice": 3.05,
+     "lastPrice": 3.11
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4098,25 +4065,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5269.95,
-   "upDollars": -4730.05,
-   "upPct": -47.3,
-   "realised": -4708.05,
-   "trades": 233,
+   "equity": 5231.11,
+   "upDollars": -4768.89,
+   "upPct": -47.7,
+   "realised": -4780.38,
+   "trades": 234,
    "winPct": 27,
-   "open": 2,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "DAIC",
-     "shares": 967,
-     "entryPrice": 0.5482,
-     "lastPrice": 0.53
-    },
     {
      "symbol": "TWG",
      "shares": 175,
      "entryPrice": 3.015126050420168,
-     "lastPrice": 2.99
+     "lastPrice": 3.0808
     }
    ],
    "lastTrade": null
@@ -4127,19 +4088,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4924.21,
-   "upDollars": -5075.79,
-   "upPct": -50.8,
-   "realised": -5084.91,
-   "trades": 182,
+   "equity": 4900.14,
+   "upDollars": -5099.86,
+   "upPct": -51,
+   "realised": -5066.2,
+   "trades": 183,
    "winPct": 23,
    "open": 1,
    "positions": [
     {
-     "symbol": "FFAI",
-     "shares": 4799,
-     "entryPrice": 0.1024,
-     "lastPrice": 0.1043
+     "symbol": "NXAT",
+     "shares": 1451,
+     "entryPrice": 0.3399,
+     "lastPrice": 0.3167
     }
    ],
    "lastTrade": null
@@ -4150,19 +4111,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4699.41,
-   "upDollars": -5300.59,
-   "upPct": -53,
-   "realised": -5307.93,
-   "trades": 242,
-   "winPct": 27,
-   "open": 1,
+   "equity": 4769.04,
+   "upDollars": -5230.96,
+   "upPct": -52.3,
+   "realised": -5291.43,
+   "trades": 243,
+   "winPct": 28,
+   "open": 2,
    "positions": [
     {
-     "symbol": "FFAI",
-     "shares": 4583,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
+     "symbol": "ZCMD",
+     "shares": 8623,
+     "entryPrice": 0.0548,
+     "lastPrice": 0.0533
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 1495,
+     "entryPrice": 0.309,
+     "lastPrice": 0.3581
     }
    ],
    "lastTrade": null
@@ -4173,12 +4140,12 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 4521.65,
-   "upDollars": -5478.35,
-   "upPct": -54.8,
-   "realised": -5478.35,
-   "trades": 279,
-   "winPct": 22,
+   "equity": 4469.14,
+   "upDollars": -5530.86,
+   "upPct": -55.3,
+   "realised": -5530.86,
+   "trades": 280,
+   "winPct": 21,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -4189,43 +4156,37 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4425.67,
-   "upDollars": -5574.33,
-   "upPct": -55.7,
-   "realised": -5616.12,
-   "trades": 247,
+   "equity": 4312.15,
+   "upDollars": -5687.85,
+   "upPct": -56.9,
+   "realised": -5719.92,
+   "trades": 250,
    "winPct": 32,
-   "open": 5,
+   "open": 4,
    "positions": [
     {
      "symbol": "POAS",
      "shares": 184,
      "entryPrice": 2.33,
-     "lastPrice": 2.35
+     "lastPrice": 2.2995
     },
     {
      "symbol": "CHGA",
      "shares": 368,
      "entryPrice": 1.23,
-     "lastPrice": 1.29
+     "lastPrice": 1.26
     },
     {
      "symbol": "JLHL",
      "shares": 40,
      "entryPrice": 11.01,
-     "lastPrice": 11.1222
+     "lastPrice": 11.11
     },
     {
      "symbol": "TWG",
      "shares": 151,
      "entryPrice": 2.96,
-     "lastPrice": 2.99
-    },
-    {
-     "symbol": "FFAI",
-     "shares": 4379,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
+     "lastPrice": 3.11
     }
    ],
    "lastTrade": null
@@ -4236,21 +4197,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 4076.64,
-   "upDollars": -5923.36,
+   "equity": 4084.6,
+   "upDollars": -5915.4,
    "upPct": -59.2,
-   "realised": -5929.73,
-   "trades": 192,
+   "realised": -5915.4,
+   "trades": 193,
    "winPct": 31,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FFAI",
-     "shares": 3982,
-     "entryPrice": 0.1027,
-     "lastPrice": 0.1043
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4259,9 +4213,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3851.66,
-   "upDollars": -6148.34,
-   "upPct": -61.5,
+   "equity": 3940.41,
+   "upDollars": -6059.59,
+   "upPct": -60.6,
    "realised": -6124.67,
    "trades": 287,
    "winPct": 17,
@@ -4271,19 +4225,19 @@
      "symbol": "MBIO",
      "shares": 1226,
      "entryPrice": 0.312,
-     "lastPrice": 0.2979
+     "lastPrice": 0.3581
     },
     {
      "symbol": "JLHL",
      "shares": 34,
      "entryPrice": 11.31,
-     "lastPrice": 11.1222
+     "lastPrice": 11.11
     },
     {
      "symbol": "TWG",
      "shares": 128,
      "entryPrice": 2.99,
-     "lastPrice": 2.99
+     "lastPrice": 3.11
     }
    ],
    "lastTrade": null
@@ -4305,6 +4259,65 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-stall-bottom",
+   "name": "His: Stall at the bottom",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 2834.34,
+   "upDollars": -7165.66,
+   "upPct": -71.7,
+   "realised": -7193.2,
+   "trades": 303,
+   "winPct": 31,
+   "open": 7,
+   "positions": [
+    {
+     "symbol": "CHGA",
+     "shares": 221,
+     "entryPrice": 1.23,
+     "lastPrice": 1.26
+    },
+    {
+     "symbol": "TWG",
+     "shares": 97,
+     "entryPrice": 2.87,
+     "lastPrice": 3.11
+    },
+    {
+     "symbol": "POAS",
+     "shares": 114,
+     "entryPrice": 2.46,
+     "lastPrice": 2.2995
+    },
+    {
+     "symbol": "MBIO",
+     "shares": 896,
+     "entryPrice": 0.31,
+     "lastPrice": 0.3262
+    },
+    {
+     "symbol": "FGL",
+     "shares": 282,
+     "entryPrice": 0.983,
+     "lastPrice": 1
+    },
+    {
+     "symbol": "ZCMD",
+     "shares": 5157,
+     "entryPrice": 0.0548,
+     "lastPrice": 0.0538
+    },
+    {
+     "symbol": "DPU",
+     "shares": 188,
+     "entryPrice": 1.49,
+     "lastPrice": 1.4994
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-five-percent-from-buy",
    "name": "Five Degrees (trail from the buy)",
    "kind": "official",
@@ -4321,63 +4334,16 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-stall-bottom",
-   "name": "His: Stall at the bottom",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 2797.53,
-   "upDollars": -7202.47,
-   "upPct": -72,
-   "realised": -7193.2,
-   "trades": 303,
-   "winPct": 31,
-   "open": 5,
-   "positions": [
-    {
-     "symbol": "CHGA",
-     "shares": 221,
-     "entryPrice": 1.23,
-     "lastPrice": 1.2502
-    },
-    {
-     "symbol": "TWG",
-     "shares": 97,
-     "entryPrice": 2.87,
-     "lastPrice": 2.99
-    },
-    {
-     "symbol": "POAS",
-     "shares": 114,
-     "entryPrice": 2.46,
-     "lastPrice": 2.35
-    },
-    {
-     "symbol": "MBIO",
-     "shares": 896,
-     "entryPrice": 0.31,
-     "lastPrice": 0.2979
-    },
-    {
-     "symbol": "FGL",
-     "shares": 282,
-     "entryPrice": 0.983,
-     "lastPrice": 0.9759
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-the-stack",
    "name": "His: The Stack (5-min)",
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2562.31,
-   "upDollars": -7437.69,
-   "upPct": -74.4,
-   "realised": -7437.69,
-   "trades": 329,
+   "equity": 2509.03,
+   "upDollars": -7490.97,
+   "upPct": -74.9,
+   "realised": -7490.97,
+   "trades": 330,
    "winPct": 25,
    "open": 0,
    "positions": [],
@@ -4389,14 +4355,27 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2379.49,
-   "upDollars": -7620.51,
-   "upPct": -76.2,
-   "realised": -7620.51,
-   "trades": 489,
+   "equity": 2364.46,
+   "upDollars": -7635.54,
+   "upPct": -76.4,
+   "realised": -7656.06,
+   "trades": 490,
    "winPct": 18,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "MBIO",
+     "shares": 744,
+     "entryPrice": 0.309,
+     "lastPrice": 0.3581
+    },
+    {
+     "symbol": "NXAT",
+     "shares": 690,
+     "entryPrice": 0.3399,
+     "lastPrice": 0.3167
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4405,11 +4384,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2088.13,
-   "upDollars": -7911.87,
-   "upPct": -79.1,
-   "realised": -7902.64,
-   "trades": 439,
+   "equity": 2034.72,
+   "upDollars": -7965.28,
+   "upPct": -79.7,
+   "realised": -7962.5,
+   "trades": 441,
    "winPct": 26,
    "open": 1,
    "positions": [
@@ -4417,7 +4396,7 @@
      "symbol": "TWG",
      "shares": 71,
      "entryPrice": 3.12,
-     "lastPrice": 2.99
+     "lastPrice": 3.0808
     }
    ],
    "lastTrade": null
@@ -4428,41 +4407,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1823.56,
-   "upDollars": -8176.44,
+   "equity": 1822.66,
+   "upDollars": -8177.34,
    "upPct": -81.8,
-   "realised": -8176.44,
-   "trades": 684,
+   "realised": -8245.74,
+   "trades": 685,
    "winPct": 20,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-full-bar-9",
-   "name": "His: Full bar over the 9 (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 1515.92,
-   "upDollars": -8484.08,
-   "upPct": -84.8,
-   "realised": -8495.81,
-   "trades": 614,
-   "winPct": 23,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
-     "symbol": "JLHL",
-     "shares": 35,
-     "entryPrice": 11.07,
-     "lastPrice": 11.1222
-    },
-    {
-     "symbol": "DPU",
-     "shares": 244,
-     "entryPrice": 1.58,
-     "lastPrice": 1.6206
+     "symbol": "MBIO",
+     "shares": 1393,
+     "entryPrice": 0.309,
+     "lastPrice": 0.3581
     }
    ],
    "lastTrade": null
@@ -4473,12 +4430,28 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 1475.99,
-   "upDollars": -8524.01,
-   "upPct": -85.2,
-   "realised": -8524.01,
-   "trades": 404,
+   "equity": 1464.35,
+   "upDollars": -8535.65,
+   "upPct": -85.4,
+   "realised": -8535.65,
+   "trades": 405,
    "winPct": 14,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-full-bar-9",
+   "name": "His: Full bar over the 9 (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 1432.51,
+   "upDollars": -8567.49,
+   "upPct": -85.7,
+   "realised": -8567.49,
+   "trades": 617,
+   "winPct": 23,
    "open": 0,
    "positions": [],
    "lastTrade": null
