@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-09",
- "asOfAt": 1796812867595,
+ "asOfAt": 1796813770701,
  "sessionStatus": "in-progress",
- "publishedAt": 1796812867595,
+ "publishedAt": 1796813770701,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3343,6 +3343,29 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-fifty-touch",
+   "name": "His: 50 retest v: touch",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 9716.43,
+   "upDollars": -283.57,
+   "upPct": -2.8,
+   "realised": -275,
+   "trades": 44,
+   "winPct": 36,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "AUID",
+     "shares": 1617,
+     "entryPrice": 0.5694,
+     "lastPrice": 0.5641
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-full-bar-9-daily",
    "name": "His: Rule 2: full bar over the 9 (daily)",
    "kind": "official",
@@ -3385,29 +3408,6 @@
      "shares": 35,
      "entryPrice": 27.26,
      "lastPrice": 27.314999999999998
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-fifty-touch",
-   "name": "His: 50 retest v: touch",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 9688.13,
-   "upDollars": -311.87,
-   "upPct": -3.1,
-   "realised": -275,
-   "trades": 44,
-   "winPct": 36,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "AUID",
-     "shares": 1617,
-     "entryPrice": 0.5694,
-     "lastPrice": 0.5466
     }
    ],
    "lastTrade": null
@@ -3595,9 +3595,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9359.61,
-   "upDollars": -640.39,
-   "upPct": -6.4,
+   "equity": 9386.93,
+   "upDollars": -613.07,
+   "upPct": -6.1,
    "realised": -613.23,
    "trades": 64,
    "winPct": 34,
@@ -3607,7 +3607,7 @@
      "symbol": "AUID",
      "shares": 1561,
      "entryPrice": 0.564,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
     }
    ],
    "lastTrade": null
@@ -3650,9 +3650,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 9013.09,
-   "upDollars": -986.91,
-   "upPct": -9.9,
+   "equity": 9040.62,
+   "upDollars": -959.38,
+   "upPct": -9.6,
    "realised": -955.47,
    "trades": 42,
    "winPct": 29,
@@ -3662,7 +3662,7 @@
      "symbol": "AUID",
      "shares": 1504,
      "entryPrice": 0.5667,
-     "lastPrice": 0.5458
+     "lastPrice": 0.5641
     }
    ],
    "lastTrade": null
@@ -3700,6 +3700,71 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-cookie-monster-liquid",
+   "name": "Cookie Monster (liquid list)",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 8607.58,
+   "upDollars": -1392.42,
+   "upPct": -13.9,
+   "realised": -1344.84,
+   "trades": 1203,
+   "winPct": 41,
+   "open": 8,
+   "positions": [
+    {
+     "symbol": "MRK",
+     "shares": 6,
+     "entryPrice": 144.95,
+     "lastPrice": 143.9
+    },
+    {
+     "symbol": "SPDN",
+     "shares": 92,
+     "entryPrice": 8.94,
+     "lastPrice": 9.03
+    },
+    {
+     "symbol": "CVS",
+     "shares": 10,
+     "entryPrice": 86.06,
+     "lastPrice": 83.29
+    },
+    {
+     "symbol": "NEE",
+     "shares": 10,
+     "entryPrice": 87.44,
+     "lastPrice": 85.9752
+    },
+    {
+     "symbol": "PFE",
+     "shares": 30,
+     "entryPrice": 28.85,
+     "lastPrice": 28.77
+    },
+    {
+     "symbol": "KO",
+     "shares": 4,
+     "entryPrice": 96.34,
+     "lastPrice": 97.32
+    },
+    {
+     "symbol": "C",
+     "shares": 3,
+     "entryPrice": 115.26,
+     "lastPrice": 112.49
+    },
+    {
+     "symbol": "TJX",
+     "shares": 2,
+     "entryPrice": 137.25,
+     "lastPrice": 137.04
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-takeoff-any-price",
    "name": "Takeoff - any price",
    "kind": "official",
@@ -3713,83 +3778,6 @@
    "winPct": 30,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-cookie-monster-liquid",
-   "name": "Cookie Monster (liquid list)",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 8599.54,
-   "upDollars": -1400.46,
-   "upPct": -14,
-   "realised": -1348.12,
-   "trades": 1201,
-   "winPct": 41,
-   "open": 10,
-   "positions": [
-    {
-     "symbol": "MRK",
-     "shares": 6,
-     "entryPrice": 144.95,
-     "lastPrice": 143.9
-    },
-    {
-     "symbol": "SPDN",
-     "shares": 92,
-     "entryPrice": 8.94,
-     "lastPrice": 9.0299
-    },
-    {
-     "symbol": "CVS",
-     "shares": 10,
-     "entryPrice": 86.06,
-     "lastPrice": 83.29
-    },
-    {
-     "symbol": "NEE",
-     "shares": 10,
-     "entryPrice": 87.44,
-     "lastPrice": 85.8246
-    },
-    {
-     "symbol": "PFE",
-     "shares": 30,
-     "entryPrice": 28.85,
-     "lastPrice": 28.79
-    },
-    {
-     "symbol": "KO",
-     "shares": 4,
-     "entryPrice": 96.34,
-     "lastPrice": 97.4
-    },
-    {
-     "symbol": "C",
-     "shares": 3,
-     "entryPrice": 115.26,
-     "lastPrice": 112.49
-    },
-    {
-     "symbol": "TJX",
-     "shares": 2,
-     "entryPrice": 137.25,
-     "lastPrice": 137.04
-    },
-    {
-     "symbol": "NVDA",
-     "shares": 6,
-     "entryPrice": 128.31,
-     "lastPrice": 127.9916
-    },
-    {
-     "symbol": "SNDK",
-     "shares": 10,
-     "entryPrice": 85.45,
-     "lastPrice": 85.2246
-    }
-   ],
    "lastTrade": null
   },
   {
@@ -3901,9 +3889,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7669.53,
-   "upDollars": -2330.47,
-   "upPct": -23.3,
+   "equity": 7684.12,
+   "upDollars": -2315.88,
+   "upPct": -23.2,
    "realised": -2416.96,
    "trades": 71,
    "winPct": 32,
@@ -3919,7 +3907,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.1303
+     "lastPrice": 15.24
     },
     {
      "symbol": "AZTA",
@@ -3943,7 +3931,7 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 135
+     "lastPrice": 135.4
     },
     {
      "symbol": "NTSK",
@@ -3961,13 +3949,13 @@
      "symbol": "TROO",
      "shares": 539,
      "entryPrice": 1.5,
-     "lastPrice": 1.5
+     "lastPrice": 1.51
     },
     {
      "symbol": "OMSW",
      "shares": 343,
      "entryPrice": 2.17,
-     "lastPrice": 2.03
+     "lastPrice": 2.0398
     }
    ],
    "lastTrade": null
@@ -3993,9 +3981,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7136.95,
-   "upDollars": -2863.05,
-   "upPct": -28.6,
+   "equity": 7157.79,
+   "upDollars": -2842.21,
+   "upPct": -28.4,
    "realised": -2839.11,
    "trades": 65,
    "winPct": 22,
@@ -4005,7 +3993,7 @@
      "symbol": "AUID",
      "shares": 1191,
      "entryPrice": 0.5667,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
     }
    ],
    "lastTrade": null
@@ -4144,31 +4132,37 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4558.78,
-   "upDollars": -5441.22,
-   "upPct": -54.4,
-   "realised": -5427.19,
-   "trades": 271,
+   "equity": 4577.63,
+   "upDollars": -5422.37,
+   "upPct": -54.2,
+   "realised": -5455.26,
+   "trades": 272,
    "winPct": 28,
-   "open": 3,
+   "open": 4,
    "positions": [
     {
      "symbol": "AUID",
      "shares": 833,
      "entryPrice": 0.5535,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
     },
     {
      "symbol": "TOPP",
      "shares": 1128,
      "entryPrice": 0.406,
-     "lastPrice": 0.3986
+     "lastPrice": 0.429
     },
     {
-     "symbol": "JTAI",
-     "shares": 665,
-     "entryPrice": 0.6843,
-     "lastPrice": 0.6844
+     "symbol": "GDHG",
+     "shares": 109,
+     "entryPrice": 4.1,
+     "lastPrice": 4.0683
+    },
+    {
+     "symbol": "RKTO",
+     "shares": 1427,
+     "entryPrice": 0.3189,
+     "lastPrice": 0.32
     }
    ],
    "lastTrade": null
@@ -4179,9 +4173,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4525.56,
-   "upDollars": -5474.44,
-   "upPct": -54.7,
+   "equity": 4538.99,
+   "upDollars": -5461.01,
+   "upPct": -54.6,
    "realised": -5460.32,
    "trades": 169,
    "winPct": 27,
@@ -4191,7 +4185,7 @@
      "symbol": "AUID",
      "shares": 767,
      "entryPrice": 0.565,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
     }
    ],
    "lastTrade": null
@@ -4202,14 +4196,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4379.96,
-   "upDollars": -5620.04,
-   "upPct": -56.2,
+   "equity": 4400.12,
+   "upDollars": -5599.88,
+   "upPct": -56,
    "realised": -5620.04,
    "trades": 286,
    "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "GDHG",
+     "shares": 112,
+     "entryPrice": 3.95,
+     "lastPrice": 4.13
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4234,9 +4235,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4062.04,
-   "upDollars": -5937.96,
-   "upPct": -59.4,
+   "equity": 4100.7,
+   "upDollars": -5899.3,
+   "upPct": -59,
    "realised": -5887.39,
    "trades": 224,
    "winPct": 23,
@@ -4246,13 +4247,13 @@
      "symbol": "OMSW",
      "shares": 198,
      "entryPrice": 2.07,
-     "lastPrice": 1.9796
+     "lastPrice": 2.0207
     },
     {
      "symbol": "GDHG",
      "shares": 99,
      "entryPrice": 4.09,
-     "lastPrice": 3.76
+     "lastPrice": 4.0683
     }
    ],
    "lastTrade": null
@@ -4263,31 +4264,37 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3945.83,
-   "upDollars": -6054.17,
-   "upPct": -60.5,
+   "equity": 3997.24,
+   "upDollars": -6002.76,
+   "upPct": -60,
    "realised": -6005,
    "trades": 295,
    "winPct": 28,
-   "open": 3,
+   "open": 4,
    "positions": [
     {
      "symbol": "AUID",
      "shares": 721,
      "entryPrice": 0.5575,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
     },
     {
      "symbol": "JEM",
      "shares": 608,
      "entryPrice": 0.6688,
-     "lastPrice": 0.6315
+     "lastPrice": 0.6325
     },
     {
      "symbol": "TOPP",
      "shares": 981,
      "entryPrice": 0.406,
-     "lastPrice": 0.387
+     "lastPrice": 0.429
+    },
+    {
+     "symbol": "GDHG",
+     "shares": 95,
+     "entryPrice": 4.1,
+     "lastPrice": 4.0683
     }
    ],
    "lastTrade": null
@@ -4298,14 +4305,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3629.06,
-   "upDollars": -6370.94,
-   "upPct": -63.7,
+   "equity": 3611.08,
+   "upDollars": -6388.92,
+   "upPct": -63.9,
    "realised": -6370.94,
    "trades": 222,
    "winPct": 32,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TOPP",
+     "shares": 856,
+     "entryPrice": 0.45,
+     "lastPrice": 0.429
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4314,19 +4328,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3542.23,
-   "upDollars": -6457.77,
+   "equity": 3535.13,
+   "upDollars": -6464.87,
    "upPct": -64.6,
    "realised": -6445.67,
    "trades": 287,
    "winPct": 31,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "AUID",
      "shares": 599,
      "entryPrice": 0.5668,
-     "lastPrice": 0.5466
+     "lastPrice": 0.5641
+    },
+    {
+     "symbol": "TOPP",
+     "shares": 837,
+     "entryPrice": 0.45,
+     "lastPrice": 0.429
     }
    ],
    "lastTrade": null
@@ -4369,11 +4389,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2721.17,
-   "upDollars": -7278.83,
-   "upPct": -72.8,
+   "equity": 2704.19,
+   "upDollars": -7295.81,
+   "upPct": -73,
    "realised": -7271.88,
-   "trades": 393,
+   "trades": 394,
    "winPct": 27,
    "open": 2,
    "positions": [
@@ -4381,13 +4401,13 @@
      "symbol": "JTAI",
      "shares": 337,
      "entryPrice": 0.7121,
-     "lastPrice": 0.6844
+     "lastPrice": 0.6472
     },
     {
-     "symbol": "OMSW",
-     "shares": 119,
-     "entryPrice": 2.01,
-     "lastPrice": 2.03
+     "symbol": "GDHG",
+     "shares": 65,
+     "entryPrice": 4.1,
+     "lastPrice": 4.0683
     }
    ],
    "lastTrade": null
@@ -4398,25 +4418,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2238.59,
-   "upDollars": -7761.41,
-   "upPct": -77.6,
+   "equity": 2230.29,
+   "upDollars": -7769.71,
+   "upPct": -77.7,
    "realised": -7751.93,
-   "trades": 351,
-   "winPct": 25,
+   "trades": 352,
+   "winPct": 24,
    "open": 2,
    "positions": [
     {
      "symbol": "JTAI",
      "shares": 278,
      "entryPrice": 0.7078,
-     "lastPrice": 0.6844
+     "lastPrice": 0.65
     },
     {
-     "symbol": "OMSW",
-     "shares": 98,
-     "entryPrice": 2.01,
-     "lastPrice": 1.9796
+     "symbol": "GDHG",
+     "shares": 54,
+     "entryPrice": 4.1,
+     "lastPrice": 4.0683
     }
    ],
    "lastTrade": null
@@ -4427,37 +4447,43 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2132.52,
-   "upDollars": -7867.48,
-   "upPct": -78.7,
+   "equity": 2136.61,
+   "upDollars": -7863.39,
+   "upPct": -78.6,
    "realised": -7831.86,
    "trades": 353,
    "winPct": 31,
-   "open": 4,
+   "open": 5,
    "positions": [
     {
      "symbol": "JEM",
      "shares": 345,
      "entryPrice": 0.634,
-     "lastPrice": 0.6315
+     "lastPrice": 0.6303
     },
     {
      "symbol": "OMSW",
      "shares": 99,
      "entryPrice": 2.17,
-     "lastPrice": 2.03
+     "lastPrice": 2.0207
     },
     {
      "symbol": "GDHG",
      "shares": 54,
      "entryPrice": 4.08,
-     "lastPrice": 3.79
+     "lastPrice": 4.0683
     },
     {
      "symbol": "JTAI",
      "shares": 314,
      "entryPrice": 0.6968,
-     "lastPrice": 0.6801
+     "lastPrice": 0.6472
+    },
+    {
+     "symbol": "RKTO",
+     "shares": 667,
+     "entryPrice": 0.3189,
+     "lastPrice": 0.32
     }
    ],
    "lastTrade": null
@@ -4468,19 +4494,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2015.32,
-   "upDollars": -7984.68,
-   "upPct": -79.8,
-   "realised": -7975.72,
-   "trades": 530,
+   "equity": 2007.78,
+   "upDollars": -7992.22,
+   "upPct": -79.9,
+   "realised": -7995.29,
+   "trades": 531,
    "winPct": 18,
    "open": 1,
    "positions": [
     {
-     "symbol": "JTAI",
-     "shares": 251,
-     "entryPrice": 0.7201,
-     "lastPrice": 0.6844
+     "symbol": "OMSW",
+     "shares": 100,
+     "entryPrice": 1.99,
+     "lastPrice": 2.0207
     }
    ],
    "lastTrade": null
@@ -4491,14 +4517,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1664.19,
-   "upDollars": -8335.81,
-   "upPct": -83.4,
+   "equity": 1683.27,
+   "upDollars": -8316.73,
+   "upPct": -83.2,
    "realised": -8335.81,
-   "trades": 697,
+   "trades": 698,
    "winPct": 20,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "GDHG",
+     "shares": 106,
+     "entryPrice": 3.95,
+     "lastPrice": 4.13
+    }
+   ],
    "lastTrade": null
   },
   {
