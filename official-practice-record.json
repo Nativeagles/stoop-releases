@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-10",
- "asOfAt": 1796898579434,
+ "asOfAt": 1796899482564,
  "sessionStatus": "in-progress",
- "publishedAt": 1796898579434,
+ "publishedAt": 1796899482564,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,8 +28,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10944.55,
-   "upDollars": 944.55,
+   "equity": 10944.11,
+   "upDollars": 944.11,
    "upPct": 9.4,
    "realised": 913.91,
    "trades": 28,
@@ -46,7 +46,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.64
+     "lastPrice": 46.6
     }
    ],
    "lastTrade": null
@@ -3399,14 +3399,21 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8756.14,
-   "upDollars": -1243.86,
-   "upPct": -12.4,
+   "equity": 8733.24,
+   "upDollars": -1266.76,
+   "upPct": -12.7,
    "realised": -1243.86,
    "trades": 56,
    "winPct": 30,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "MOBX",
+     "shares": 458,
+     "entryPrice": 1.91,
+     "lastPrice": 1.86
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3463,9 +3470,9 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8534.99,
-   "upDollars": -1465.01,
-   "upPct": -14.7,
+   "equity": 8535.88,
+   "upDollars": -1464.12,
+   "upPct": -14.6,
    "realised": -1410.9,
    "trades": 1249,
    "winPct": 41,
@@ -3475,13 +3482,13 @@
      "symbol": "KO",
      "shares": 4,
      "entryPrice": 96.34,
-     "lastPrice": 96.25
+     "lastPrice": 96.11
     },
     {
      "symbol": "C",
      "shares": 3,
      "entryPrice": 115.26,
-     "lastPrice": 112.1
+     "lastPrice": 112.11
     },
     {
      "symbol": "TJX",
@@ -3493,43 +3500,43 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 125.05,
-     "lastPrice": 125.9
+     "lastPrice": 126
     },
     {
      "symbol": "CSCO",
      "shares": 7,
      "entryPrice": 120.16,
-     "lastPrice": 118.84
+     "lastPrice": 118.91
     },
     {
      "symbol": "NFLX",
      "shares": 14,
      "entryPrice": 59.97,
-     "lastPrice": 59.58
+     "lastPrice": 59.6
     },
     {
      "symbol": "KLAC",
      "shares": 6,
      "entryPrice": 143.7,
-     "lastPrice": 140.29
+     "lastPrice": 140
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.43,
-     "lastPrice": 46.4
+     "lastPrice": 46.3611
     },
     {
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 137,
-     "lastPrice": 136.21
+     "lastPrice": 136.5165
     },
     {
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 61.65,
-     "lastPrice": 61.26
+     "lastPrice": 61.31
     }
    ],
    "lastTrade": null
@@ -3647,9 +3654,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7888.01,
-   "upDollars": -2111.99,
-   "upPct": -21.1,
+   "equity": 7924.58,
+   "upDollars": -2075.42,
+   "upPct": -20.8,
    "realised": -2468.76,
    "trades": 73,
    "winPct": 33,
@@ -3665,7 +3672,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.511
+     "lastPrice": 15.52
     },
     {
      "symbol": "AZTA",
@@ -3695,7 +3702,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.19
+     "lastPrice": 33.95
     },
     {
      "symbol": "TROO",
@@ -3713,7 +3720,7 @@
      "symbol": "LICN",
      "shares": 421,
      "entryPrice": 1.84,
-     "lastPrice": 1.839
+     "lastPrice": 1.9388
     }
    ],
    "lastTrade": null
@@ -3739,9 +3746,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6941.07,
-   "upDollars": -3058.93,
-   "upPct": -30.6,
+   "equity": 6950.75,
+   "upDollars": -3049.25,
+   "upPct": -30.5,
    "realised": -3008.3,
    "trades": 77,
    "winPct": 22,
@@ -3751,7 +3758,7 @@
      "symbol": "WFF",
      "shares": 7445,
      "entryPrice": 0.0908,
-     "lastPrice": 0.084
+     "lastPrice": 0.0853
     }
    ],
    "lastTrade": null
@@ -3874,9 +3881,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 4543.28,
-   "upDollars": -5456.72,
-   "upPct": -54.6,
+   "equity": 4549.18,
+   "upDollars": -5450.82,
+   "upPct": -54.5,
    "realised": -5452.36,
    "trades": 119,
    "winPct": 26,
@@ -3886,7 +3893,7 @@
      "symbol": "FAMI",
      "shares": 1281,
      "entryPrice": 0.3473,
-     "lastPrice": 0.3439
+     "lastPrice": 0.3485
     }
    ],
    "lastTrade": null
@@ -3897,25 +3904,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4018.77,
-   "upDollars": -5981.23,
-   "upPct": -59.8,
+   "equity": 4041.05,
+   "upDollars": -5958.95,
+   "upPct": -59.6,
    "realised": -5947.36,
    "trades": 321,
    "winPct": 29,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "TOPP",
      "shares": 481,
      "entryPrice": 0.8281,
-     "lastPrice": 0.7701
+     "lastPrice": 0.7449
     },
     {
      "symbol": "LICN",
      "shares": 218,
      "entryPrice": 1.83,
-     "lastPrice": 1.8026
+     "lastPrice": 1.9388
+    },
+    {
+     "symbol": "WFF",
+     "shares": 4711,
+     "entryPrice": 0.0854,
+     "lastPrice": 0.0864
     }
    ],
    "lastTrade": null
@@ -3942,9 +3955,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3709.68,
-   "upDollars": -6290.32,
-   "upPct": -62.9,
+   "equity": 3719.23,
+   "upDollars": -6280.77,
+   "upPct": -62.8,
    "realised": -6266.44,
    "trades": 205,
    "winPct": 27,
@@ -3954,7 +3967,7 @@
      "symbol": "WFF",
      "shares": 3980,
      "entryPrice": 0.09,
-     "lastPrice": 0.084
+     "lastPrice": 0.0864
     }
    ],
    "lastTrade": null
@@ -3965,9 +3978,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3683.65,
-   "upDollars": -6316.35,
-   "upPct": -63.2,
+   "equity": 3685.92,
+   "upDollars": -6314.08,
+   "upPct": -63.1,
    "realised": -6263.87,
    "trades": 336,
    "winPct": 26,
@@ -3977,19 +3990,19 @@
      "symbol": "LAES",
      "shares": 97,
      "entryPrice": 3.8,
-     "lastPrice": 3.6614
+     "lastPrice": 3.6391
     },
     {
      "symbol": "WFF",
      "shares": 3969,
      "entryPrice": 0.0875,
-     "lastPrice": 0.084
+     "lastPrice": 0.0864
     },
     {
      "symbol": "ZCMD",
      "shares": 6794,
      "entryPrice": 0.0565,
-     "lastPrice": 0.0528
+     "lastPrice": 0.05205
     }
    ],
    "lastTrade": null
@@ -4000,9 +4013,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3575.34,
-   "upDollars": -6424.66,
-   "upPct": -64.2,
+   "equity": 3597.98,
+   "upDollars": -6402.02,
+   "upPct": -64,
    "realised": -6415.61,
    "trades": 350,
    "winPct": 29,
@@ -4012,13 +4025,13 @@
      "symbol": "LICN",
      "shares": 194,
      "entryPrice": 1.83,
-     "lastPrice": 1.8026
+     "lastPrice": 1.9388
     },
     {
      "symbol": "MOBX",
      "shares": 188,
      "entryPrice": 1.9,
-     "lastPrice": 1.8801
+     "lastPrice": 1.86
     }
    ],
    "lastTrade": null
@@ -4029,9 +4042,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3543.97,
-   "upDollars": -6456.03,
-   "upPct": -64.6,
+   "equity": 3548.91,
+   "upDollars": -6451.09,
+   "upPct": -64.5,
    "realised": -6433.22,
    "trades": 258,
    "winPct": 24,
@@ -4041,7 +4054,7 @@
      "symbol": "WFF",
      "shares": 3802,
      "entryPrice": 0.09,
-     "lastPrice": 0.084
+     "lastPrice": 0.0853
     }
    ],
    "lastTrade": null
@@ -4052,9 +4065,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 3286.88,
-   "upDollars": -6713.12,
-   "upPct": -67.1,
+   "equity": 3299.71,
+   "upDollars": -6700.29,
+   "upPct": -67,
    "realised": -6691.91,
    "trades": 247,
    "winPct": 32,
@@ -4064,13 +4077,13 @@
      "symbol": "WFF",
      "shares": 3522,
      "entryPrice": 0.0887,
-     "lastPrice": 0.084
+     "lastPrice": 0.0864
     },
     {
      "symbol": "FAMI",
      "shares": 952,
      "entryPrice": 0.3488,
-     "lastPrice": 0.3439
+     "lastPrice": 0.3485
     }
    ],
    "lastTrade": null
@@ -4081,8 +4094,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3006.84,
-   "upDollars": -6993.16,
+   "equity": 3006.93,
+   "upDollars": -6993.07,
    "upPct": -69.9,
    "realised": -6972.88,
    "trades": 334,
@@ -4093,13 +4106,13 @@
      "symbol": "WFF",
      "shares": 3223,
      "entryPrice": 0.0869,
-     "lastPrice": 0.084
+     "lastPrice": 0.0853
     },
     {
      "symbol": "ZCMD",
      "shares": 5469,
      "entryPrice": 0.0548,
-     "lastPrice": 0.0528
+     "lastPrice": 0.05205
     }
    ],
    "lastTrade": null
@@ -4110,9 +4123,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2840.79,
-   "upDollars": -7159.21,
-   "upPct": -71.6,
+   "equity": 2833.83,
+   "upDollars": -7166.17,
+   "upPct": -71.7,
    "realised": -7146,
    "trades": 380,
    "winPct": 18,
@@ -4122,13 +4135,13 @@
      "symbol": "MOBX",
      "shares": 145,
      "entryPrice": 1.96,
-     "lastPrice": 1.8801
+     "lastPrice": 1.86
     },
     {
      "symbol": "ZCMD",
      "shares": 5391,
      "entryPrice": 0.0531,
-     "lastPrice": 0.0528
+     "lastPrice": 0.05205
     }
    ],
    "lastTrade": null
@@ -4171,9 +4184,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1841.37,
-   "upDollars": -8158.63,
-   "upPct": -81.6,
+   "equity": 1828.57,
+   "upDollars": -8171.43,
+   "upPct": -81.7,
    "realised": -8134.53,
    "trades": 376,
    "winPct": 31,
@@ -4183,25 +4196,25 @@
      "symbol": "LAES",
      "shares": 126,
      "entryPrice": 3.81,
-     "lastPrice": 3.6614
+     "lastPrice": 3.6401
     },
     {
      "symbol": "FAMI",
      "shares": 1404,
      "entryPrice": 0.3399,
-     "lastPrice": 0.3439
+     "lastPrice": 0.3485
     },
     {
      "symbol": "MOBX",
      "shares": 250,
      "entryPrice": 1.91,
-     "lastPrice": 1.8801
+     "lastPrice": 1.8904
     },
     {
      "symbol": "ZH",
      "shares": 117,
      "entryPrice": 3.45,
-     "lastPrice": 3.42
+     "lastPrice": 3.2563
     }
    ],
    "lastTrade": null
@@ -4228,11 +4241,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1533.65,
-   "upDollars": -8466.35,
+   "equity": 1529.49,
+   "upDollars": -8470.51,
    "upPct": -84.7,
-   "realised": -8466.35,
-   "trades": 552,
+   "realised": -8470.51,
+   "trades": 553,
    "winPct": 18,
    "open": 0,
    "positions": [],
@@ -4244,42 +4257,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1271.39,
-   "upDollars": -8728.61,
-   "upPct": -87.3,
-   "realised": -8725.85,
-   "trades": 519,
+   "equity": 1248.23,
+   "upDollars": -8751.77,
+   "upPct": -87.5,
+   "realised": -8745.17,
+   "trades": 520,
    "winPct": 26,
    "open": 1,
    "positions": [
     {
-     "symbol": "ZH",
-     "shares": 92,
-     "entryPrice": 3.45,
-     "lastPrice": 3.42
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thirty-break",
-   "name": "His: 30 MA break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 1197.67,
-   "upDollars": -8802.33,
-   "upPct": -88,
-   "realised": -8799.18,
-   "trades": 723,
-   "winPct": 19,
-   "open": 1,
-   "positions": [
-    {
      "symbol": "MOBX",
-     "shares": 158,
+     "shares": 165,
      "entryPrice": 1.9,
-     "lastPrice": 1.8801
+     "lastPrice": 1.86
     }
    ],
    "lastTrade": null
@@ -4301,16 +4291,39 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-thirty-break",
+   "name": "His: 30 MA break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 1194.5,
+   "upDollars": -8805.5,
+   "upPct": -88.1,
+   "realised": -8799.18,
+   "trades": 723,
+   "winPct": 19,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "MOBX",
+     "shares": 158,
+     "entryPrice": 1.9,
+     "lastPrice": 1.86
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-full-bar-9",
    "name": "His: Full bar over the 9 (5-min)",
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1006.86,
-   "upDollars": -8993.14,
-   "upPct": -89.9,
-   "realised": -8993.14,
-   "trades": 644,
+   "equity": 1004.61,
+   "upDollars": -8995.39,
+   "upPct": -90,
+   "realised": -8995.39,
+   "trades": 645,
    "winPct": 22,
    "open": 0,
    "positions": [],
