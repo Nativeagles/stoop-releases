@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-11",
- "asOfAt": 1796982473813,
+ "asOfAt": 1796983376781,
  "sessionStatus": "in-progress",
- "publishedAt": 1796982473813,
+ "publishedAt": 1796983376781,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3014,11 +3014,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8388.72,
-   "upDollars": -1611.28,
+   "equity": 8386.77,
+   "upDollars": -1613.23,
    "upPct": -16.1,
-   "realised": -1501.15,
-   "trades": 1266,
+   "realised": -1496.77,
+   "trades": 1267,
    "winPct": 41,
    "open": 9,
    "positions": [
@@ -3026,55 +3026,55 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 125.05,
-     "lastPrice": 124.89
+     "lastPrice": 124.3
     },
     {
      "symbol": "CSCO",
      "shares": 7,
      "entryPrice": 120.16,
-     "lastPrice": 114.5435
+     "lastPrice": 115.16
     },
     {
      "symbol": "NFLX",
      "shares": 14,
      "entryPrice": 59.97,
-     "lastPrice": 59.27
+     "lastPrice": 59.1
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.43,
-     "lastPrice": 45.08
+     "lastPrice": 45.0805
     },
     {
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 137,
-     "lastPrice": 134.9133
+     "lastPrice": 134.61
     },
     {
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 61.65,
-     "lastPrice": 59.68
+     "lastPrice": 59.6303
     },
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 139.55,
-     "lastPrice": 139.25
+     "lastPrice": 139.3
     },
     {
      "symbol": "SPDN",
      "shares": 91,
      "entryPrice": 9.24,
-     "lastPrice": 9.2899
+     "lastPrice": 9.2801
     },
     {
-     "symbol": "SPCX",
+     "symbol": "SKHY",
      "shares": 6,
-     "entryPrice": 135.99,
-     "lastPrice": 135.93
+     "entryPrice": 124.15,
+     "lastPrice": 123.81
     }
    ],
    "lastTrade": null
@@ -3176,14 +3176,21 @@
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 7968.74,
-   "upDollars": -2031.26,
-   "upPct": -20.3,
+   "equity": 7978.78,
+   "upDollars": -2021.22,
+   "upPct": -20.2,
    "realised": -2031.26,
    "trades": 43,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "MTEK",
+     "shares": 3348,
+     "entryPrice": 0.194,
+     "lastPrice": 0.197
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3224,9 +3231,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7565.78,
-   "upDollars": -2434.22,
-   "upPct": -24.3,
+   "equity": 7588.66,
+   "upDollars": -2411.34,
+   "upPct": -24.1,
    "realised": -2276.45,
    "trades": 77,
    "winPct": 34,
@@ -3242,7 +3249,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.46
+     "lastPrice": 14.43
     },
     {
      "symbol": "AZTA",
@@ -3266,13 +3273,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 135
+     "lastPrice": 135.53
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 33.51
+     "lastPrice": 33.99
     },
     {
      "symbol": "NUS",
@@ -3290,7 +3297,7 @@
      "symbol": "SFIX",
      "shares": 286,
      "entryPrice": 2.68,
-     "lastPrice": 2.4948
+     "lastPrice": 2.5289
     }
    ],
    "lastTrade": null
@@ -3444,21 +3451,14 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 4205.4,
-   "upDollars": -5794.6,
-   "upPct": -57.9,
-   "realised": -5806.82,
-   "trades": 140,
+   "equity": 4133.81,
+   "upDollars": -5866.19,
+   "upPct": -58.7,
+   "realised": -5866.19,
+   "trades": 141,
    "winPct": 27,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "BRNX",
-     "shares": 388,
-     "entryPrice": 1.03,
-     "lastPrice": 1.0615
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3494,40 +3494,40 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-trend-break-15",
-   "name": "His: Trend line v: break (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 3420.81,
-   "upDollars": -6579.19,
-   "upPct": -65.8,
-   "realised": -6589.11,
-   "trades": 231,
-   "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "BRNX",
-     "shares": 315,
-     "entryPrice": 1.03,
-     "lastPrice": 1.0615
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-trend-break-5",
    "name": "His: Trend line v: break (5-min)",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3362.19,
-   "upDollars": -6637.81,
-   "upPct": -66.4,
+   "equity": 3384,
+   "upDollars": -6616,
+   "upPct": -66.2,
    "realised": -6637.81,
    "trades": 391,
    "winPct": 27,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "PASW",
+     "shares": 317,
+     "entryPrice": 1.06,
+     "lastPrice": 1.1288
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-trend-break-15",
+   "name": "His: Trend line v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 3363.64,
+   "upDollars": -6636.36,
+   "upPct": -66.4,
+   "realised": -6636.36,
+   "trades": 232,
+   "winPct": 28,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -3538,12 +3538,12 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3317.69,
-   "upDollars": -6682.31,
-   "upPct": -66.8,
-   "realised": -6682.31,
-   "trades": 396,
-   "winPct": 30,
+   "equity": 3191.86,
+   "upDollars": -6808.14,
+   "upPct": -68.1,
+   "realised": -6808.14,
+   "trades": 397,
+   "winPct": 29,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -3554,19 +3554,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2980.51,
-   "upDollars": -7019.49,
-   "upPct": -70.2,
-   "realised": -7018.59,
-   "trades": 276,
-   "winPct": 33,
-   "open": 1,
+   "equity": 2905.21,
+   "upDollars": -7094.79,
+   "upPct": -70.9,
+   "realised": -7104.76,
+   "trades": 277,
+   "winPct": 32,
+   "open": 2,
    "positions": [
     {
-     "symbol": "MTEK",
-     "shares": 1125,
-     "entryPrice": 0.2623,
-     "lastPrice": 0.2615
+     "symbol": "PASW",
+     "shares": 265,
+     "entryPrice": 1.09,
+     "lastPrice": 1.1288
+    },
+    {
+     "symbol": "TRNR",
+     "shares": 256,
+     "entryPrice": 1.14,
+     "lastPrice": 1.1388
     }
    ],
    "lastTrade": null
@@ -3577,14 +3583,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2814.51,
-   "upDollars": -7185.49,
-   "upPct": -71.9,
+   "equity": 2801.76,
+   "upDollars": -7198.24,
+   "upPct": -72,
    "realised": -7185.49,
    "trades": 301,
    "winPct": 23,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "SDA",
+     "shares": 822,
+     "entryPrice": 0.3616,
+     "lastPrice": 0.3461
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3609,21 +3622,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2243.72,
-   "upDollars": -7756.28,
-   "upPct": -77.6,
-   "realised": -7755.6,
-   "trades": 385,
+   "equity": 2159.2,
+   "upDollars": -7840.8,
+   "upPct": -78.4,
+   "realised": -7840.8,
+   "trades": 386,
    "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "MTEK",
-     "shares": 846,
-     "entryPrice": 0.2623,
-     "lastPrice": 0.2615
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3632,11 +3638,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2196.47,
-   "upDollars": -7803.53,
-   "upPct": -78,
-   "realised": -7803.53,
-   "trades": 455,
+   "equity": 2126.3,
+   "upDollars": -7873.7,
+   "upPct": -78.7,
+   "realised": -7873.7,
+   "trades": 456,
    "winPct": 18,
    "open": 0,
    "positions": [],
@@ -3648,11 +3654,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1613.64,
-   "upDollars": -8386.36,
-   "upPct": -83.9,
-   "realised": -8367.19,
-   "trades": 388,
+   "equity": 1535.86,
+   "upDollars": -8464.14,
+   "upPct": -84.6,
+   "realised": -8486.54,
+   "trades": 389,
    "winPct": 30,
    "open": 1,
    "positions": [
@@ -3660,7 +3666,7 @@
      "symbol": "PASW",
      "shares": 381,
      "entryPrice": 1.07,
-     "lastPrice": 1.0197
+     "lastPrice": 1.1288
     }
    ],
    "lastTrade": null
@@ -3687,14 +3693,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1267.09,
-   "upDollars": -8732.91,
-   "upPct": -87.3,
-   "realised": -8732.91,
-   "trades": 596,
+   "equity": 1215.29,
+   "upDollars": -8784.71,
+   "upPct": -87.8,
+   "realised": -8795.96,
+   "trades": 597,
    "winPct": 18,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "PASW",
+     "shares": 290,
+     "entryPrice": 1.09,
+     "lastPrice": 1.1288
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3703,11 +3716,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1251.92,
-   "upDollars": -8748.08,
-   "upPct": -87.5,
-   "realised": -8748.08,
-   "trades": 422,
+   "equity": 1188.52,
+   "upDollars": -8811.48,
+   "upPct": -88.1,
+   "realised": -8811.48,
+   "trades": 423,
    "winPct": 24,
    "open": 0,
    "positions": [],
@@ -3735,11 +3748,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1020.52,
-   "upDollars": -8979.48,
-   "upPct": -89.8,
-   "realised": -8979.48,
-   "trades": 766,
+   "equity": 935.18,
+   "upDollars": -9064.82,
+   "upPct": -90.6,
+   "realised": -9064.82,
+   "trades": 767,
    "winPct": 19,
    "open": 0,
    "positions": [],
@@ -3767,21 +3780,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 829.55,
-   "upDollars": -9170.45,
-   "upPct": -91.7,
-   "realised": -9169.83,
-   "trades": 655,
+   "equity": 763.92,
+   "upDollars": -9236.08,
+   "upPct": -92.4,
+   "realised": -9236.08,
+   "trades": 657,
    "winPct": 22,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "MTEK",
-     "shares": 783,
-     "entryPrice": 0.2623,
-     "lastPrice": 0.2615
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   }
  ]
