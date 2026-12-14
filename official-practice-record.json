@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-14",
- "asOfAt": 1797248018565,
+ "asOfAt": 1797248921401,
  "sessionStatus": "in-progress",
- "publishedAt": 1797248018565,
+ "publishedAt": 1797248921401,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3052,65 +3052,42 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-quiet-pullback",
-   "name": "His: Quiet pullback",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 8458.96,
-   "upDollars": -1541.04,
-   "upPct": -15.4,
-   "realised": -1666.99,
-   "trades": 76,
-   "winPct": 30,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "GNLN",
-     "shares": 485,
-     "entryPrice": 1.71,
-     "lastPrice": 1.9697
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-cookie-monster-liquid",
    "name": "Cookie Monster (liquid list)",
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8402.62,
-   "upDollars": -1597.38,
+   "equity": 8398.5,
+   "upDollars": -1601.5,
    "upPct": -16,
-   "realised": -1572.47,
-   "trades": 1337,
+   "realised": -1571.45,
+   "trades": 1338,
    "winPct": 42,
-   "open": 10,
+   "open": 9,
    "positions": [
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 125.05,
-     "lastPrice": 124.3144
+     "lastPrice": 124.18
     },
     {
      "symbol": "CSCO",
      "shares": 7,
      "entryPrice": 120.16,
-     "lastPrice": 118.14
+     "lastPrice": 117.85
     },
     {
      "symbol": "NFLX",
      "shares": 14,
      "entryPrice": 59.97,
-     "lastPrice": 62.26
+     "lastPrice": 62.2842
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.43,
-     "lastPrice": 45.61
+     "lastPrice": 45.63
     },
     {
      "symbol": "PEP",
@@ -3122,7 +3099,7 @@
      "symbol": "UBER",
      "shares": 13,
      "entryPrice": 61.65,
-     "lastPrice": 60.73
+     "lastPrice": 60.7
     },
     {
      "symbol": "MRK",
@@ -3140,15 +3117,25 @@
      "symbol": "KO",
      "shares": 8,
      "entryPrice": 94.26498123976114,
-     "lastPrice": 94.62
-    },
-    {
-     "symbol": "NVDA",
-     "shares": 6,
-     "entryPrice": 127.8,
-     "lastPrice": 128.075
+     "lastPrice": 94.5
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-quiet-pullback",
+   "name": "His: Quiet pullback",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 8400.91,
+   "upDollars": -1599.09,
+   "upPct": -16,
+   "realised": -1599.09,
+   "trades": 77,
+   "winPct": 31,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3264,9 +3251,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7949.02,
-   "upDollars": -2050.98,
-   "upPct": -20.5,
+   "equity": 7931.84,
+   "upDollars": -2068.16,
+   "upPct": -20.7,
    "realised": -2357.52,
    "trades": 78,
    "winPct": 33,
@@ -3282,7 +3269,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.9203
+     "lastPrice": 14.96
     },
     {
      "symbol": "AZTA",
@@ -3306,7 +3293,7 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 153.55
+     "lastPrice": 153
     },
     {
      "symbol": "NTSK",
@@ -3324,13 +3311,13 @@
      "symbol": "SFIX",
      "shares": 286,
      "entryPrice": 2.68,
-     "lastPrice": 3.5
+     "lastPrice": 3.46
     },
     {
      "symbol": "AKAN",
      "shares": 425,
      "entryPrice": 1.86,
-     "lastPrice": 1.8603
+     "lastPrice": 1.85
     }
    ],
    "lastTrade": null
@@ -3404,14 +3391,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6423.95,
-   "upDollars": -3576.05,
-   "upPct": -35.8,
+   "equity": 6399.66,
+   "upDollars": -3600.34,
+   "upPct": -36,
    "realised": -3576.05,
    "trades": 64,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "XPON",
+     "shares": 172,
+     "entryPrice": 3.73,
+     "lastPrice": 3.5888
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3420,21 +3414,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6271.6,
-   "upDollars": -3728.4,
-   "upPct": -37.3,
-   "realised": -3687.31,
-   "trades": 94,
+   "equity": 6210.93,
+   "upDollars": -3789.07,
+   "upPct": -37.9,
+   "realised": -3789.07,
+   "trades": 95,
    "winPct": 21,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "KAPA",
-     "shares": 1272,
-     "entryPrice": 0.49,
-     "lastPrice": 0.4577
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3443,21 +3430,14 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5929.37,
-   "upDollars": -4070.63,
-   "upPct": -40.7,
-   "realised": -4091.17,
-   "trades": 191,
+   "equity": 6019.16,
+   "upDollars": -3980.84,
+   "upPct": -39.8,
+   "realised": -3980.84,
+   "trades": 192,
    "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "XPON",
-     "shares": 187,
-     "entryPrice": 3,
-     "lastPrice": 3.1098
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3578,25 +3558,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3285.77,
-   "upDollars": -6714.23,
-   "upPct": -67.1,
-   "realised": -6767.37,
-   "trades": 412,
-   "winPct": 29,
+   "equity": 3281.18,
+   "upDollars": -6718.82,
+   "upPct": -67.2,
+   "realised": -6730.7,
+   "trades": 413,
+   "winPct": 30,
    "open": 2,
    "positions": [
     {
      "symbol": "YSXT",
      "shares": 79,
      "entryPrice": 4.07,
-     "lastPrice": 4.0105
+     "lastPrice": 4.0198
     },
     {
      "symbol": "GNLN",
-     "shares": 193,
-     "entryPrice": 1.67,
-     "lastPrice": 1.9697
+     "shares": 176,
+     "entryPrice": 1.8,
+     "lastPrice": 1.89
     }
    ],
    "lastTrade": null
@@ -3607,14 +3587,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2981.19,
-   "upDollars": -7018.81,
-   "upPct": -70.2,
+   "equity": 2970.82,
+   "upDollars": -7029.18,
+   "upPct": -70.3,
    "realised": -7018.81,
    "trades": 265,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "XPON",
+     "shares": 79,
+     "entryPrice": 3.72,
+     "lastPrice": 3.5888
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3623,37 +3610,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2833.02,
-   "upDollars": -7166.98,
-   "upPct": -71.7,
-   "realised": -7169.79,
-   "trades": 439,
+   "equity": 2844.66,
+   "upDollars": -7155.34,
+   "upPct": -71.6,
+   "realised": -7209.53,
+   "trades": 440,
    "winPct": 28,
-   "open": 4,
+   "open": 3,
    "positions": [
     {
      "symbol": "YSXT",
      "shares": 70,
      "entryPrice": 4.06,
-     "lastPrice": 4.0105
-    },
-    {
-     "symbol": "YCBD",
-     "shares": 849,
-     "entryPrice": 0.3316,
-     "lastPrice": 0.3222
+     "lastPrice": 4.0198
     },
     {
      "symbol": "GNLN",
      "shares": 149,
      "entryPrice": 1.88,
-     "lastPrice": 1.9697
+     "lastPrice": 1.89
     },
     {
      "symbol": "XPON",
      "shares": 91,
      "entryPrice": 3.1,
-     "lastPrice": 3.1098
+     "lastPrice": 3.71
     }
    ],
    "lastTrade": null
@@ -3664,9 +3645,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2556.5,
-   "upDollars": -7443.5,
-   "upPct": -74.4,
+   "equity": 2594.96,
+   "upDollars": -7405.04,
+   "upPct": -74.1,
    "realised": -7459.35,
    "trades": 331,
    "winPct": 24,
@@ -3676,13 +3657,13 @@
      "symbol": "GNLN",
      "shares": 135,
      "entryPrice": 1.84,
-     "lastPrice": 1.9697
+     "lastPrice": 1.89
     },
     {
      "symbol": "XPON",
      "shares": 82,
      "entryPrice": 3.13,
-     "lastPrice": 3.1098
+     "lastPrice": 3.71
     }
    ],
    "lastTrade": null
@@ -3693,8 +3674,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2494.33,
-   "upDollars": -7505.67,
+   "equity": 2494.88,
+   "upDollars": -7505.12,
    "upPct": -75.1,
    "realised": -7495.08,
    "trades": 302,
@@ -3705,7 +3686,7 @@
      "symbol": "YSXT",
      "shares": 59,
      "entryPrice": 4.19,
-     "lastPrice": 4.0105
+     "lastPrice": 4.0198
     }
    ],
    "lastTrade": null
@@ -3716,9 +3697,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2410.78,
-   "upDollars": -7589.22,
-   "upPct": -75.9,
+   "equity": 2398.96,
+   "upDollars": -7601.04,
+   "upPct": -76,
    "realised": -7582.51,
    "trades": 445,
    "winPct": 29,
@@ -3728,19 +3709,19 @@
      "symbol": "AKAN",
      "shares": 122,
      "entryPrice": 1.96,
-     "lastPrice": 1.8603
+     "lastPrice": 1.8401
     },
     {
      "symbol": "GNLN",
      "shares": 124,
      "entryPrice": 1.88,
-     "lastPrice": 1.9697
+     "lastPrice": 1.89
     },
     {
      "symbol": "YSXT",
      "shares": 57,
      "entryPrice": 4.11,
-     "lastPrice": 4.0105
+     "lastPrice": 4.0198
     }
    ],
    "lastTrade": null
@@ -3751,14 +3732,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 2366.35,
-   "upDollars": -7633.65,
-   "upPct": -76.3,
+   "equity": 2391.42,
+   "upDollars": -7608.58,
+   "upPct": -76.1,
    "realised": -7633.65,
    "trades": 327,
    "winPct": 16,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "XPON",
+     "shares": 74,
+     "entryPrice": 3.25,
+     "lastPrice": 3.5888
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3767,25 +3755,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1939.29,
-   "upDollars": -8060.71,
-   "upPct": -80.6,
-   "realised": -8130.98,
-   "trades": 518,
+   "equity": 1910.26,
+   "upDollars": -8089.74,
+   "upPct": -80.9,
+   "realised": -8093.22,
+   "trades": 520,
    "winPct": 19,
    "open": 2,
    "positions": [
     {
-     "symbol": "GNLN",
-     "shares": 265,
-     "entryPrice": 1.68,
-     "lastPrice": 1.9697
-    },
-    {
      "symbol": "FFAI",
      "shares": 2827,
      "entryPrice": 0.1295,
-     "lastPrice": 0.1272
+     "lastPrice": 0.1276
+    },
+    {
+     "symbol": "KAPA",
+     "shares": 1121,
+     "entryPrice": 0.42,
+     "lastPrice": 0.4279
     }
    ],
    "lastTrade": null
@@ -3796,31 +3784,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1475.56,
-   "upDollars": -8524.44,
-   "upPct": -85.2,
-   "realised": -8487.53,
-   "trades": 426,
+   "equity": 1441.34,
+   "upDollars": -8558.66,
+   "upPct": -85.6,
+   "realised": -8547.87,
+   "trades": 427,
    "winPct": 29,
-   "open": 3,
+   "open": 2,
    "positions": [
     {
      "symbol": "YSXT",
      "shares": 91,
      "entryPrice": 4.11,
-     "lastPrice": 4.0105
-    },
-    {
-     "symbol": "KAPA",
-     "shares": 759,
-     "entryPrice": 0.4895,
-     "lastPrice": 0.4577
+     "lastPrice": 4.0198
     },
     {
      "symbol": "FFAI",
      "shares": 2864,
      "entryPrice": 0.1285,
-     "lastPrice": 0.1272
+     "lastPrice": 0.1276
     }
    ],
    "lastTrade": null
@@ -3831,21 +3813,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1194.27,
-   "upDollars": -8805.73,
-   "upPct": -88.1,
-   "realised": -8809.24,
-   "trades": 496,
+   "equity": 1164.84,
+   "upDollars": -8835.16,
+   "upPct": -88.4,
+   "realised": -8835.16,
+   "trades": 497,
    "winPct": 25,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "KAPA",
-     "shares": 617,
-     "entryPrice": 0.452,
-     "lastPrice": 0.4577
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3854,12 +3829,12 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 1040.49,
-   "upDollars": -8959.51,
-   "upPct": -89.6,
-   "realised": -8959.51,
-   "trades": 497,
-   "winPct": 14,
+   "equity": 1051.37,
+   "upDollars": -8948.63,
+   "upPct": -89.5,
+   "realised": -8948.63,
+   "trades": 498,
+   "winPct": 15,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -3870,9 +3845,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1019.4,
-   "upDollars": -8980.6,
-   "upPct": -89.8,
+   "equity": 1044.37,
+   "upDollars": -8955.63,
+   "upPct": -89.6,
    "realised": -8961.86,
    "trades": 410,
    "winPct": 30,
@@ -3882,25 +3857,25 @@
      "symbol": "XPON",
      "shares": 86,
      "entryPrice": 3.09,
-     "lastPrice": 3.1098
+     "lastPrice": 3.5888
     },
     {
      "symbol": "YMAT",
      "shares": 84,
      "entryPrice": 2.98,
-     "lastPrice": 2.85
+     "lastPrice": 2.76
     },
     {
      "symbol": "AKAN",
      "shares": 136,
      "entryPrice": 1.89,
-     "lastPrice": 1.8603
+     "lastPrice": 1.85
     },
     {
      "symbol": "FFAI",
      "shares": 1961,
      "entryPrice": 0.13,
-     "lastPrice": 0.1272
+     "lastPrice": 0.1235
     }
    ],
    "lastTrade": null
@@ -3911,21 +3886,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 932.22,
-   "upDollars": -9067.78,
-   "upPct": -90.7,
-   "realised": -9062.12,
-   "trades": 430,
+   "equity": 908.94,
+   "upDollars": -9091.06,
+   "upPct": -90.9,
+   "realised": -9091.06,
+   "trades": 431,
    "winPct": 24,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "KAPA",
-     "shares": 488,
-     "entryPrice": 0.4693,
-     "lastPrice": 0.4577
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3934,19 +3902,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 877.94,
-   "upDollars": -9122.06,
-   "upPct": -91.2,
-   "realised": -9107.56,
-   "trades": 607,
+   "equity": 856.07,
+   "upDollars": -9143.93,
+   "upPct": -91.4,
+   "realised": -9143.48,
+   "trades": 608,
    "winPct": 18,
    "open": 1,
    "positions": [
     {
      "symbol": "KAPA",
-     "shares": 449,
-     "entryPrice": 0.49,
-     "lastPrice": 0.4577
+     "shares": 502,
+     "entryPrice": 0.4288,
+     "lastPrice": 0.4279
     }
    ],
    "lastTrade": null
@@ -3957,27 +3925,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 782.67,
-   "upDollars": -9217.33,
-   "upPct": -92.2,
-   "realised": -9215.57,
-   "trades": 578,
+   "equity": 749.24,
+   "upDollars": -9250.76,
+   "upPct": -92.5,
+   "realised": -9250.76,
+   "trades": 580,
    "winPct": 25,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "GNLN",
-     "shares": 100,
-     "entryPrice": 1.94,
-     "lastPrice": 1.9697
-    },
-    {
-     "symbol": "KAPA",
-     "shares": 408,
-     "entryPrice": 0.4693,
-     "lastPrice": 0.4577
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3986,21 +3941,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 705.28,
-   "upDollars": -9294.72,
-   "upPct": -92.9,
-   "realised": -9283.11,
-   "trades": 773,
+   "equity": 684.51,
+   "upDollars": -9315.49,
+   "upPct": -93.2,
+   "realised": -9315.49,
+   "trades": 775,
    "winPct": 19,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "KAPA",
-     "shares": 365,
-     "entryPrice": 0.4895,
-     "lastPrice": 0.4577
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
