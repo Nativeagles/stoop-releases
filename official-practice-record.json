@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-15",
- "asOfAt": 1797326494611,
+ "asOfAt": 1797327397494,
  "sessionStatus": "in-progress",
- "publishedAt": 1797326494611,
+ "publishedAt": 1797327397494,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3338,31 +3338,31 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8351.75,
-   "upDollars": -1648.25,
+   "equity": 8345.29,
+   "upDollars": -1654.71,
    "upPct": -16.5,
    "realised": -1652.45,
    "trades": 1390,
    "winPct": 42,
-   "open": 7,
+   "open": 9,
    "positions": [
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 139.55,
-     "lastPrice": 140.3892
+     "lastPrice": 139.42
     },
     {
      "symbol": "SPDN",
      "shares": 91,
      "entryPrice": 9.24,
-     "lastPrice": 9.26
+     "lastPrice": 9.2612
     },
     {
      "symbol": "KO",
      "shares": 8,
      "entryPrice": 94.26498123976114,
-     "lastPrice": 93.66
+     "lastPrice": 93.69
     },
     {
      "symbol": "TJX",
@@ -3374,19 +3374,31 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.62
+     "lastPrice": 22.6
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 48.64
+     "lastPrice": 48.63
     },
     {
      "symbol": "PEP",
      "shares": 5,
      "entryPrice": 139.14004322143782,
-     "lastPrice": 139
+     "lastPrice": 139.08
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 88.04,
+     "lastPrice": 88
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 124.12,
+     "lastPrice": 124.1
     }
    ],
    "lastTrade": null
@@ -3461,8 +3473,8 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7823.23,
-   "upDollars": -2176.77,
+   "equity": 7821.88,
+   "upDollars": -2178.12,
    "upPct": -21.8,
    "realised": -2280.89,
    "trades": 80,
@@ -3503,7 +3515,7 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 155.47
+     "lastPrice": 155.2
     },
     {
      "symbol": "NTSK",
@@ -3605,21 +3617,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6303.6,
-   "upDollars": -3696.4,
-   "upPct": -37,
-   "realised": -3658.1,
-   "trades": 68,
-   "winPct": 25,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "HUBC",
-     "shares": 2992,
-     "entryPrice": 0.21,
-     "lastPrice": 0.1972
-    }
-   ],
+   "equity": 6431.66,
+   "upDollars": -3568.34,
+   "upPct": -35.7,
+   "realised": -3568.34,
+   "trades": 69,
+   "winPct": 26,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3628,9 +3633,9 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5938.73,
-   "upDollars": -4061.27,
-   "upPct": -40.6,
+   "equity": 5930.91,
+   "upDollars": -4069.09,
+   "upPct": -40.7,
    "realised": -4052.7,
    "trades": 197,
    "winPct": 28,
@@ -3640,9 +3645,25 @@
      "symbol": "SPWH",
      "shares": 208,
      "entryPrice": 2.86,
-     "lastPrice": 2.8188
+     "lastPrice": 2.7812
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-flat-top-5",
+   "name": "His: Flat top v: break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 5865.72,
+   "upDollars": -4134.28,
+   "upPct": -41.3,
+   "realised": -4134.28,
+   "trades": 108,
+   "winPct": 20,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -3659,29 +3680,6 @@
    "winPct": 19,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-flat-top-5",
-   "name": "His: Flat top v: break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 5747.46,
-   "upDollars": -4252.54,
-   "upPct": -42.5,
-   "realised": -4226.01,
-   "trades": 107,
-   "winPct": 20,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "HUBC",
-     "shares": 2763,
-     "entryPrice": 0.2068,
-     "lastPrice": 0.1972
-    }
-   ],
    "lastTrade": null
   },
   {
@@ -3738,9 +3736,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 3536.82,
-   "upDollars": -6463.18,
-   "upPct": -64.6,
+   "equity": 3532.01,
+   "upDollars": -6467.99,
+   "upPct": -64.7,
    "realised": -6459.31,
    "trades": 167,
    "winPct": 28,
@@ -3750,7 +3748,7 @@
      "symbol": "SPWH",
      "shares": 124,
      "entryPrice": 2.85,
-     "lastPrice": 2.8188
+     "lastPrice": 2.78
     }
    ],
    "lastTrade": null
@@ -3761,9 +3759,9 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 3486.85,
-   "upDollars": -6513.15,
-   "upPct": -65.1,
+   "equity": 3482.12,
+   "upDollars": -6517.88,
+   "upPct": -65.2,
    "realised": -6508.12,
    "trades": 353,
    "winPct": 20,
@@ -3773,7 +3771,7 @@
      "symbol": "SPWH",
      "shares": 122,
      "entryPrice": 2.86,
-     "lastPrice": 2.8188
+     "lastPrice": 2.78
     }
    ],
    "lastTrade": null
@@ -3816,9 +3814,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2366.01,
-   "upDollars": -7633.99,
-   "upPct": -76.3,
+   "equity": 2351.55,
+   "upDollars": -7648.45,
+   "upPct": -76.5,
    "realised": -7635.6,
    "trades": 294,
    "winPct": 27,
@@ -3828,7 +3826,7 @@
      "symbol": "GMEX",
      "shares": 160,
      "entryPrice": 1.42,
-     "lastPrice": 1.4301
+     "lastPrice": 1.3397
     }
    ],
    "lastTrade": null
@@ -3855,8 +3853,8 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 2260.07,
-   "upDollars": -7739.93,
+   "equity": 2257.1,
+   "upDollars": -7742.9,
    "upPct": -77.4,
    "realised": -7736.68,
    "trades": 339,
@@ -3867,7 +3865,7 @@
      "symbol": "SPWH",
      "shares": 79,
      "entryPrice": 2.86,
-     "lastPrice": 2.8188
+     "lastPrice": 2.7812
     }
    ],
    "lastTrade": null
@@ -3878,9 +3876,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2125.51,
-   "upDollars": -7874.49,
-   "upPct": -78.7,
+   "equity": 2122.6,
+   "upDollars": -7877.4,
+   "upPct": -78.8,
    "realised": -7872.9,
    "trades": 323,
    "winPct": 32,
@@ -3890,7 +3888,7 @@
      "symbol": "SPWH",
      "shares": 75,
      "entryPrice": 2.84,
-     "lastPrice": 2.8188
+     "lastPrice": 2.78
     }
    ],
    "lastTrade": null
@@ -3949,19 +3947,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1340.6,
-   "upDollars": -8659.4,
-   "upPct": -86.6,
+   "equity": 1357.36,
+   "upDollars": -8642.64,
+   "upPct": -86.4,
    "realised": -8656.9,
    "trades": 432,
    "winPct": 29,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "SPWH",
      "shares": 118,
      "entryPrice": 2.84,
-     "lastPrice": 2.8188
+     "lastPrice": 2.78
+    },
+    {
+     "symbol": "HUBC",
+     "shares": 1270,
+     "entryPrice": 0.263,
+     "lastPrice": 0.2798
     }
    ],
    "lastTrade": null
@@ -3972,11 +3976,11 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 1002.32,
-   "upDollars": -8997.68,
+   "equity": 996.2,
+   "upDollars": -9003.8,
    "upPct": -90,
-   "realised": -8996.24,
-   "trades": 514,
+   "realised": -9001,
+   "trades": 515,
    "winPct": 15,
    "open": 1,
    "positions": [
@@ -3984,25 +3988,9 @@
      "symbol": "SPWH",
      "shares": 35,
      "entryPrice": 2.86,
-     "lastPrice": 2.8188
+     "lastPrice": 2.78
     }
    ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-stall-bottom",
-   "name": "His: Stall at the bottom",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 909.4,
-   "upDollars": -9090.6,
-   "upPct": -90.9,
-   "realised": -9090.6,
-   "trades": 420,
-   "winPct": 29,
-   "open": 0,
-   "positions": [],
    "lastTrade": null
   },
   {
@@ -4011,19 +3999,47 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 892.4,
-   "upDollars": -9107.6,
-   "upPct": -91.1,
-   "realised": -9097.27,
-   "trades": 522,
+   "equity": 949.21,
+   "upDollars": -9050.79,
+   "upPct": -90.5,
+   "realised": -9050.79,
+   "trades": 523,
    "winPct": 25,
-   "open": 1,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-stall-bottom",
+   "name": "His: Stall at the bottom",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 908.93,
+   "upDollars": -9091.07,
+   "upPct": -90.9,
+   "realised": -9090.6,
+   "trades": 420,
+   "winPct": 29,
+   "open": 3,
    "positions": [
     {
-     "symbol": "HUBC",
-     "shares": 1076,
-     "entryPrice": 0.2068,
-     "lastPrice": 0.1972
+     "symbol": "DCX",
+     "shares": 1047,
+     "entryPrice": 0.2128,
+     "lastPrice": 0.2051
+    },
+    {
+     "symbol": "SPWH",
+     "shares": 81,
+     "entryPrice": 2.79,
+     "lastPrice": 2.78
+    },
+    {
+     "symbol": "GMEX",
+     "shares": 169,
+     "entryPrice": 1.29,
+     "lastPrice": 1.3397
     }
    ],
    "lastTrade": null
@@ -4034,27 +4050,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 829.08,
-   "upDollars": -9170.92,
-   "upPct": -91.7,
-   "realised": -9144.53,
-   "trades": 449,
+   "equity": 866.49,
+   "upDollars": -9133.51,
+   "upPct": -91.3,
+   "realised": -9133.51,
+   "trades": 451,
    "winPct": 25,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "DCX",
-     "shares": 893,
-     "entryPrice": 0.2255,
-     "lastPrice": 0.2084
-    },
-    {
-     "symbol": "HUBC",
-     "shares": 1039,
-     "entryPrice": 0.2079,
-     "lastPrice": 0.1972
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4063,27 +4066,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 648.43,
-   "upDollars": -9351.57,
-   "upPct": -93.5,
-   "realised": -9341.26,
-   "trades": 632,
+   "equity": 671.96,
+   "upDollars": -9328.04,
+   "upPct": -93.3,
+   "realised": -9328.04,
+   "trades": 634,
    "winPct": 18,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "HUBC",
-     "shares": 760,
-     "entryPrice": 0.2155,
-     "lastPrice": 0.1972
-    },
-    {
-     "symbol": "PPCB",
-     "shares": 60,
-     "entryPrice": 2.66,
-     "lastPrice": 2.7201
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4092,19 +4082,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 618.8,
-   "upDollars": -9381.2,
-   "upPct": -93.8,
-   "realised": -9371.72,
-   "trades": 595,
+   "equity": 646.59,
+   "upDollars": -9353.41,
+   "upPct": -93.5,
+   "realised": -9349.49,
+   "trades": 596,
    "winPct": 25,
    "open": 1,
    "positions": [
     {
-     "symbol": "HUBC",
-     "shares": 741,
-     "entryPrice": 0.21,
-     "lastPrice": 0.1972
+     "symbol": "PPCB",
+     "shares": 56,
+     "entryPrice": 2.68,
+     "lastPrice": 2.61
     }
    ],
    "lastTrade": null
@@ -4115,31 +4105,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 549.67,
-   "upDollars": -9450.33,
-   "upPct": -94.5,
-   "realised": -9432.61,
-   "trades": 672,
+   "equity": 597.11,
+   "upDollars": -9402.89,
+   "upPct": -94,
+   "realised": -9420.14,
+   "trades": 675,
    "winPct": 22,
-   "open": 3,
+   "open": 1,
    "positions": [
     {
-     "symbol": "DCX",
-     "shares": 600,
-     "entryPrice": 0.2255,
-     "lastPrice": 0.2084
-    },
-    {
      "symbol": "HUBC",
-     "shares": 698,
-     "entryPrice": 0.2079,
-     "lastPrice": 0.1972
-    },
-    {
-     "symbol": "SPWH",
-     "shares": 48,
-     "entryPrice": 2.82,
-     "lastPrice": 2.82
+     "shares": 579,
+     "entryPrice": 0.25,
+     "lastPrice": 0.2798
     }
    ],
    "lastTrade": null
@@ -4150,21 +4128,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 522.96,
-   "upDollars": -9477.04,
-   "upPct": -94.8,
-   "realised": -9470.42,
-   "trades": 806,
+   "equity": 551,
+   "upDollars": -9449,
+   "upPct": -94.5,
+   "realised": -9449,
+   "trades": 807,
    "winPct": 19,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "HUBC",
-     "shares": 619,
-     "entryPrice": 0.2079,
-     "lastPrice": 0.1972
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   }
  ]
