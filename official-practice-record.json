@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-15",
- "asOfAt": 1797335524464,
+ "asOfAt": 1797336640156,
  "sessionStatus": "in-progress",
- "publishedAt": 1797335524464,
+ "publishedAt": 1797336640156,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -13,13 +13,20 @@
    "kind": "official",
    "startedOn": "2026-10-19",
    "startingCash": 10000,
-   "equity": 11619.18,
-   "upDollars": 1619.18,
-   "upPct": 16.2,
+   "equity": 11627.13,
+   "upDollars": 1627.13,
+   "upPct": 16.3,
    "trades": 37,
    "winPct": 65,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "AUUD (short)",
+     "shares": -205,
+     "entryPrice": 2.828778195,
+     "lastPrice": 2.79
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3354,31 +3361,31 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8321.68,
-   "upDollars": -1678.32,
+   "equity": 8323.78,
+   "upDollars": -1676.22,
    "upPct": -16.8,
    "realised": -1661.72,
    "trades": 1399,
    "winPct": 42,
-   "open": 7,
+   "open": 10,
    "positions": [
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 139.55,
-     "lastPrice": 138.1
+     "lastPrice": 138
     },
     {
      "symbol": "SPDN",
      "shares": 91,
      "entryPrice": 9.24,
-     "lastPrice": 9.2801
+     "lastPrice": 9.27
     },
     {
      "symbol": "KO",
      "shares": 8,
      "entryPrice": 94.26498123976114,
-     "lastPrice": 93.58
+     "lastPrice": 93.54
     },
     {
      "symbol": "TJX",
@@ -3390,19 +3397,37 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.6
+     "lastPrice": 22.5637
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 48.15
+     "lastPrice": 48.0843
     },
     {
      "symbol": "PEP",
      "shares": 5,
      "entryPrice": 139.14004322143782,
-     "lastPrice": 139.2
+     "lastPrice": 139.19
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 123.58,
+     "lastPrice": 123.7305
+    },
+    {
+     "symbol": "ANT",
+     "shares": 6,
+     "entryPrice": 123.28,
+     "lastPrice": 124.28
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 87.65,
+     "lastPrice": 87.6
     }
    ],
    "lastTrade": null
@@ -3461,9 +3486,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7913.48,
-   "upDollars": -2086.52,
-   "upPct": -20.9,
+   "equity": 7919.64,
+   "upDollars": -2080.36,
+   "upPct": -20.8,
    "realised": -2228.36,
    "trades": 81,
    "winPct": 35,
@@ -3479,7 +3504,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.73
+     "lastPrice": 14.7201
     },
     {
      "symbol": "AZTA",
@@ -3503,7 +3528,7 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 154.39
+     "lastPrice": 155.1
     },
     {
      "symbol": "NTSK",
@@ -3515,7 +3540,7 @@
      "symbol": "NUS",
      "shares": 148,
      "entryPrice": 5.13,
-     "lastPrice": 5.18
+     "lastPrice": 5.2
     }
    ],
    "lastTrade": null
@@ -3605,8 +3630,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6413.03,
-   "upDollars": -3586.97,
+   "equity": 6412.99,
+   "upDollars": -3587.01,
    "upPct": -35.9,
    "realised": -3568.34,
    "trades": 69,
@@ -3617,30 +3642,7 @@
      "symbol": "CNEY",
      "shares": 207,
      "entryPrice": 3.05,
-     "lastPrice": 2.96
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-down-bubble",
-   "name": "Down Bubble — box",
-   "kind": "official",
-   "startedOn": "2026-11-09",
-   "startingCash": 10000,
-   "equity": 5874.82,
-   "upDollars": -4125.18,
-   "upPct": -41.3,
-   "realised": -4110.41,
-   "trades": 198,
-   "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "SPWH",
-     "shares": 208,
-     "entryPrice": 2.86,
-     "lastPrice": 2.789
+     "lastPrice": 2.9598
     }
    ],
    "lastTrade": null
@@ -3651,14 +3653,44 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5865.72,
-   "upDollars": -4134.28,
-   "upPct": -41.3,
+   "equity": 6004.1,
+   "upDollars": -3995.9,
+   "upPct": -40,
    "realised": -4134.28,
    "trades": 108,
    "winPct": 20,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "ABSI",
+     "shares": 37,
+     "entryPrice": 15.27,
+     "lastPrice": 19.01
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-down-bubble",
+   "name": "Down Bubble — box",
+   "kind": "official",
+   "startedOn": "2026-11-09",
+   "startingCash": 10000,
+   "equity": 5868.69,
+   "upDollars": -4131.31,
+   "upPct": -41.3,
+   "realised": -4110.41,
+   "trades": 198,
+   "winPct": 28,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "SPWH",
+     "shares": 208,
+     "entryPrice": 2.86,
+     "lastPrice": 2.7595
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3731,19 +3763,25 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 3533.13,
-   "upDollars": -6466.87,
-   "upPct": -64.7,
+   "equity": 3599.43,
+   "upDollars": -6400.57,
+   "upPct": -64,
    "realised": -6459.31,
    "trades": 167,
    "winPct": 28,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "SPWH",
      "shares": 124,
      "entryPrice": 2.85,
-     "lastPrice": 2.789
+     "lastPrice": 2.7595
+    },
+    {
+     "symbol": "ABSI",
+     "shares": 22,
+     "entryPrice": 15.83,
+     "lastPrice": 19.01
     }
    ],
    "lastTrade": null
@@ -3754,8 +3792,8 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 3484.39,
-   "upDollars": -6515.61,
+   "equity": 3480.79,
+   "upDollars": -6519.21,
    "upPct": -65.2,
    "realised": -6506.95,
    "trades": 354,
@@ -3766,7 +3804,7 @@
      "symbol": "SPWH",
      "shares": 122,
      "entryPrice": 2.86,
-     "lastPrice": 2.789
+     "lastPrice": 2.7595
     }
    ],
    "lastTrade": null
@@ -3793,60 +3831,37 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2469.1,
-   "upDollars": -7530.9,
-   "upPct": -75.3,
+   "equity": 2443.34,
+   "upDollars": -7556.66,
+   "upPct": -75.6,
    "realised": -7540.36,
    "trades": 456,
    "winPct": 29,
-   "open": 3,
+   "open": 4,
    "positions": [
     {
      "symbol": "TVGN",
      "shares": 89,
      "entryPrice": 2.74,
-     "lastPrice": 2.73
+     "lastPrice": 2.71
     },
     {
      "symbol": "PPCB",
      "shares": 91,
      "entryPrice": 2.63,
-     "lastPrice": 2.83
+     "lastPrice": 2.5999
     },
     {
      "symbol": "HUBC",
      "shares": 1226,
      "entryPrice": 0.2004,
-     "lastPrice": 0.194
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-trend-break-15",
-   "name": "His: Trend line v: break (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 2315.31,
-   "upDollars": -7684.69,
-   "upPct": -76.8,
-   "realised": -7661.2,
-   "trades": 295,
-   "winPct": 26,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "CNEY",
-     "shares": 71,
-     "entryPrice": 3.23,
-     "lastPrice": 2.96
+     "lastPrice": 0.1914
     },
     {
-     "symbol": "ATPC",
-     "shares": 144,
-     "entryPrice": 1.62,
-     "lastPrice": 1.59
+     "symbol": "AUUD",
+     "shares": 88,
+     "entryPrice": 2.65,
+     "lastPrice": 2.6516
     }
    ],
    "lastTrade": null
@@ -3857,14 +3872,50 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2281.22,
-   "upDollars": -7718.78,
-   "upPct": -77.2,
+   "equity": 2334.84,
+   "upDollars": -7665.16,
+   "upPct": -76.7,
    "realised": -7718.78,
    "trades": 486,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "ABSI",
+     "shares": 14,
+     "entryPrice": 15.18,
+     "lastPrice": 19.01
+    },
+    {
+     "symbol": "HUBC",
+     "shares": 1209,
+     "entryPrice": 0.193,
+     "lastPrice": 0.193
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-trend-break-15",
+   "name": "His: Trend line v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 2310.97,
+   "upDollars": -7689.03,
+   "upPct": -76.9,
+   "realised": -7669.84,
+   "trades": 296,
+   "winPct": 26,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "CNEY",
+     "shares": 71,
+     "entryPrice": 3.23,
+     "lastPrice": 2.9598
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3873,8 +3924,8 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 2258.47,
-   "upDollars": -7741.53,
+   "equity": 2256.14,
+   "upDollars": -7743.86,
    "upPct": -77.4,
    "realised": -7735.92,
    "trades": 340,
@@ -3885,36 +3936,7 @@
      "symbol": "SPWH",
      "shares": 79,
      "entryPrice": 2.86,
-     "lastPrice": 2.789
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-trend-touch-15",
-   "name": "His: Trend line v: touch (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 2141.13,
-   "upDollars": -7858.87,
-   "upPct": -78.6,
-   "realised": -7873.34,
-   "trades": 368,
-   "winPct": 24,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "PPCB",
-     "shares": 79,
-     "entryPrice": 2.67,
-     "lastPrice": 2.83
-    },
-    {
-     "symbol": "UCAR",
-     "shares": 61,
-     "entryPrice": 3.46,
-     "lastPrice": 3.49
+     "lastPrice": 2.7595
     }
    ],
    "lastTrade": null
@@ -3925,8 +3947,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2123.27,
-   "upDollars": -7876.73,
+   "equity": 2121.06,
+   "upDollars": -7878.94,
    "upPct": -78.8,
    "realised": -7872.9,
    "trades": 323,
@@ -3937,7 +3959,30 @@
      "symbol": "SPWH",
      "shares": 75,
      "entryPrice": 2.84,
-     "lastPrice": 2.789
+     "lastPrice": 2.7595
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-trend-touch-15",
+   "name": "His: Trend line v: touch (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 2112.67,
+   "upDollars": -7887.33,
+   "upPct": -78.9,
+   "realised": -7892.86,
+   "trades": 369,
+   "winPct": 24,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "PPCB",
+     "shares": 79,
+     "entryPrice": 2.67,
+     "lastPrice": 2.74
     }
    ],
    "lastTrade": null
@@ -3948,14 +3993,27 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1584.99,
-   "upDollars": -8415.01,
-   "upPct": -84.2,
+   "equity": 1677.03,
+   "upDollars": -8322.97,
+   "upPct": -83.2,
    "realised": -8415.01,
    "trades": 481,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "ABSI",
+     "shares": 25,
+     "entryPrice": 15.11,
+     "lastPrice": 19.01
+    },
+    {
+     "symbol": "AUUD",
+     "shares": 142,
+     "entryPrice": 2.69,
+     "lastPrice": 2.6516
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3964,19 +4022,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1559.33,
-   "upDollars": -8440.67,
-   "upPct": -84.4,
-   "realised": -8456.49,
-   "trades": 538,
+   "equity": 1532.23,
+   "upDollars": -8467.77,
+   "upPct": -84.7,
+   "realised": -8507.85,
+   "trades": 539,
    "winPct": 19,
-   "open": 1,
+   "open": 3,
    "positions": [
     {
      "symbol": "UCAR",
      "shares": 113,
      "entryPrice": 3.35,
-     "lastPrice": 3.49
+     "lastPrice": 3.1
+    },
+    {
+     "symbol": "AUUD",
+     "shares": 132,
+     "entryPrice": 2.81,
+     "lastPrice": 2.6516
+    },
+    {
+     "symbol": "ABSI",
+     "shares": 23,
+     "entryPrice": 15.13,
+     "lastPrice": 19.01
     }
    ],
    "lastTrade": null
@@ -3987,9 +4057,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1318.24,
-   "upDollars": -8681.76,
-   "upPct": -86.8,
+   "equity": 1277.71,
+   "upDollars": -8722.29,
+   "upPct": -87.2,
    "realised": -8689.04,
    "trades": 434,
    "winPct": 29,
@@ -3999,36 +4069,13 @@
      "symbol": "SPWH",
      "shares": 118,
      "entryPrice": 2.84,
-     "lastPrice": 2.789
+     "lastPrice": 2.7595
     },
     {
      "symbol": "UCAR",
      "shares": 95,
      "entryPrice": 3.35,
-     "lastPrice": 3.49
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-six-degrees",
-   "name": "Six Degrees",
-   "kind": "official",
-   "startedOn": "2026-11-09",
-   "startingCash": 10000,
-   "equity": 989.12,
-   "upDollars": -9010.88,
-   "upPct": -90.1,
-   "realised": -9008.4,
-   "trades": 517,
-   "winPct": 15,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "SPWH",
-     "shares": 35,
-     "entryPrice": 2.86,
-     "lastPrice": 2.789
+     "lastPrice": 3.1
     }
    ],
    "lastTrade": null
@@ -4039,47 +4086,48 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 962.53,
-   "upDollars": -9037.47,
-   "upPct": -90.4,
+   "equity": 1029.81,
+   "upDollars": -8970.19,
+   "upPct": -89.7,
    "realised": -9037.47,
    "trades": 525,
    "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "AUUD",
+     "shares": 86,
+     "entryPrice": 2.56,
+     "lastPrice": 2.6516
+    },
+    {
+     "symbol": "ABSI",
+     "shares": 15,
+     "entryPrice": 15.05,
+     "lastPrice": 19.01
+    }
+   ],
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-stall-bottom",
-   "name": "His: Stall at the bottom",
+   "styleId": "auto-practice-six-degrees",
+   "name": "Six Degrees",
    "kind": "official",
-   "startedOn": "2026-11-19",
+   "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 878.99,
-   "upDollars": -9121.01,
-   "upPct": -91.2,
-   "realised": -9124.03,
-   "trades": 425,
-   "winPct": 29,
-   "open": 3,
+   "equity": 988.09,
+   "upDollars": -9011.91,
+   "upPct": -90.1,
+   "realised": -9008.4,
+   "trades": 517,
+   "winPct": 15,
+   "open": 1,
    "positions": [
     {
      "symbol": "SPWH",
-     "shares": 81,
-     "entryPrice": 2.79,
-     "lastPrice": 2.789
-    },
-    {
-     "symbol": "PPCB",
-     "shares": 81,
-     "entryPrice": 2.67,
-     "lastPrice": 2.79
-    },
-    {
-     "symbol": "HUBC",
-     "shares": 1086,
-     "entryPrice": 0.202,
-     "lastPrice": 0.1959
+     "shares": 35,
+     "entryPrice": 2.86,
+     "lastPrice": 2.7595
     }
    ],
    "lastTrade": null
@@ -4090,14 +4138,62 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 838.64,
-   "upDollars": -9161.36,
-   "upPct": -91.6,
+   "equity": 890.94,
+   "upDollars": -9109.06,
+   "upPct": -91.1,
    "realised": -9161.36,
    "trades": 454,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "AUUD",
+     "shares": 75,
+     "entryPrice": 2.58,
+     "lastPrice": 2.6516
+    },
+    {
+     "symbol": "ABSI",
+     "shares": 13,
+     "entryPrice": 15.4,
+     "lastPrice": 19.01
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-stall-bottom",
+   "name": "His: Stall at the bottom",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 868.16,
+   "upDollars": -9131.84,
+   "upPct": -91.3,
+   "realised": -9111.97,
+   "trades": 426,
+   "winPct": 30,
+   "open": 3,
+   "positions": [
+    {
+     "symbol": "SPWH",
+     "shares": 81,
+     "entryPrice": 2.79,
+     "lastPrice": 2.7595
+    },
+    {
+     "symbol": "PPCB",
+     "shares": 81,
+     "entryPrice": 2.67,
+     "lastPrice": 2.5999
+    },
+    {
+     "symbol": "HUBC",
+     "shares": 1086,
+     "entryPrice": 0.202,
+     "lastPrice": 0.1912
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4106,19 +4202,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 726.62,
-   "upDollars": -9273.38,
-   "upPct": -92.7,
-   "realised": -9279.98,
-   "trades": 636,
+   "equity": 747.68,
+   "upDollars": -9252.32,
+   "upPct": -92.5,
+   "realised": -9296.16,
+   "trades": 638,
    "winPct": 18,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
-     "symbol": "PPCB",
-     "shares": 66,
-     "entryPrice": 2.73,
-     "lastPrice": 2.83
+     "symbol": "ABSI",
+     "shares": 11,
+     "entryPrice": 15.15,
+     "lastPrice": 19.01
+    },
+    {
+     "symbol": "AUUD",
+     "shares": 64,
+     "entryPrice": 2.63,
+     "lastPrice": 2.6516
     }
    ],
    "lastTrade": null
@@ -4145,19 +4247,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 562.84,
-   "upDollars": -9437.16,
-   "upPct": -94.4,
-   "realised": -9435.2,
-   "trades": 809,
+   "equity": 579.44,
+   "upDollars": -9420.56,
+   "upPct": -94.2,
+   "realised": -9446.47,
+   "trades": 810,
    "winPct": 19,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
-     "symbol": "PPCB",
+     "symbol": "AUUD",
      "shares": 49,
-     "entryPrice": 2.87,
-     "lastPrice": 2.83
+     "entryPrice": 2.58,
+     "lastPrice": 2.6516
+    },
+    {
+     "symbol": "ABSI",
+     "shares": 8,
+     "entryPrice": 15.1,
+     "lastPrice": 17.9
     }
    ],
    "lastTrade": null
@@ -4168,25 +4276,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 522.27,
-   "upDollars": -9477.73,
-   "upPct": -94.8,
-   "realised": -9477.27,
-   "trades": 681,
+   "equity": 511.25,
+   "upDollars": -9488.75,
+   "upPct": -94.9,
+   "realised": -9487.87,
+   "trades": 683,
    "winPct": 22,
    "open": 2,
    "positions": [
     {
-     "symbol": "ATPC",
-     "shares": 81,
-     "entryPrice": 1.59,
-     "lastPrice": 1.59
+     "symbol": "AUUD",
+     "shares": 48,
+     "entryPrice": 2.67,
+     "lastPrice": 2.6516
     },
     {
-     "symbol": "PPCB",
-     "shares": 46,
-     "entryPrice": 2.8,
-     "lastPrice": 2.79
+     "symbol": "ABSI",
+     "shares": 6,
+     "entryPrice": 18.57,
+     "lastPrice": 18.57
     }
    ],
    "lastTrade": null
