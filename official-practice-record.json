@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-16",
- "asOfAt": 1797420431480,
+ "asOfAt": 1797421334524,
  "sessionStatus": "in-progress",
- "publishedAt": 1797420431480,
+ "publishedAt": 1797421334524,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,13 +28,13 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10742.41,
-   "upDollars": 742.41,
+   "equity": 10735.78,
+   "upDollars": 735.78,
    "upPct": 7.4,
    "realised": 709.27,
    "trades": 31,
    "winPct": 45,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "SLN",
@@ -47,6 +47,12 @@
      "shares": 11,
      "entryPrice": 45.4,
      "lastPrice": 46.9584
+    },
+    {
+     "symbol": "HCAI",
+     "shares": 130,
+     "entryPrice": 4.13,
+     "lastPrice": 4.079
     }
    ],
    "lastTrade": null
@@ -3229,24 +3235,47 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-quiet-pullback",
+   "name": "His: Quiet pullback",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 8316.58,
+   "upDollars": -1683.42,
+   "upPct": -16.8,
+   "realised": -1793.76,
+   "trades": 88,
+   "winPct": 31,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 3448,
+     "entryPrice": 0.2372,
+     "lastPrice": 0.2692
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-cookie-monster-liquid",
    "name": "Cookie Monster (liquid list)",
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8315.04,
-   "upDollars": -1684.96,
-   "upPct": -16.8,
+   "equity": 8313.12,
+   "upDollars": -1686.88,
+   "upPct": -16.9,
    "realised": -1654.27,
    "trades": 1485,
    "winPct": 42,
-   "open": 8,
+   "open": 9,
    "positions": [
     {
      "symbol": "KO",
      "shares": 8,
      "entryPrice": 94.26498123976114,
-     "lastPrice": 93.0877
+     "lastPrice": 93.039
     },
     {
      "symbol": "TJX",
@@ -3258,19 +3287,19 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.3
+     "lastPrice": 22.27
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 47.8
+     "lastPrice": 47.77
     },
     {
      "symbol": "BAC",
      "shares": 14,
      "entryPrice": 44.39,
-     "lastPrice": 44.3
+     "lastPrice": 44.4
     },
     {
      "symbol": "SCHW",
@@ -3282,13 +3311,19 @@
      "symbol": "C",
      "shares": 7,
      "entryPrice": 104.35,
-     "lastPrice": 104.8
+     "lastPrice": 104.81
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 120.92,
-     "lastPrice": 120.3239
+     "lastPrice": 120.3207
+    },
+    {
+     "symbol": "IREN",
+     "shares": 68,
+     "entryPrice": 12.24,
+     "lastPrice": 12.22
     }
    ],
    "lastTrade": null
@@ -3307,29 +3342,6 @@
    "winPct": 30,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-quiet-pullback",
-   "name": "His: Quiet pullback",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 8270.03,
-   "upDollars": -1729.97,
-   "upPct": -17.3,
-   "realised": -1793.76,
-   "trades": 88,
-   "winPct": 31,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "BZAI",
-     "shares": 3448,
-     "entryPrice": 0.2372,
-     "lastPrice": 0.2557
-    }
-   ],
    "lastTrade": null
   },
   {
@@ -3435,13 +3447,13 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7687.99,
-   "upDollars": -2312.01,
-   "upPct": -23.1,
-   "realised": -2527.76,
-   "trades": 84,
-   "winPct": 33,
-   "open": 10,
+   "equity": 7625.81,
+   "upDollars": -2374.19,
+   "upPct": -23.7,
+   "realised": -2520.02,
+   "trades": 85,
+   "winPct": 34,
+   "open": 9,
    "positions": [
     {
      "symbol": "LINC",
@@ -3453,7 +3465,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 13.93
+     "lastPrice": 13.685
     },
     {
      "symbol": "AZTA",
@@ -3477,13 +3489,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 161.84
+     "lastPrice": 161.76
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.6
+     "lastPrice": 34.59
     },
     {
      "symbol": "NUS",
@@ -3495,13 +3507,7 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.56
-    },
-    {
-     "symbol": "HCAI",
-     "shares": 129,
-     "entryPrice": 3.99,
-     "lastPrice": 4.62
+     "lastPrice": 1.6
     }
    ],
    "lastTrade": null
@@ -3543,14 +3549,21 @@
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 7237.79,
-   "upDollars": -2762.21,
-   "upPct": -27.6,
+   "equity": 7228.87,
+   "upDollars": -2771.13,
+   "upPct": -27.7,
    "realised": -2762.21,
    "trades": 50,
    "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "HCAI",
+     "shares": 175,
+     "entryPrice": 4.13,
+     "lastPrice": 4.079
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3591,8 +3604,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6016.46,
-   "upDollars": -3983.54,
+   "equity": 6020.26,
+   "upDollars": -3979.74,
    "upPct": -39.8,
    "realised": -3965.8,
    "trades": 76,
@@ -3603,7 +3616,7 @@
      "symbol": "EXK",
      "shares": 74,
      "entryPrice": 8.09,
-     "lastPrice": 7.8503
+     "lastPrice": 7.9016
     }
    ],
    "lastTrade": null
@@ -3614,14 +3627,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5819.69,
-   "upDollars": -4180.31,
-   "upPct": -41.8,
+   "equity": 5829.05,
+   "upDollars": -4170.95,
+   "upPct": -41.7,
    "realised": -4180.31,
    "trades": 209,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 2177,
+     "entryPrice": 0.2649,
+     "lastPrice": 0.2692
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3646,9 +3666,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5496.91,
-   "upDollars": -4503.09,
-   "upPct": -45,
+   "equity": 5526.92,
+   "upDollars": -4473.08,
+   "upPct": -44.7,
    "realised": -4537.77,
    "trades": 120,
    "winPct": 22,
@@ -3658,7 +3678,7 @@
      "symbol": "BZAI",
      "shares": 2223,
      "entryPrice": 0.2401,
-     "lastPrice": 0.2557
+     "lastPrice": 0.2692
     }
    ],
    "lastTrade": null
@@ -3717,8 +3737,8 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 3416.48,
-   "upDollars": -6583.52,
+   "equity": 3418.63,
+   "upDollars": -6581.37,
    "upPct": -65.8,
    "realised": -6573.45,
    "trades": 176,
@@ -3729,7 +3749,7 @@
      "symbol": "EXK",
      "shares": 42,
      "entryPrice": 8.09,
-     "lastPrice": 7.8503
+     "lastPrice": 7.9016
     }
    ],
    "lastTrade": null
@@ -3740,14 +3760,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 3370.93,
-   "upDollars": -6629.07,
-   "upPct": -66.3,
+   "equity": 3376.35,
+   "upDollars": -6623.65,
+   "upPct": -66.2,
    "realised": -6629.07,
    "trades": 367,
    "winPct": 20,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 1261,
+     "entryPrice": 0.2649,
+     "lastPrice": 0.2692
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3756,9 +3783,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2834.67,
-   "upDollars": -7165.33,
-   "upPct": -71.7,
+   "equity": 2836.47,
+   "upDollars": -7163.53,
+   "upPct": -71.6,
    "realised": -7156.94,
    "trades": 240,
    "winPct": 18,
@@ -3768,7 +3795,7 @@
      "symbol": "EXK",
      "shares": 35,
      "entryPrice": 8.09,
-     "lastPrice": 7.8503
+     "lastPrice": 7.9016
     }
    ],
    "lastTrade": null
@@ -3779,14 +3806,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 2131.07,
-   "upDollars": -7868.93,
+   "equity": 2134.18,
+   "upDollars": -7865.82,
    "upPct": -78.7,
    "realised": -7868.93,
    "trades": 353,
    "winPct": 16,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 797,
+     "entryPrice": 0.2653,
+     "lastPrice": 0.2692
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3795,37 +3829,43 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2053.15,
-   "upDollars": -7946.85,
-   "upPct": -79.5,
+   "equity": 2067.61,
+   "upDollars": -7932.39,
+   "upPct": -79.3,
    "realised": -7959.73,
    "trades": 544,
    "winPct": 27,
-   "open": 4,
+   "open": 5,
    "positions": [
     {
      "symbol": "CWD",
      "shares": 743,
      "entryPrice": 0.2776,
-     "lastPrice": 0.2669
+     "lastPrice": 0.265
     },
     {
      "symbol": "YMAT",
      "shares": 96,
      "entryPrice": 2.11,
-     "lastPrice": 2.18
+     "lastPrice": 2.25
     },
     {
      "symbol": "BZAI",
      "shares": 830,
      "entryPrice": 0.2399,
-     "lastPrice": 0.2569
+     "lastPrice": 0.2692
     },
     {
      "symbol": "GDHG",
      "shares": 134,
      "entryPrice": 1.52,
-     "lastPrice": 1.52
+     "lastPrice": 1.5185
+    },
+    {
+     "symbol": "NXL",
+     "shares": 90,
+     "entryPrice": 2.3,
+     "lastPrice": 2.2905
     }
    ],
    "lastTrade": null
@@ -3836,8 +3876,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2035.12,
-   "upDollars": -7964.88,
+   "equity": 2043.47,
+   "upDollars": -7956.53,
    "upPct": -79.6,
    "realised": -7979.74,
    "trades": 346,
@@ -3848,19 +3888,19 @@
      "symbol": "BZAI",
      "shares": 882,
      "entryPrice": 0.2286,
-     "lastPrice": 0.2557
+     "lastPrice": 0.2692
     },
     {
      "symbol": "CWD",
      "shares": 727,
      "entryPrice": 0.2776,
-     "lastPrice": 0.2701
+     "lastPrice": 0.265
     },
     {
      "symbol": "NXL",
      "shares": 87,
      "entryPrice": 2.33,
-     "lastPrice": 2.2887
+     "lastPrice": 2.2905
     }
    ],
    "lastTrade": null
@@ -3887,8 +3927,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1980.93,
-   "upDollars": -8019.07,
+   "equity": 1979.37,
+   "upDollars": -8020.63,
    "upPct": -80.2,
    "realised": -8002.65,
    "trades": 476,
@@ -3899,13 +3939,13 @@
      "symbol": "CWD",
      "shares": 723,
      "entryPrice": 0.2777,
-     "lastPrice": 0.2669
+     "lastPrice": 0.265
     },
     {
      "symbol": "GDHG",
      "shares": 123,
      "entryPrice": 1.59,
-     "lastPrice": 1.52
+     "lastPrice": 1.5185
     }
    ],
    "lastTrade": null
@@ -3916,9 +3956,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1743.48,
-   "upDollars": -8256.52,
-   "upPct": -82.6,
+   "equity": 1767.28,
+   "upDollars": -8232.72,
+   "upPct": -82.3,
    "realised": -8266.75,
    "trades": 394,
    "winPct": 23,
@@ -3928,7 +3968,7 @@
      "symbol": "BZAI",
      "shares": 1763,
      "entryPrice": 0.2499,
-     "lastPrice": 0.2557
+     "lastPrice": 0.2692
     }
    ],
    "lastTrade": null
@@ -3939,8 +3979,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1468.37,
-   "upDollars": -8531.63,
+   "equity": 1465.81,
+   "upDollars": -8534.19,
    "upPct": -85.3,
    "realised": -8518.44,
    "trades": 487,
@@ -3951,7 +3991,7 @@
      "symbol": "CWD",
      "shares": 1346,
      "entryPrice": 0.2767,
-     "lastPrice": 0.2669
+     "lastPrice": 0.265
     }
    ],
    "lastTrade": null
@@ -3962,9 +4002,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1215.22,
-   "upDollars": -8784.78,
-   "upPct": -87.8,
+   "equity": 1213.46,
+   "upDollars": -8786.54,
+   "upPct": -87.9,
    "realised": -8786.34,
    "trades": 573,
    "winPct": 19,
@@ -3974,7 +4014,7 @@
      "symbol": "TGEN",
      "shares": 160,
      "entryPrice": 1.89,
-     "lastPrice": 1.8998
+     "lastPrice": 1.8888
     }
    ],
    "lastTrade": null
@@ -3985,25 +4025,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 959.04,
-   "upDollars": -9040.96,
-   "upPct": -90.4,
-   "realised": -9040.57,
-   "trades": 460,
+   "equity": 930.49,
+   "upDollars": -9069.51,
+   "upPct": -90.7,
+   "realised": -9066.07,
+   "trades": 461,
    "winPct": 28,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "EXK",
      "shares": 29,
      "entryPrice": 8.02,
-     "lastPrice": 7.9716
-    },
-    {
-     "symbol": "HCAI",
-     "shares": 51,
-     "entryPrice": 4.6,
-     "lastPrice": 4.62
+     "lastPrice": 7.9016
     }
    ],
    "lastTrade": null
@@ -4014,14 +4048,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 862.54,
-   "upDollars": -9137.46,
+   "equity": 863.9,
+   "upDollars": -9136.1,
    "upPct": -91.4,
    "realised": -9137.46,
    "trades": 539,
    "winPct": 15,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 322,
+     "entryPrice": 0.265,
+     "lastPrice": 0.2692
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4030,25 +4071,37 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 791.11,
-   "upDollars": -9208.89,
-   "upPct": -92.1,
+   "equity": 804.35,
+   "upDollars": -9195.65,
+   "upPct": -92,
    "realised": -9220.27,
    "trades": 441,
    "winPct": 30,
-   "open": 2,
+   "open": 4,
    "positions": [
     {
      "symbol": "NXL",
      "shares": 77,
      "entryPrice": 2.47,
-     "lastPrice": 2.2601
+     "lastPrice": 2.2905
     },
     {
      "symbol": "BZAI",
      "shares": 861,
      "entryPrice": 0.2249,
-     "lastPrice": 0.2569
+     "lastPrice": 0.2692
+    },
+    {
+     "symbol": "EXK",
+     "shares": 25,
+     "entryPrice": 7.85,
+     "lastPrice": 7.9016
+    },
+    {
+     "symbol": "HCAI",
+     "shares": 47,
+     "entryPrice": 4.1,
+     "lastPrice": 4.079
     }
    ],
    "lastTrade": null
@@ -4059,9 +4112,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 767.23,
-   "upDollars": -9232.77,
-   "upPct": -92.3,
+   "equity": 775.09,
+   "upDollars": -9224.91,
+   "upPct": -92.2,
    "realised": -9242.98,
    "trades": 538,
    "winPct": 26,
@@ -4071,13 +4124,13 @@
      "symbol": "BZAI",
      "shares": 770,
      "entryPrice": 0.2401,
-     "lastPrice": 0.2569
+     "lastPrice": 0.2692
     },
     {
      "symbol": "EXK",
      "shares": 23,
      "entryPrice": 8.09,
-     "lastPrice": 7.9716
+     "lastPrice": 7.9016
     }
    ],
    "lastTrade": null
@@ -4088,31 +4141,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 692.32,
-   "upDollars": -9307.68,
-   "upPct": -93.1,
-   "realised": -9350.34,
-   "trades": 468,
+   "equity": 681.36,
+   "upDollars": -9318.64,
+   "upPct": -93.2,
+   "realised": -9329.22,
+   "trades": 469,
    "winPct": 25,
-   "open": 3,
+   "open": 2,
    "positions": [
-    {
-     "symbol": "HCAI",
-     "shares": 44,
-     "entryPrice": 3.74,
-     "lastPrice": 4.62
-    },
     {
      "symbol": "EXK",
      "shares": 20,
      "entryPrice": 8.02,
-     "lastPrice": 7.9716
+     "lastPrice": 7.9016
     },
     {
      "symbol": "BZAI",
      "shares": 654,
      "entryPrice": 0.2494,
-     "lastPrice": 0.2569
+     "lastPrice": 0.2692
     }
    ],
    "lastTrade": null
@@ -4139,25 +4186,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 504.25,
-   "upDollars": -9495.75,
-   "upPct": -95,
-   "realised": -9504.21,
-   "trades": 627,
+   "equity": 486.18,
+   "upDollars": -9513.82,
+   "upPct": -95.1,
+   "realised": -9533.36,
+   "trades": 628,
    "winPct": 25,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "BZAI",
      "shares": 987,
      "entryPrice": 0.2494,
-     "lastPrice": 0.2569
-    },
-    {
-     "symbol": "HCAI",
-     "shares": 53,
-     "entryPrice": 4.6,
-     "lastPrice": 4.62
+     "lastPrice": 0.2692
     }
    ],
    "lastTrade": null
@@ -4168,9 +4209,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 417.37,
-   "upDollars": -9582.63,
-   "upPct": -95.8,
+   "equity": 428.48,
+   "upDollars": -9571.52,
+   "upPct": -95.7,
    "realised": -9595.39,
    "trades": 828,
    "winPct": 19,
@@ -4180,7 +4221,7 @@
      "symbol": "BZAI",
      "shares": 823,
      "entryPrice": 0.2402,
-     "lastPrice": 0.2557
+     "lastPrice": 0.2692
     }
    ],
    "lastTrade": null
