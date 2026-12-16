@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-16",
- "asOfAt": 1797427657542,
+ "asOfAt": 1797428560629,
  "sessionStatus": "in-progress",
- "publishedAt": 1797427657542,
+ "publishedAt": 1797428560629,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3186,9 +3186,9 @@
    "kind": "official",
    "startedOn": "2026-12-02",
    "startingCash": 10000,
-   "equity": 8788.99,
-   "upDollars": -1211.01,
-   "upPct": -12.1,
+   "equity": 8795.77,
+   "upDollars": -1204.23,
+   "upPct": -12,
    "realised": -1219.19,
    "trades": 40,
    "winPct": 35,
@@ -3198,7 +3198,7 @@
      "symbol": "XENE",
      "shares": 17,
      "entryPrice": 51.2,
-     "lastPrice": 51.681
+     "lastPrice": 52.08
     }
    ],
    "lastTrade": null
@@ -3241,11 +3241,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8283.99,
-   "upDollars": -1716.01,
+   "equity": 8279.16,
+   "upDollars": -1720.84,
    "upPct": -17.2,
-   "realised": -1648.73,
-   "trades": 1495,
+   "realised": -1648.43,
+   "trades": 1496,
    "winPct": 42,
    "open": 10,
    "positions": [
@@ -3259,55 +3259,78 @@
      "symbol": "TJX",
      "shares": 6,
      "entryPrice": 138.62,
-     "lastPrice": 134.85
+     "lastPrice": 135.5
     },
     {
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.2377
+     "lastPrice": 22.24
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 47.5
+     "lastPrice": 47.42
     },
     {
      "symbol": "BAC",
      "shares": 14,
      "entryPrice": 44.39,
-     "lastPrice": 44.27
+     "lastPrice": 44.2399
     },
     {
      "symbol": "SCHW",
      "shares": 7,
      "entryPrice": 89.16,
-     "lastPrice": 89.51
+     "lastPrice": 89.4457
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 104.35,
-     "lastPrice": 105.19
+     "lastPrice": 105
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 120.92,
-     "lastPrice": 119.5
-    },
-    {
-     "symbol": "ANT",
-     "shares": 6,
-     "entryPrice": 133.83,
-     "lastPrice": 133.85
+     "lastPrice": 119.543
     },
     {
      "symbol": "SPCX",
      "shares": 5,
      "entryPrice": 150.68,
-     "lastPrice": 150.68
+     "lastPrice": 150.6
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 85.92,
+     "lastPrice": 85.3314
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-quiet-pullback",
+   "name": "His: Quiet pullback",
+   "kind": "official",
+   "startedOn": "2026-11-20",
+   "startingCash": 10000,
+   "equity": 8271.69,
+   "upDollars": -1728.31,
+   "upPct": -17.3,
+   "realised": -1715.49,
+   "trades": 89,
+   "winPct": 31,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 3561,
+     "entryPrice": 0.232,
+     "lastPrice": 0.2284
     }
    ],
    "lastTrade": null
@@ -3378,37 +3401,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-quiet-pullback",
-   "name": "His: Quiet pullback",
-   "kind": "official",
-   "startedOn": "2026-11-20",
-   "startingCash": 10000,
-   "equity": 8264.57,
-   "upDollars": -1735.43,
-   "upPct": -17.4,
-   "realised": -1715.49,
-   "trades": 89,
-   "winPct": 31,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "BZAI",
-     "shares": 3561,
-     "entryPrice": 0.232,
-     "lastPrice": 0.2264
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-peek-little3",
    "name": "His: Peek around v: little = a third",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 8242.58,
-   "upDollars": -1757.42,
-   "upPct": -17.6,
+   "equity": 8255.36,
+   "upDollars": -1744.64,
+   "upPct": -17.4,
    "realised": -1765.12,
    "trades": 44,
    "winPct": 30,
@@ -3418,7 +3418,7 @@
      "symbol": "XENE",
      "shares": 16,
      "entryPrice": 51.2,
-     "lastPrice": 51.681
+     "lastPrice": 52.48
     }
    ],
    "lastTrade": null
@@ -3461,9 +3461,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7664.4,
-   "upDollars": -2335.6,
-   "upPct": -23.4,
+   "equity": 7647.99,
+   "upDollars": -2352.01,
+   "upPct": -23.5,
    "realised": -2520.02,
    "trades": 85,
    "winPct": 34,
@@ -3479,7 +3479,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 13.6
+     "lastPrice": 13.62
     },
     {
      "symbol": "AZTA",
@@ -3497,19 +3497,19 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 19.6361
+     "lastPrice": 19.59
     },
     {
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 164.1
+     "lastPrice": 163.69
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.8498
+     "lastPrice": 34.73
     },
     {
      "symbol": "NUS",
@@ -3521,7 +3521,7 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.61
+     "lastPrice": 1.5897
     }
    ],
    "lastTrade": null
@@ -3532,8 +3532,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7499.04,
-   "upDollars": -2500.96,
+   "equity": 7504.62,
+   "upDollars": -2495.38,
    "upPct": -25,
    "realised": -2507.7,
    "trades": 85,
@@ -3544,7 +3544,7 @@
      "symbol": "XENE",
      "shares": 14,
      "entryPrice": 51.2,
-     "lastPrice": 51.681
+     "lastPrice": 52.08
     }
    ],
    "lastTrade": null
@@ -3602,9 +3602,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6817.68,
-   "upDollars": -3182.32,
-   "upPct": -31.8,
+   "equity": 6828.07,
+   "upDollars": -3171.93,
+   "upPct": -31.7,
    "realised": -3188.57,
    "trades": 99,
    "winPct": 24,
@@ -3614,7 +3614,7 @@
      "symbol": "XENE",
      "shares": 13,
      "entryPrice": 51.2,
-     "lastPrice": 51.681
+     "lastPrice": 52.48
     }
    ],
    "lastTrade": null
@@ -3625,31 +3625,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6127.95,
-   "upDollars": -3872.05,
-   "upPct": -38.7,
-   "realised": -3965.8,
-   "trades": 76,
-   "winPct": 24,
-   "open": 3,
+   "equity": 6139.02,
+   "upDollars": -3860.98,
+   "upPct": -38.6,
+   "realised": -3843.01,
+   "trades": 77,
+   "winPct": 25,
+   "open": 2,
    "positions": [
     {
      "symbol": "EXK",
      "shares": 74,
      "entryPrice": 8.09,
-     "lastPrice": 7.7328
+     "lastPrice": 7.7
     },
     {
      "symbol": "XENE",
      "shares": 11,
      "entryPrice": 51.49,
-     "lastPrice": 51.681
-    },
-    {
-     "symbol": "OLB",
-     "shares": 3622,
-     "entryPrice": 0.174,
-     "lastPrice": 0.2066
+     "lastPrice": 52.48
     }
    ],
    "lastTrade": null
@@ -3692,11 +3686,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5448.2,
-   "upDollars": -4551.8,
-   "upPct": -45.5,
-   "realised": -4551.8,
-   "trades": 122,
+   "equity": 5355.45,
+   "upDollars": -4644.55,
+   "upPct": -46.4,
+   "realised": -4644.55,
+   "trades": 123,
    "winPct": 22,
    "open": 0,
    "positions": [],
@@ -3756,25 +3750,19 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 3397.53,
-   "upDollars": -6602.47,
+   "equity": 3398.39,
+   "upDollars": -6601.61,
    "upPct": -66,
-   "realised": -6624.25,
-   "trades": 177,
+   "realised": -6585.23,
+   "trades": 178,
    "winPct": 28,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "EXK",
      "shares": 42,
      "entryPrice": 8.09,
-     "lastPrice": 7.7328
-    },
-    {
-     "symbol": "OLB",
-     "shares": 1719,
-     "entryPrice": 0.1852,
-     "lastPrice": 0.2066
+     "lastPrice": 7.7
     }
    ],
    "lastTrade": null
@@ -3801,8 +3789,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2830.56,
-   "upDollars": -7169.44,
+   "equity": 2829.41,
+   "upDollars": -7170.59,
    "upPct": -71.7,
    "realised": -7156.94,
    "trades": 240,
@@ -3813,7 +3801,7 @@
      "symbol": "EXK",
      "shares": 35,
      "entryPrice": 8.09,
-     "lastPrice": 7.7328
+     "lastPrice": 7.7
     }
    ],
    "lastTrade": null
@@ -3840,25 +3828,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2087.34,
-   "upDollars": -7912.66,
+   "equity": 2093.69,
+   "upDollars": -7906.31,
    "upPct": -79.1,
-   "realised": -7965.83,
-   "trades": 320,
+   "realised": -7908.08,
+   "trades": 321,
    "winPct": 27,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "XENE",
      "shares": 3,
      "entryPrice": 51.49,
-     "lastPrice": 51.681
-    },
-    {
-     "symbol": "OLB",
-     "shares": 1226,
-     "entryPrice": 0.1637,
-     "lastPrice": 0.2066
+     "lastPrice": 52.08
     }
    ],
    "lastTrade": null
@@ -3869,19 +3851,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 1997.11,
-   "upDollars": -8002.89,
+   "equity": 1997.17,
+   "upDollars": -8002.83,
    "upPct": -80,
    "realised": -7984.35,
    "trades": 348,
    "winPct": 31,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "CWD",
      "shares": 727,
      "entryPrice": 0.2776,
-     "lastPrice": 0.2521
+     "lastPrice": 0.255
+    },
+    {
+     "symbol": "TGEN",
+     "shares": 102,
+     "entryPrice": 1.97,
+     "lastPrice": 1.95
     }
    ],
    "lastTrade": null
@@ -3892,11 +3880,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1880.5,
-   "upDollars": -8119.5,
+   "equity": 1879.31,
+   "upDollars": -8120.69,
    "upPct": -81.2,
-   "realised": -8099.21,
-   "trades": 552,
+   "realised": -8120.01,
+   "trades": 553,
    "winPct": 27,
    "open": 3,
    "positions": [
@@ -3904,19 +3892,19 @@
      "symbol": "YMAT",
      "shares": 96,
      "entryPrice": 2.11,
-     "lastPrice": 2.0704
+     "lastPrice": 2.0895
     },
     {
      "symbol": "XENE",
      "shares": 9,
      "entryPrice": 52.3,
-     "lastPrice": 51.681
+     "lastPrice": 52.48
     },
     {
-     "symbol": "HCAI",
-     "shares": 52,
-     "entryPrice": 3.8,
-     "lastPrice": 3.59
+     "symbol": "NXL",
+     "shares": 240,
+     "entryPrice": 1.95,
+     "lastPrice": 1.9486
     }
    ],
    "lastTrade": null
@@ -3927,19 +3915,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1834.53,
-   "upDollars": -8165.47,
-   "upPct": -81.7,
-   "realised": -8129.84,
-   "trades": 482,
+   "equity": 1775.45,
+   "upDollars": -8224.55,
+   "upPct": -82.2,
+   "realised": -8229.05,
+   "trades": 484,
    "winPct": 29,
    "open": 1,
    "positions": [
     {
-     "symbol": "HCAI",
-     "shares": 127,
-     "entryPrice": 3.8,
-     "lastPrice": 3.5195
+     "symbol": "TGEN",
+     "shares": 225,
+     "entryPrice": 1.97,
+     "lastPrice": 1.99
     }
    ],
    "lastTrade": null
@@ -3966,14 +3954,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1328.27,
-   "upDollars": -8671.73,
-   "upPct": -86.7,
-   "realised": -8671.73,
-   "trades": 495,
+   "equity": 1320.32,
+   "upDollars": -8679.68,
+   "upPct": -86.8,
+   "realised": -8683.02,
+   "trades": 496,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TGEN",
+     "shares": 167,
+     "entryPrice": 1.97,
+     "lastPrice": 1.99
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3982,11 +3977,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1218.17,
-   "upDollars": -8781.83,
-   "upPct": -87.8,
-   "realised": -8786.34,
-   "trades": 573,
+   "equity": 1127.17,
+   "upDollars": -8872.83,
+   "upPct": -88.7,
+   "realised": -8882.43,
+   "trades": 574,
    "winPct": 19,
    "open": 1,
    "positions": [
@@ -3994,7 +3989,7 @@
      "symbol": "TGEN",
      "shares": 160,
      "entryPrice": 1.89,
-     "lastPrice": 1.9182
+     "lastPrice": 1.95
     }
    ],
    "lastTrade": null
@@ -4005,8 +4000,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 885.55,
-   "upDollars": -9114.45,
+   "equity": 888.74,
+   "upDollars": -9111.26,
    "upPct": -91.1,
    "realised": -9116.38,
    "trades": 465,
@@ -4017,7 +4012,7 @@
      "symbol": "XENE",
      "shares": 4,
      "entryPrice": 51.2,
-     "lastPrice": 51.681
+     "lastPrice": 52.48
     }
    ],
    "lastTrade": null
@@ -4044,25 +4039,19 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 738.75,
-   "upDollars": -9261.25,
+   "equity": 735.37,
+   "upDollars": -9264.63,
    "upPct": -92.6,
-   "realised": -9250.92,
-   "trades": 540,
+   "realised": -9255.66,
+   "trades": 541,
    "winPct": 26,
-   "open": 2,
+   "open": 1,
    "positions": [
     {
      "symbol": "EXK",
      "shares": 23,
      "entryPrice": 8.09,
-     "lastPrice": 7.7328
-    },
-    {
-     "symbol": "TGEN",
-     "shares": 97,
-     "entryPrice": 1.94,
-     "lastPrice": 1.9182
+     "lastPrice": 7.7
     }
    ],
    "lastTrade": null
@@ -4073,8 +4062,8 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 742.52,
-   "upDollars": -9257.48,
+   "equity": 741.73,
+   "upDollars": -9258.27,
    "upPct": -92.6,
    "realised": -9248.92,
    "trades": 448,
@@ -4085,25 +4074,25 @@
      "symbol": "EXK",
      "shares": 25,
      "entryPrice": 7.85,
-     "lastPrice": 7.7328
+     "lastPrice": 7.7
     },
     {
      "symbol": "TMC",
      "shares": 88,
      "entryPrice": 2.12,
-     "lastPrice": 2.0698
+     "lastPrice": 2.0699
     },
     {
      "symbol": "HCAI",
      "shares": 50,
      "entryPrice": 3.54,
-     "lastPrice": 3.59
+     "lastPrice": 3.4805
     },
     {
      "symbol": "NXL",
      "shares": 96,
      "entryPrice": 1.93,
-     "lastPrice": 1.8913
+     "lastPrice": 1.9486
     }
    ],
    "lastTrade": null
@@ -4114,31 +4103,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 649.64,
-   "upDollars": -9350.36,
+   "equity": 649.09,
+   "upDollars": -9350.91,
    "upPct": -93.5,
-   "realised": -9340.91,
-   "trades": 471,
+   "realised": -9345.05,
+   "trades": 472,
    "winPct": 25,
-   "open": 3,
+   "open": 2,
    "positions": [
     {
      "symbol": "EXK",
      "shares": 20,
      "entryPrice": 8.02,
-     "lastPrice": 7.7328
+     "lastPrice": 7.7
     },
     {
      "symbol": "XENE",
      "shares": 3,
      "entryPrice": 52.3,
-     "lastPrice": 51.681
-    },
-    {
-     "symbol": "TGEN",
-     "shares": 85,
-     "entryPrice": 1.94,
-     "lastPrice": 1.9182
+     "lastPrice": 52.48
     }
    ],
    "lastTrade": null
@@ -4149,11 +4132,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 546.64,
-   "upDollars": -9453.36,
-   "upPct": -94.5,
-   "realised": -9453.36,
-   "trades": 659,
+   "equity": 518.73,
+   "upDollars": -9481.27,
+   "upPct": -94.8,
+   "realised": -9481.27,
+   "trades": 660,
    "winPct": 18,
    "open": 0,
    "positions": [],
@@ -4165,42 +4148,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 451.84,
-   "upDollars": -9548.16,
+   "equity": 453.55,
+   "upDollars": -9546.45,
    "upPct": -95.5,
    "realised": -9549.85,
    "trades": 633,
    "winPct": 25,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "OLOX",
      "shares": 889,
      "entryPrice": 0.253,
-     "lastPrice": 0.2549
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thirty-break",
-   "name": "His: 30 MA break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 383.77,
-   "upDollars": -9616.23,
-   "upPct": -96.2,
-   "realised": -9613.97,
-   "trades": 833,
-   "winPct": 19,
-   "open": 1,
-   "positions": [
+     "lastPrice": 0.257
+    },
     {
-     "symbol": "TGEN",
-     "shares": 104,
-     "entryPrice": 1.94,
-     "lastPrice": 1.9182
+     "symbol": "NXL",
+     "shares": 112,
+     "entryPrice": 1.95,
+     "lastPrice": 1.9486
     }
    ],
    "lastTrade": null
@@ -4217,6 +4183,22 @@
    "realised": -9638.88,
    "trades": 697,
    "winPct": 21,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-thirty-break",
+   "name": "His: 30 MA break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 346.87,
+   "upDollars": -9653.13,
+   "upPct": -96.5,
+   "realised": -9653.13,
+   "trades": 835,
+   "winPct": 19,
    "open": 0,
    "positions": [],
    "lastTrade": null
