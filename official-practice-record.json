@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-16",
- "asOfAt": 1797416818183,
+ "asOfAt": 1797417721611,
  "sessionStatus": "in-progress",
- "publishedAt": 1797416818183,
+ "publishedAt": 1797417721611,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3234,19 +3234,19 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8316.16,
-   "upDollars": -1683.84,
+   "equity": 8317.39,
+   "upDollars": -1682.61,
    "upPct": -16.8,
    "realised": -1654.36,
    "trades": 1483,
    "winPct": 42,
-   "open": 8,
+   "open": 10,
    "positions": [
     {
      "symbol": "KO",
      "shares": 8,
      "entryPrice": 94.26498123976114,
-     "lastPrice": 93.03
+     "lastPrice": 93.04
     },
     {
      "symbol": "TJX",
@@ -3258,7 +3258,7 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.3175
+     "lastPrice": 22.32
     },
     {
      "symbol": "VZ",
@@ -3270,7 +3270,7 @@
      "symbol": "BAC",
      "shares": 14,
      "entryPrice": 44.39,
-     "lastPrice": 44.29
+     "lastPrice": 44.2477
     },
     {
      "symbol": "SCHW",
@@ -3288,7 +3288,19 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 120.92,
-     "lastPrice": 120.2
+     "lastPrice": 120.18
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 120.53,
+     "lastPrice": 120.48
+    },
+    {
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 84.58,
+     "lastPrice": 84.81
     }
    ],
    "lastTrade": null
@@ -3380,9 +3392,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8150.04,
-   "upDollars": -1849.96,
-   "upPct": -18.5,
+   "equity": 8162.45,
+   "upDollars": -1837.55,
+   "upPct": -18.4,
    "realised": -1793.76,
    "trades": 88,
    "winPct": 31,
@@ -3392,7 +3404,7 @@
      "symbol": "BZAI",
      "shares": 3448,
      "entryPrice": 0.2372,
-     "lastPrice": 0.2209
+     "lastPrice": 0.2245
     }
    ],
    "lastTrade": null
@@ -3435,9 +3447,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7660.5,
-   "upDollars": -2339.5,
-   "upPct": -23.4,
+   "equity": 7668.67,
+   "upDollars": -2331.33,
+   "upPct": -23.3,
    "realised": -2438.06,
    "trades": 83,
    "winPct": 34,
@@ -3453,7 +3465,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.06
+     "lastPrice": 14.071
     },
     {
      "symbol": "AZTA",
@@ -3477,13 +3489,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 162.07
+     "lastPrice": 161.38
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 34.61
+     "lastPrice": 34.5
     },
     {
      "symbol": "NUS",
@@ -3495,13 +3507,13 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.56
+     "lastPrice": 1.5696
     },
     {
      "symbol": "NXL",
      "shares": 299,
      "entryPrice": 2.58,
-     "lastPrice": 2.44
+     "lastPrice": 2.4699
     }
    ],
    "lastTrade": null
@@ -3767,25 +3779,60 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2057.8,
-   "upDollars": -7942.2,
+   "equity": 2062.62,
+   "upDollars": -7937.38,
    "upPct": -79.4,
    "realised": -7936.55,
    "trades": 543,
    "winPct": 27,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "CWD",
      "shares": 743,
      "entryPrice": 0.2776,
-     "lastPrice": 0.27
+     "lastPrice": 0.29
     },
     {
      "symbol": "YMAT",
      "shares": 96,
      "entryPrice": 2.11,
-     "lastPrice": 2.11
+     "lastPrice": 2.0836
+    },
+    {
+     "symbol": "GDHG",
+     "shares": 122,
+     "entryPrice": 1.66,
+     "lastPrice": 1.5985
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-doji-turn",
+   "name": "His: Doji turn",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 2025.66,
+   "upDollars": -7974.34,
+   "upPct": -79.7,
+   "realised": -7979.74,
+   "trades": 346,
+   "winPct": 31,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "BZAI",
+     "shares": 882,
+     "entryPrice": 0.2286,
+     "lastPrice": 0.2245
+    },
+    {
+     "symbol": "CWD",
+     "shares": 727,
+     "entryPrice": 0.2776,
+     "lastPrice": 0.29
     }
    ],
    "lastTrade": null
@@ -3807,45 +3854,16 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-doji-turn",
-   "name": "His: Doji turn",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 2005.69,
-   "upDollars": -7994.31,
-   "upPct": -79.9,
-   "realised": -7979.74,
-   "trades": 346,
-   "winPct": 31,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "BZAI",
-     "shares": 882,
-     "entryPrice": 0.2286,
-     "lastPrice": 0.2209
-    },
-    {
-     "symbol": "CWD",
-     "shares": 727,
-     "entryPrice": 0.2776,
-     "lastPrice": 0.2669
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-shelf-prior-low",
    "name": "His: Shelf v: low before the flush",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2011.78,
-   "upDollars": -7988.22,
-   "upPct": -79.9,
-   "realised": -7973.53,
-   "trades": 474,
+   "equity": 2022.67,
+   "upDollars": -7977.33,
+   "upPct": -79.8,
+   "realised": -7988.07,
+   "trades": 475,
    "winPct": 29,
    "open": 3,
    "positions": [
@@ -3853,19 +3871,19 @@
      "symbol": "CWD",
      "shares": 723,
      "entryPrice": 0.2777,
-     "lastPrice": 0.27
-    },
-    {
-     "symbol": "BZAI",
-     "shares": 876,
-     "entryPrice": 0.2301,
-     "lastPrice": 0.2206
+     "lastPrice": 0.29
     },
     {
      "symbol": "NXL",
      "shares": 81,
      "entryPrice": 2.46,
-     "lastPrice": 2.4501
+     "lastPrice": 2.4699
+    },
+    {
+     "symbol": "GDHG",
+     "shares": 123,
+     "entryPrice": 1.59,
+     "lastPrice": 1.5985
     }
    ],
    "lastTrade": null
@@ -3876,14 +3894,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1747.17,
-   "upDollars": -8252.83,
+   "equity": 1745.41,
+   "upDollars": -8254.59,
    "upPct": -82.5,
    "realised": -8252.83,
    "trades": 393,
    "winPct": 23,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NXL",
+     "shares": 174,
+     "entryPrice": 2.48,
+     "lastPrice": 2.4699
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3892,19 +3917,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1536.8,
-   "upDollars": -8463.2,
-   "upPct": -84.6,
+   "equity": 1562.17,
+   "upDollars": -8437.83,
+   "upPct": -84.4,
    "realised": -8454.18,
    "trades": 485,
    "winPct": 28,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "CWD",
      "shares": 1346,
      "entryPrice": 0.2767,
-     "lastPrice": 0.27
+     "lastPrice": 0.29
+    },
+    {
+     "symbol": "NXL",
+     "shares": 154,
+     "entryPrice": 2.48,
+     "lastPrice": 2.4699
     }
    ],
    "lastTrade": null
@@ -3915,9 +3946,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1215.06,
-   "upDollars": -8784.94,
-   "upPct": -87.8,
+   "equity": 1208.41,
+   "upDollars": -8791.59,
+   "upPct": -87.9,
    "realised": -8786.34,
    "trades": 573,
    "winPct": 19,
@@ -3927,7 +3958,7 @@
      "symbol": "TGEN",
      "shares": 160,
      "entryPrice": 1.89,
-     "lastPrice": 1.8988
+     "lastPrice": 1.8572
     }
    ],
    "lastTrade": null
@@ -3938,14 +3969,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 978.83,
-   "upDollars": -9021.17,
+   "equity": 977.85,
+   "upDollars": -9022.15,
    "upPct": -90.2,
    "realised": -9021.17,
    "trades": 459,
    "winPct": 29,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NXL",
+     "shares": 97,
+     "entryPrice": 2.48,
+     "lastPrice": 2.4699
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3970,9 +4008,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 774.49,
-   "upDollars": -9225.51,
-   "upPct": -92.3,
+   "equity": 776.36,
+   "upDollars": -9223.64,
+   "upPct": -92.2,
    "realised": -9220.27,
    "trades": 441,
    "winPct": 30,
@@ -3982,13 +4020,13 @@
      "symbol": "NXL",
      "shares": 77,
      "entryPrice": 2.47,
-     "lastPrice": 2.4501
+     "lastPrice": 2.4699
     },
     {
      "symbol": "BZAI",
      "shares": 861,
      "entryPrice": 0.2249,
-     "lastPrice": 0.2206
+     "lastPrice": 0.221
     }
    ],
    "lastTrade": null
@@ -4015,9 +4053,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 646.6,
-   "upDollars": -9353.4,
-   "upPct": -93.5,
+   "equity": 641.74,
+   "upDollars": -9358.26,
+   "upPct": -93.6,
    "realised": -9350.34,
    "trades": 468,
    "winPct": 25,
@@ -4027,7 +4065,7 @@
      "symbol": "HCAI",
      "shares": 44,
      "entryPrice": 3.74,
-     "lastPrice": 3.6705
+     "lastPrice": 3.56
     }
    ],
    "lastTrade": null
@@ -4054,14 +4092,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 501.79,
-   "upDollars": -9498.21,
+   "equity": 501.78,
+   "upDollars": -9498.22,
    "upPct": -95,
    "realised": -9498.21,
    "trades": 626,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NXL",
+     "shares": 50,
+     "entryPrice": 2.47,
+     "lastPrice": 2.4699
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4070,19 +4115,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 420.89,
-   "upDollars": -9579.11,
+   "equity": 419.8,
+   "upDollars": -9580.2,
    "upPct": -95.8,
    "realised": -9578.27,
    "trades": 826,
    "winPct": 19,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "NXL",
      "shares": 85,
      "entryPrice": 2.46,
-     "lastPrice": 2.4501
+     "lastPrice": 2.4699
+    },
+    {
+     "symbol": "GDHG",
+     "shares": 129,
+     "entryPrice": 1.62,
+     "lastPrice": 1.5985
     }
    ],
    "lastTrade": null
