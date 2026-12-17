@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-17",
- "asOfAt": 1797498005011,
+ "asOfAt": 1797498908088,
  "sessionStatus": "in-progress",
- "publishedAt": 1797498005011,
+ "publishedAt": 1797498908088,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3453,11 +3453,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8354.89,
-   "upDollars": -1645.11,
-   "upPct": -16.5,
-   "realised": -1617.39,
-   "trades": 1537,
+   "equity": 8392.65,
+   "upDollars": -1607.35,
+   "upPct": -16.1,
+   "realised": -1596.33,
+   "trades": 1538,
    "winPct": 42,
    "open": 10,
    "positions": [
@@ -3471,37 +3471,37 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.29
+     "lastPrice": 22.3103
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 47.8
+     "lastPrice": 47.61
     },
     {
      "symbol": "SCHW",
      "shares": 7,
      "entryPrice": 89.16,
-     "lastPrice": 89.6
+     "lastPrice": 89.5786
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 120.92,
-     "lastPrice": 119.3
+     "lastPrice": 118.92
     },
     {
      "symbol": "KLAC",
      "shares": 5,
      "entryPrice": 142.19,
-     "lastPrice": 141.4
+     "lastPrice": 146.2
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 58.48,
-     "lastPrice": 58.7
+     "lastPrice": 58.73
     },
     {
      "symbol": "SPDN",
@@ -3513,13 +3513,13 @@
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 136.1,
-     "lastPrice": 135.8
+     "lastPrice": 135.45
     },
     {
-     "symbol": "NVDA",
+     "symbol": "ANT",
      "shares": 6,
-     "entryPrice": 124.67,
-     "lastPrice": 124.6483
+     "entryPrice": 135.79,
+     "lastPrice": 135.65
     }
    ],
    "lastTrade": null
@@ -3605,9 +3605,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7714.78,
-   "upDollars": -2285.22,
-   "upPct": -22.9,
+   "equity": 7800.46,
+   "upDollars": -2199.54,
+   "upPct": -22,
    "realised": -2520.02,
    "trades": 85,
    "winPct": 34,
@@ -3647,13 +3647,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 173.8
+     "lastPrice": 176.4
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 36.1
+     "lastPrice": 36.7
     },
     {
      "symbol": "NUS",
@@ -3665,7 +3665,7 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.4466
+     "lastPrice": 1.56
     }
    ],
    "lastTrade": null
@@ -3771,11 +3771,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6450.45,
-   "upDollars": -3549.55,
-   "upPct": -35.5,
-   "realised": -3549.55,
-   "trades": 140,
+   "equity": 6365.4,
+   "upDollars": -3634.6,
+   "upPct": -36.3,
+   "realised": -3634.6,
+   "trades": 141,
    "winPct": 30,
    "open": 0,
    "positions": [],
@@ -3793,8 +3793,15 @@
    "realised": -3917.41,
    "trades": 80,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "XPON",
+     "shares": 490,
+     "entryPrice": 1.2,
+     "lastPrice": 1.2
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -3835,14 +3842,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5125.89,
-   "upDollars": -4874.11,
-   "upPct": -48.7,
-   "realised": -4874.11,
-   "trades": 135,
+   "equity": 4995.73,
+   "upDollars": -5004.27,
+   "upPct": -50,
+   "realised": -5011.21,
+   "trades": 137,
    "winPct": 21,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "RETO",
+     "shares": 3470,
+     "entryPrice": 0.145,
+     "lastPrice": 0.147
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4075,11 +4089,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 820.74,
-   "upDollars": -9179.26,
-   "upPct": -91.8,
-   "realised": -9179.26,
-   "trades": 471,
+   "equity": 761.52,
+   "upDollars": -9238.48,
+   "upPct": -92.4,
+   "realised": -9238.48,
+   "trades": 472,
    "winPct": 28,
    "open": 0,
    "positions": [],
@@ -4107,14 +4121,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 707.83,
-   "upDollars": -9292.17,
+   "equity": 711.42,
+   "upDollars": -9288.58,
    "upPct": -92.9,
    "realised": -9292.17,
    "trades": 459,
    "winPct": 30,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "AMIX",
+     "shares": 121,
+     "entryPrice": 1.47,
+     "lastPrice": 1.4997
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4123,14 +4144,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 625.63,
-   "upDollars": -9374.37,
-   "upPct": -93.7,
-   "realised": -9374.37,
-   "trades": 557,
+   "equity": 595.36,
+   "upDollars": -9404.64,
+   "upPct": -94,
+   "realised": -9406.74,
+   "trades": 559,
    "winPct": 25,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "RETO",
+     "shares": 1050,
+     "entryPrice": 0.145,
+     "lastPrice": 0.147
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4139,30 +4167,21 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 588.56,
-   "upDollars": -9411.44,
-   "upPct": -94.1,
-   "realised": -9411.44,
-   "trades": 494,
-   "winPct": 26,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-fifty-cross",
-   "name": "His: 50 cross (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 390.51,
-   "upDollars": -9609.49,
-   "upPct": -96.1,
-   "realised": -9609.49,
-   "trades": 682,
-   "winPct": 18,
-   "open": 0,
-   "positions": [],
+   "equity": 561.5,
+   "upDollars": -9438.5,
+   "upPct": -94.4,
+   "realised": -9440.48,
+   "trades": 496,
+   "winPct": 25,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "RETO",
+     "shares": 993,
+     "entryPrice": 0.145,
+     "lastPrice": 0.147
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4171,12 +4190,35 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 375.32,
-   "upDollars": -9624.68,
+   "equity": 381.37,
+   "upDollars": -9618.63,
    "upPct": -96.2,
    "realised": -9624.68,
    "trades": 638,
    "winPct": 25,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "XPON",
+     "shares": 152,
+     "entryPrice": 1.2,
+     "lastPrice": 1.2398
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-fifty-cross",
+   "name": "His: 50 cross (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 354.48,
+   "upDollars": -9645.52,
+   "upPct": -96.5,
+   "realised": -9645.52,
+   "trades": 683,
+   "winPct": 18,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -4187,11 +4229,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 361.12,
-   "upDollars": -9638.88,
-   "upPct": -96.4,
-   "realised": -9638.88,
-   "trades": 697,
+   "equity": 318.23,
+   "upDollars": -9681.77,
+   "upPct": -96.8,
+   "realised": -9681.77,
+   "trades": 699,
    "winPct": 21,
    "open": 0,
    "positions": [],
@@ -4203,11 +4245,11 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 346.87,
-   "upDollars": -9653.13,
-   "upPct": -96.5,
-   "realised": -9653.13,
-   "trades": 835,
+   "equity": 301.89,
+   "upDollars": -9698.11,
+   "upPct": -97,
+   "realised": -9698.11,
+   "trades": 837,
    "winPct": 19,
    "open": 0,
    "positions": [],
