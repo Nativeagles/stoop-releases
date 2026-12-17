@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-17",
- "asOfAt": 1797504326277,
+ "asOfAt": 1797505229235,
  "sessionStatus": "in-progress",
- "publishedAt": 1797504326277,
+ "publishedAt": 1797505229235,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -3453,11 +3453,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8391.58,
-   "upDollars": -1608.42,
+   "equity": 8392.75,
+   "upDollars": -1607.25,
    "upPct": -16.1,
-   "realised": -1601.47,
-   "trades": 1543,
+   "realised": -1601.56,
+   "trades": 1544,
    "winPct": 42,
    "open": 10,
    "positions": [
@@ -3471,13 +3471,13 @@
      "symbol": "T",
      "shares": 37,
      "entryPrice": 22.56,
-     "lastPrice": 22.33
+     "lastPrice": 22.3356
     },
     {
      "symbol": "VZ",
      "shares": 17,
      "entryPrice": 48.52,
-     "lastPrice": 47.58
+     "lastPrice": 47.63
     },
     {
      "symbol": "SCHW",
@@ -3489,19 +3489,19 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 120.92,
-     "lastPrice": 118.7725
+     "lastPrice": 118.8
     },
     {
      "symbol": "KLAC",
      "shares": 5,
      "entryPrice": 142.19,
-     "lastPrice": 146.68
+     "lastPrice": 146.9709
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 58.48,
-     "lastPrice": 59.09
+     "lastPrice": 58.973
     },
     {
      "symbol": "SPDN",
@@ -3513,13 +3513,13 @@
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 136.1,
-     "lastPrice": 135.224
+     "lastPrice": 135.11
     },
     {
-     "symbol": "MSTR",
-     "shares": 9,
-     "entryPrice": 57.2,
-     "lastPrice": 57.1001
+     "symbol": "SNDK",
+     "shares": 8,
+     "entryPrice": 96.77,
+     "lastPrice": 96.77
     }
    ],
    "lastTrade": null
@@ -3530,9 +3530,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 8202.61,
-   "upDollars": -1797.39,
-   "upPct": -18,
+   "equity": 8241.21,
+   "upDollars": -1758.79,
+   "upPct": -17.6,
    "realised": -1797.39,
    "trades": 47,
    "winPct": 32,
@@ -3542,7 +3542,7 @@
      "symbol": "NUR",
      "shares": 3477,
      "entryPrice": 0.2335,
-     "lastPrice": 0.2335
+     "lastPrice": 0.2446
     }
    ],
    "lastTrade": null
@@ -3612,9 +3612,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7887.82,
-   "upDollars": -2112.18,
-   "upPct": -21.1,
+   "equity": 7864.46,
+   "upDollars": -2135.54,
+   "upPct": -21.4,
    "realised": -2520.02,
    "trades": 85,
    "winPct": 34,
@@ -3648,19 +3648,19 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 19.9
+     "lastPrice": 20
     },
     {
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 176
+     "lastPrice": 176.97
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 36.78
+     "lastPrice": 36.84
     },
     {
      "symbol": "NUS",
@@ -3672,13 +3672,13 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.47
+     "lastPrice": 1.4947
     },
     {
      "symbol": "RZAI",
      "shares": 528,
      "entryPrice": 1.44,
-     "lastPrice": 1.6887
+     "lastPrice": 1.6013
     }
    ],
    "lastTrade": null
@@ -3716,6 +3716,29 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-peek-around",
+   "name": "His: Peek around",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 7501.82,
+   "upDollars": -2498.18,
+   "upPct": -25,
+   "realised": -2556.23,
+   "trades": 89,
+   "winPct": 31,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NUR",
+     "shares": 3155,
+     "entryPrice": 0.2315,
+     "lastPrice": 0.2499
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "short-lane",
    "name": "PRETEND - Short the premarket spike",
    "kind": "official",
@@ -3728,29 +3751,6 @@
    "winPct": 35,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-peek-around",
-   "name": "His: Peek around",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 7443.77,
-   "upDollars": -2556.23,
-   "upPct": -25.6,
-   "realised": -2556.23,
-   "trades": 89,
-   "winPct": 31,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "NUR",
-     "shares": 3155,
-     "entryPrice": 0.2315,
-     "lastPrice": 0.2315
-    }
-   ],
    "lastTrade": null
   },
   {
@@ -3775,9 +3775,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6624.48,
-   "upDollars": -3375.52,
-   "upPct": -33.8,
+   "equity": 6661.27,
+   "upDollars": -3338.73,
+   "upPct": -33.4,
    "realised": -3375.52,
    "trades": 109,
    "winPct": 26,
@@ -3787,7 +3787,7 @@
      "symbol": "NUR",
      "shares": 2808,
      "entryPrice": 0.2315,
-     "lastPrice": 0.2315
+     "lastPrice": 0.2446
     }
    ],
    "lastTrade": null
@@ -3958,19 +3958,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 2500.7,
-   "upDollars": -7499.3,
-   "upPct": -75,
+   "equity": 2515.15,
+   "upDollars": -7484.85,
+   "upPct": -74.8,
    "realised": -7486.85,
    "trades": 261,
    "winPct": 18,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "BTBT",
      "shares": 479,
      "entryPrice": 0.526,
      "lastPrice": 0.5
+    },
+    {
+     "symbol": "NUR",
+     "shares": 1040,
+     "entryPrice": 0.236,
+     "lastPrice": 0.2499
     }
    ],
    "lastTrade": null
@@ -3981,9 +3987,9 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 2022.23,
-   "upDollars": -7977.77,
-   "upPct": -79.8,
+   "equity": 2037.16,
+   "upDollars": -7962.84,
+   "upPct": -79.6,
    "realised": -7972.24,
    "trades": 364,
    "winPct": 32,
@@ -3993,13 +3999,13 @@
      "symbol": "RETO",
      "shares": 1201,
      "entryPrice": 0.1684,
-     "lastPrice": 0.1638
+     "lastPrice": 0.1631
     },
     {
      "symbol": "NUR",
      "shares": 857,
      "entryPrice": 0.2315,
-     "lastPrice": 0.2315
+     "lastPrice": 0.2499
     }
    ],
    "lastTrade": null
@@ -4042,9 +4048,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1766.16,
-   "upDollars": -8233.84,
-   "upPct": -82.3,
+   "equity": 1723.35,
+   "upDollars": -8276.65,
+   "upPct": -82.8,
    "realised": -8288.79,
    "trades": 568,
    "winPct": 27,
@@ -4054,42 +4060,13 @@
      "symbol": "AMOD",
      "shares": 6889,
      "entryPrice": 0.0608,
-     "lastPrice": 0.0632
+     "lastPrice": 0.0605
     },
     {
      "symbol": "RZAI",
      "shares": 277,
      "entryPrice": 1.55,
-     "lastPrice": 1.6887
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-shelf-prior-low",
-   "name": "His: Shelf v: low before the flush",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 1627.74,
-   "upDollars": -8372.26,
-   "upPct": -83.7,
-   "realised": -8380.09,
-   "trades": 497,
-   "winPct": 29,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "AMIX",
-     "shares": 270,
-     "entryPrice": 1.46,
-     "lastPrice": 1.43
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 6638,
-     "entryPrice": 0.0608,
-     "lastPrice": 0.0632
+     "lastPrice": 1.6013
     }
    ],
    "lastTrade": null
@@ -4100,14 +4077,50 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1618.71,
-   "upDollars": -8381.29,
-   "upPct": -83.8,
+   "equity": 1650.26,
+   "upDollars": -8349.74,
+   "upPct": -83.5,
    "realised": -8381.29,
    "trades": 410,
    "winPct": 24,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NUR",
+     "shares": 1715,
+     "entryPrice": 0.2315,
+     "lastPrice": 0.2499
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-shelf-prior-low",
+   "name": "His: Shelf v: low before the flush",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 1622.61,
+   "upDollars": -8377.39,
+   "upPct": -83.8,
+   "realised": -8380.09,
+   "trades": 497,
+   "winPct": 29,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "AMIX",
+     "shares": 270,
+     "entryPrice": 1.46,
+     "lastPrice": 1.47
+    },
+    {
+     "symbol": "AMOD",
+     "shares": 6638,
+     "entryPrice": 0.0608,
+     "lastPrice": 0.0608
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4116,9 +4129,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1182.77,
-   "upDollars": -8817.23,
-   "upPct": -88.2,
+   "equity": 1195.24,
+   "upDollars": -8804.76,
+   "upPct": -88,
    "realised": -8808.47,
    "trades": 516,
    "winPct": 28,
@@ -4128,25 +4141,25 @@
      "symbol": "AMIX",
      "shares": 194,
      "entryPrice": 1.46,
-     "lastPrice": 1.43
+     "lastPrice": 1.47
     },
     {
      "symbol": "NUR",
      "shares": 1218,
      "entryPrice": 0.237,
-     "lastPrice": 0.2359
+     "lastPrice": 0.2499
     },
     {
      "symbol": "AMOD",
      "shares": 4719,
      "entryPrice": 0.0608,
-     "lastPrice": 0.0632
+     "lastPrice": 0.0605
     },
     {
      "symbol": "LVWR",
      "shares": 1002,
      "entryPrice": 0.2896,
-     "lastPrice": 0.2767
+     "lastPrice": 0.2771
     }
    ],
    "lastTrade": null
@@ -4157,8 +4170,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 1013.62,
-   "upDollars": -8986.38,
+   "equity": 1011.54,
+   "upDollars": -8988.46,
    "upPct": -89.9,
    "realised": -8979.51,
    "trades": 587,
@@ -4169,13 +4182,13 @@
      "symbol": "XPON",
      "shares": 215,
      "entryPrice": 1.2,
-     "lastPrice": 1.2213
+     "lastPrice": 1.21
     },
     {
      "symbol": "LVWR",
      "shares": 888,
      "entryPrice": 0.2896,
-     "lastPrice": 0.2767
+     "lastPrice": 0.2771
     }
    ],
    "lastTrade": null
@@ -4186,37 +4199,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 803.61,
-   "upDollars": -9196.39,
-   "upPct": -92,
-   "realised": -9235.44,
-   "trades": 473,
+   "equity": 808.08,
+   "upDollars": -9191.92,
+   "upPct": -91.9,
+   "realised": -9213.34,
+   "trades": 474,
    "winPct": 28,
-   "open": 4,
+   "open": 3,
    "positions": [
-    {
-     "symbol": "RZAI",
-     "shares": 130,
-     "entryPrice": 1.43,
-     "lastPrice": 1.6887
-    },
     {
      "symbol": "AMOD",
      "shares": 3141,
      "entryPrice": 0.061,
-     "lastPrice": 0.0623
+     "lastPrice": 0.0608
     },
     {
      "symbol": "AMIX",
      "shares": 134,
      "entryPrice": 1.42,
-     "lastPrice": 1.43
+     "lastPrice": 1.47
     },
     {
      "symbol": "NUR",
      "shares": 834,
      "entryPrice": 0.2315,
-     "lastPrice": 0.2315
+     "lastPrice": 0.2499
     }
    ],
    "lastTrade": null
@@ -4243,37 +4250,31 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 734.51,
-   "upDollars": -9265.49,
+   "equity": 728.22,
+   "upDollars": -9271.78,
    "upPct": -92.7,
-   "realised": -9292.17,
-   "trades": 459,
+   "realised": -9270.03,
+   "trades": 460,
    "winPct": 30,
-   "open": 4,
+   "open": 3,
    "positions": [
     {
      "symbol": "AMIX",
      "shares": 121,
      "entryPrice": 1.47,
-     "lastPrice": 1.43
-    },
-    {
-     "symbol": "RZAI",
-     "shares": 123,
-     "entryPrice": 1.42,
-     "lastPrice": 1.659
+     "lastPrice": 1.47
     },
     {
      "symbol": "XPON",
      "shares": 144,
      "entryPrice": 1.21,
-     "lastPrice": 1.2213
+     "lastPrice": 1.21
     },
     {
      "symbol": "LVWR",
      "shares": 624,
      "entryPrice": 0.2799,
-     "lastPrice": 0.2807
+     "lastPrice": 0.2771
     }
    ],
    "lastTrade": null
@@ -4316,19 +4317,25 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 389.84,
-   "upDollars": -9610.16,
+   "equity": 386.16,
+   "upDollars": -9613.84,
    "upPct": -96.1,
    "realised": -9607.44,
    "trades": 642,
    "winPct": 26,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "AMIX",
      "shares": 136,
      "entryPrice": 1.45,
-     "lastPrice": 1.43
+     "lastPrice": 1.47
+    },
+    {
+     "symbol": "RZAI",
+     "shares": 114,
+     "entryPrice": 1.66,
+     "lastPrice": 1.58
     }
    ],
    "lastTrade": null
@@ -4350,6 +4357,35 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-thirty-break",
+   "name": "His: 30 MA break (5-min)",
+   "kind": "official",
+   "startedOn": "2026-11-19",
+   "startingCash": 10000,
+   "equity": 296.08,
+   "upDollars": -9703.92,
+   "upPct": -97,
+   "realised": -9708.95,
+   "trades": 841,
+   "winPct": 19,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "AMOD",
+     "shares": 2302,
+     "entryPrice": 0.0635,
+     "lastPrice": 0.0608
+    },
+    {
+     "symbol": "NUR",
+     "shares": 611,
+     "entryPrice": 0.2315,
+     "lastPrice": 0.2499
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-full-bar-9",
    "name": "His: Full bar over the 9 (5-min)",
    "kind": "official",
@@ -4363,29 +4399,6 @@
    "winPct": 21,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-thirty-break",
-   "name": "His: 30 MA break (5-min)",
-   "kind": "official",
-   "startedOn": "2026-11-19",
-   "startingCash": 10000,
-   "equity": 288.29,
-   "upDollars": -9711.71,
-   "upPct": -97.1,
-   "realised": -9708.95,
-   "trades": 841,
-   "winPct": 19,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "AMOD",
-     "shares": 2302,
-     "entryPrice": 0.0635,
-     "lastPrice": 0.0623
-    }
-   ],
    "lastTrade": null
   }
  ]
