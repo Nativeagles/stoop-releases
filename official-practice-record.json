@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-21",
- "asOfAt": 1797855130285,
+ "asOfAt": 1797856033478,
  "sessionStatus": "in-progress",
- "publishedAt": 1797855130285,
+ "publishedAt": 1797856033478,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4117,67 +4117,73 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8584.18,
-   "upDollars": -1415.82,
+   "equity": 8584.23,
+   "upDollars": -1415.77,
    "upPct": -14.2,
    "realised": -1512.13,
    "trades": 1639,
    "winPct": 43,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "SPDN",
      "shares": 89,
      "entryPrice": 9.32,
-     "lastPrice": 8.8602
+     "lastPrice": 8.8784
     },
     {
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 130.764
+     "lastPrice": 130.69
     },
     {
      "symbol": "XOM",
      "shares": 5,
      "entryPrice": 149.95,
-     "lastPrice": 155.18
+     "lastPrice": 155.415
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 93.2
+     "lastPrice": 93.24
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 81.3303
+     "lastPrice": 81.2803
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 108.25,
-     "lastPrice": 111.2383
+     "lastPrice": 111.13
     },
     {
      "symbol": "BKNG",
      "shares": 5,
      "entryPrice": 148.3,
-     "lastPrice": 152.86
+     "lastPrice": 152.7
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 60.2314
+     "lastPrice": 60.1875
     },
     {
      "symbol": "BAC",
      "shares": 13,
      "entryPrice": 46.7438,
      "lastPrice": 46.79
+    },
+    {
+     "symbol": "ORCL",
+     "shares": 6,
+     "entryPrice": 124.97,
+     "lastPrice": 124.9709
     }
    ],
    "lastTrade": null
@@ -4204,9 +4210,9 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8304.88,
-   "upDollars": -1695.12,
-   "upPct": -17,
+   "equity": 8284.54,
+   "upDollars": -1715.46,
+   "upPct": -17.2,
    "realised": -1715.56,
    "trades": 104,
    "winPct": 35,
@@ -4216,84 +4222,7 @@
      "symbol": "ATPC",
      "shares": 511,
      "entryPrice": 1.62,
-     "lastPrice": 1.66
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-takeoff-loose",
-   "name": "Takeoff - looser",
-   "kind": "official",
-   "startedOn": "2026-11-06",
-   "startingCash": 10000,
-   "equity": 8148.51,
-   "upDollars": -1851.49,
-   "upPct": -18.5,
-   "realised": -2620.34,
-   "trades": 86,
-   "winPct": 34,
-   "open": 10,
-   "positions": [
-    {
-     "symbol": "LINC",
-     "shares": 24,
-     "entryPrice": 21.32,
-     "lastPrice": 26.95
-    },
-    {
-     "symbol": "TTD",
-     "shares": 35,
-     "entryPrice": 14.53,
-     "lastPrice": 15.5
-    },
-    {
-     "symbol": "AZTA",
-     "shares": 10,
-     "entryPrice": 48,
-     "lastPrice": 50.5
-    },
-    {
-     "symbol": "ACM",
-     "shares": 11,
-     "entryPrice": 80.48,
-     "lastPrice": 83
-    },
-    {
-     "symbol": "GAP",
-     "shares": 38,
-     "entryPrice": 20.86,
-     "lastPrice": 20.13
-    },
-    {
-     "symbol": "LSCC",
-     "shares": 5,
-     "entryPrice": 146.7,
-     "lastPrice": 185.79
-    },
-    {
-     "symbol": "NTSK",
-     "shares": 24,
-     "entryPrice": 34.4,
-     "lastPrice": 40.1371
-    },
-    {
-     "symbol": "NUS",
-     "shares": 148,
-     "entryPrice": 5.13,
-     "lastPrice": 5.17
-    },
-    {
-     "symbol": "KDK",
-     "shares": 514,
-     "entryPrice": 1.51,
-     "lastPrice": 1.56
-    },
-    {
-     "symbol": "RCAT",
-     "shares": 375,
-     "entryPrice": 2.11,
-     "lastPrice": 2.6701
+     "lastPrice": 1.6202
     }
    ],
    "lastTrade": null
@@ -4353,6 +4282,83 @@
      "shares": 115,
      "entryPrice": 8.39,
      "lastPrice": 8.39
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-takeoff-loose",
+   "name": "Takeoff - looser",
+   "kind": "official",
+   "startedOn": "2026-11-06",
+   "startingCash": 10000,
+   "equity": 8133.31,
+   "upDollars": -1866.69,
+   "upPct": -18.7,
+   "realised": -2620.34,
+   "trades": 86,
+   "winPct": 34,
+   "open": 10,
+   "positions": [
+    {
+     "symbol": "LINC",
+     "shares": 24,
+     "entryPrice": 21.32,
+     "lastPrice": 26.95
+    },
+    {
+     "symbol": "TTD",
+     "shares": 35,
+     "entryPrice": 14.53,
+     "lastPrice": 15.45
+    },
+    {
+     "symbol": "AZTA",
+     "shares": 10,
+     "entryPrice": 48,
+     "lastPrice": 50.5309
+    },
+    {
+     "symbol": "ACM",
+     "shares": 11,
+     "entryPrice": 80.48,
+     "lastPrice": 83
+    },
+    {
+     "symbol": "GAP",
+     "shares": 38,
+     "entryPrice": 20.86,
+     "lastPrice": 20.13
+    },
+    {
+     "symbol": "LSCC",
+     "shares": 5,
+     "entryPrice": 146.7,
+     "lastPrice": 185.3
+    },
+    {
+     "symbol": "NTSK",
+     "shares": 24,
+     "entryPrice": 34.4,
+     "lastPrice": 39.98
+    },
+    {
+     "symbol": "NUS",
+     "shares": 148,
+     "entryPrice": 5.13,
+     "lastPrice": 5.17
+    },
+    {
+     "symbol": "KDK",
+     "shares": 514,
+     "entryPrice": 1.51,
+     "lastPrice": 1.56
+    },
+    {
+     "symbol": "RCAT",
+     "shares": 375,
+     "entryPrice": 2.11,
+     "lastPrice": 2.65
     }
    ],
    "lastTrade": null
@@ -4474,14 +4480,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5945.56,
-   "upDollars": -4054.44,
-   "upPct": -40.5,
+   "equity": 6013.15,
+   "upDollars": -3986.85,
+   "upPct": -39.9,
    "realised": -4054.44,
    "trades": 161,
    "winPct": 29,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "AZI",
+     "shares": 133,
+     "entryPrice": 4.46,
+     "lastPrice": 4.9682
+    }
+   ],
    "lastTrade": null
   },
   {
