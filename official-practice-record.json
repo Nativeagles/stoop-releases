@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-21",
- "asOfAt": 1797887646866,
+ "asOfAt": 1797888549975,
  "sessionStatus": "in-progress",
- "publishedAt": 1797887646866,
+ "publishedAt": 1797888549975,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,8 +28,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10798.49,
-   "upDollars": 798.49,
+   "equity": 10798.61,
+   "upDollars": 798.61,
    "upPct": 8,
    "realised": 769.74,
    "trades": 33,
@@ -46,7 +46,7 @@
      "symbol": "BRZE",
      "shares": 11,
      "entryPrice": 45.4,
-     "lastPrice": 46.65
+     "lastPrice": 46.6609
     }
    ],
    "lastTrade": null
@@ -4331,11 +4331,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8542.63,
-   "upDollars": -1457.37,
+   "equity": 8542.59,
+   "upDollars": -1457.41,
    "upPct": -14.6,
-   "realised": -1561.22,
-   "trades": 1671,
+   "realised": -1561.46,
+   "trades": 1672,
    "winPct": 43,
    "open": 10,
    "positions": [
@@ -4343,31 +4343,31 @@
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 131.8
+     "lastPrice": 131.52
     },
     {
      "symbol": "XOM",
      "shares": 5,
      "entryPrice": 149.95,
-     "lastPrice": 155.9
+     "lastPrice": 156
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 92.7987
+     "lastPrice": 92.8
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 78.81
+     "lastPrice": 78.67
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 108.25,
-     "lastPrice": 110.39
+     "lastPrice": 110.69
     },
     {
      "symbol": "BKNG",
@@ -4379,13 +4379,13 @@
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 60.45
+     "lastPrice": 60.6
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 121.58
+     "lastPrice": 121.45
     },
     {
      "symbol": "MRK",
@@ -4394,10 +4394,10 @@
      "lastPrice": 136.08
     },
     {
-     "symbol": "NVDA",
-     "shares": 4,
-     "entryPrice": 141.6,
-     "lastPrice": 141.59
+     "symbol": "SNDK",
+     "shares": 9,
+     "entryPrice": 91.81,
+     "lastPrice": 91.7332
     }
    ],
    "lastTrade": null
@@ -4440,11 +4440,11 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7995.69,
-   "upDollars": -2004.31,
-   "upPct": -20,
-   "realised": -2436.59,
-   "trades": 87,
+   "equity": 7890.73,
+   "upDollars": -2109.27,
+   "upPct": -21.1,
+   "realised": -2548.25,
+   "trades": 88,
    "winPct": 34,
    "open": 9,
    "positions": [
@@ -4458,7 +4458,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.29
+     "lastPrice": 15.39
     },
     {
      "symbol": "AZTA",
@@ -4476,7 +4476,7 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 19.01
+     "lastPrice": 19.05
     },
     {
      "symbol": "LSCC",
@@ -4488,7 +4488,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 38.6799
+     "lastPrice": 38.75
     },
     {
      "symbol": "NUS",
@@ -4521,35 +4521,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-fifty-touch",
-   "name": "His: 50 retest v: touch",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 7262.73,
-   "upDollars": -2737.27,
-   "upPct": -27.4,
-   "realised": -2694.49,
-   "trades": 103,
-   "winPct": 30,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "MVST",
-     "shares": 2517,
-     "entryPrice": 0.2986,
-     "lastPrice": 0.281
-    },
-    {
-     "symbol": "CHGG",
-     "shares": 1261,
-     "entryPrice": 0.5838,
-     "lastPrice": 0.585
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-peek-around",
    "name": "His: Peek around",
    "kind": "official",
@@ -4566,13 +4537,42 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-fifty-touch",
+   "name": "His: 50 retest v: touch",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 7247.62,
+   "upDollars": -2752.38,
+   "upPct": -27.5,
+   "realised": -2694.49,
+   "trades": 103,
+   "winPct": 30,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "MVST",
+     "shares": 2517,
+     "entryPrice": 0.2986,
+     "lastPrice": 0.275
+    },
+    {
+     "symbol": "CHGG",
+     "shares": 1261,
+     "entryPrice": 0.5838,
+     "lastPrice": 0.585
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-takeoff-any-price",
    "name": "Takeoff - any price",
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 7024.56,
-   "upDollars": -2975.44,
+   "equity": 7023.31,
+   "upDollars": -2976.69,
    "upPct": -29.8,
    "realised": -2991.13,
    "trades": 55,
@@ -4583,7 +4583,7 @@
      "symbol": "SXTC",
      "shares": 1046,
      "entryPrice": 0.67,
-     "lastPrice": 0.685
+     "lastPrice": 0.6838
     }
    ],
    "lastTrade": null
@@ -4594,9 +4594,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7010.83,
-   "upDollars": -2989.17,
-   "upPct": -29.9,
+   "equity": 6996.25,
+   "upDollars": -3003.75,
+   "upPct": -30,
    "realised": -2947.84,
    "trades": 96,
    "winPct": 28,
@@ -4606,7 +4606,7 @@
      "symbol": "MVST",
      "shares": 2431,
      "entryPrice": 0.2986,
-     "lastPrice": 0.281
+     "lastPrice": 0.275
     },
     {
      "symbol": "CHGG",
@@ -4639,8 +4639,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5621.81,
-   "upDollars": -4378.19,
+   "equity": 5615.35,
+   "upDollars": -4384.65,
    "upPct": -43.8,
    "realised": -4396.57,
    "trades": 169,
@@ -4651,7 +4651,7 @@
      "symbol": "MVST",
      "shares": 1946,
      "entryPrice": 0.2986,
-     "lastPrice": 0.281
+     "lastPrice": 0.275
     },
     {
      "symbol": "CHGG",
@@ -4663,13 +4663,13 @@
      "symbol": "SANA",
      "shares": 203,
      "entryPrice": 2.77,
-     "lastPrice": 2.97
+     "lastPrice": 3
     },
     {
      "symbol": "XRX",
      "shares": 543,
      "entryPrice": 1.04,
-     "lastPrice": 1.06
+     "lastPrice": 1.0584
     }
    ],
    "lastTrade": null
@@ -4680,8 +4680,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5486.49,
-   "upDollars": -4513.51,
+   "equity": 5485.67,
+   "upDollars": -4514.33,
    "upPct": -45.1,
    "realised": -4513.51,
    "trades": 98,
@@ -4692,7 +4692,7 @@
      "symbol": "XRX",
      "shares": 515,
      "entryPrice": 1.06,
-     "lastPrice": 1.06
+     "lastPrice": 1.0584
     }
    ],
    "lastTrade": null
@@ -4703,14 +4703,21 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5079,
-   "upDollars": -4921,
+   "equity": 5076.32,
+   "upDollars": -4923.68,
    "upPct": -49.2,
    "realised": -4921,
    "trades": 186,
    "winPct": 17,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "TROO",
+     "shares": 668,
+     "entryPrice": 0.75,
+     "lastPrice": 0.746
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4735,19 +4742,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4247.12,
-   "upDollars": -5752.88,
-   "upPct": -57.5,
+   "equity": 4218.26,
+   "upDollars": -5781.74,
+   "upPct": -57.8,
    "realised": -5748.53,
    "trades": 174,
    "winPct": 23,
-   "open": 1,
+   "open": 3,
    "positions": [
     {
      "symbol": "PETS",
      "shares": 435,
      "entryPrice": 1.03,
-     "lastPrice": 1.02
+     "lastPrice": 1.03
+    },
+    {
+     "symbol": "KLXE",
+     "shares": 412,
+     "entryPrice": 0.9898,
+     "lastPrice": 0.9182
+    },
+    {
+     "symbol": "ASTS",
+     "shares": 12,
+     "entryPrice": 33.7,
+     "lastPrice": 33.39
     }
    ],
    "lastTrade": null
