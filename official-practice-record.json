@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-21",
- "asOfAt": 1797861455339,
+ "asOfAt": 1797862358510,
  "sessionStatus": "in-progress",
- "publishedAt": 1797861455339,
+ "publishedAt": 1797862358510,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4117,11 +4117,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8583.54,
-   "upDollars": -1416.46,
+   "equity": 8579.99,
+   "upDollars": -1420.01,
    "upPct": -14.2,
-   "realised": -1523.95,
-   "trades": 1645,
+   "realised": -1519.79,
+   "trades": 1646,
    "winPct": 43,
    "open": 10,
    "positions": [
@@ -4135,25 +4135,25 @@
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 130.55
+     "lastPrice": 130.4975
     },
     {
      "symbol": "XOM",
      "shares": 5,
      "entryPrice": 149.95,
-     "lastPrice": 155.99
+     "lastPrice": 155.9064
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 93.3045
+     "lastPrice": 93.1
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 81.59
+     "lastPrice": 81.5483
     },
     {
      "symbol": "C",
@@ -4165,25 +4165,25 @@
      "symbol": "BKNG",
      "shares": 5,
      "entryPrice": 148.3,
-     "lastPrice": 153.66
+     "lastPrice": 153.36
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 60.28
+     "lastPrice": 60.24
     },
     {
      "symbol": "BAC",
      "shares": 13,
      "entryPrice": 46.7438,
-     "lastPrice": 46.8352
+     "lastPrice": 46.755
     },
     {
-     "symbol": "SNDK",
-     "shares": 8,
-     "entryPrice": 90.89,
-     "lastPrice": 91.159
+     "symbol": "NVDA",
+     "shares": 5,
+     "entryPrice": 143.4,
+     "lastPrice": 143.5071
     }
    ],
    "lastTrade": null
@@ -4210,8 +4210,8 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8299.77,
-   "upDollars": -1700.23,
+   "equity": 8304.88,
+   "upDollars": -1695.12,
    "upPct": -17,
    "realised": -1715.56,
    "trades": 104,
@@ -4222,7 +4222,7 @@
      "symbol": "ATPC",
      "shares": 511,
      "entryPrice": 1.62,
-     "lastPrice": 1.65
+     "lastPrice": 1.66
     }
    ],
    "lastTrade": null
@@ -4292,9 +4292,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 8120.94,
-   "upDollars": -1879.06,
-   "upPct": -18.8,
+   "equity": 8144.13,
+   "upDollars": -1855.87,
+   "upPct": -18.6,
    "realised": -2620.34,
    "trades": 86,
    "winPct": 34,
@@ -4310,7 +4310,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.49
+     "lastPrice": 15.41
     },
     {
      "symbol": "AZTA",
@@ -4328,19 +4328,19 @@
      "symbol": "GAP",
      "shares": 38,
      "entryPrice": 20.86,
-     "lastPrice": 20.14
+     "lastPrice": 20.139
     },
     {
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 184.49
+     "lastPrice": 184.8
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 38.76
+     "lastPrice": 38.96
     },
     {
      "symbol": "NUS",
@@ -4352,13 +4352,13 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.5582
+     "lastPrice": 1.56
     },
     {
      "symbol": "RCAT",
      "shares": 375,
      "entryPrice": 2.11,
-     "lastPrice": 2.72
+     "lastPrice": 2.77
     }
    ],
    "lastTrade": null
@@ -4380,28 +4380,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "short-lane",
-   "name": "PRETEND - Short the premarket spike",
-   "kind": "official",
-   "startedOn": "2026-10-14",
-   "startingCash": 10000,
-   "equity": 7509.95,
-   "upDollars": -2490.05,
-   "upPct": -24.9,
-   "trades": 21,
-   "winPct": 38,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "ALT (short)",
-     "shares": -504,
-     "entryPrice": 1.50381,
-     "lastPrice": 1.65
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-fifty-touch",
    "name": "His: 50 retest v: touch",
    "kind": "official",
@@ -4415,6 +4393,28 @@
    "winPct": 31,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "short-lane",
+   "name": "PRETEND - Short the premarket spike",
+   "kind": "official",
+   "startedOn": "2026-10-14",
+   "startingCash": 10000,
+   "equity": 7465.25,
+   "upDollars": -2534.75,
+   "upPct": -25.3,
+   "trades": 21,
+   "winPct": 38,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "ALT (short)",
+     "shares": -504,
+     "entryPrice": 1.50381,
+     "lastPrice": 1.7387
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4503,9 +4503,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5747.15,
-   "upDollars": -4252.85,
-   "upPct": -42.5,
+   "equity": 5742.56,
+   "upDollars": -4257.44,
+   "upPct": -42.6,
    "realised": -4259.48,
    "trades": 95,
    "winPct": 24,
@@ -4515,7 +4515,7 @@
      "symbol": "XE",
      "shares": 51,
      "entryPrice": 11.16,
-     "lastPrice": 11.29
+     "lastPrice": 11.2001
     }
    ],
    "lastTrade": null
@@ -4558,25 +4558,31 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4550.07,
-   "upDollars": -5449.93,
+   "equity": 4548.2,
+   "upDollars": -5451.8,
    "upPct": -54.5,
    "realised": -5468.23,
    "trades": 165,
    "winPct": 24,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "PETS",
      "shares": 435,
      "entryPrice": 1.03,
-     "lastPrice": 1.0601
+     "lastPrice": 1.06
     },
     {
      "symbol": "XE",
      "shares": 40,
      "entryPrice": 11.16,
-     "lastPrice": 11.29
+     "lastPrice": 11.25
+    },
+    {
+     "symbol": "FLD",
+     "shares": 2279,
+     "entryPrice": 0.2,
+     "lastPrice": 0.1999
     }
    ],
    "lastTrade": null
