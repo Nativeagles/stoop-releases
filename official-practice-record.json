@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-22",
- "asOfAt": 1797937328206,
+ "asOfAt": 1797938231200,
  "sessionStatus": "in-progress",
- "publishedAt": 1797937328206,
+ "publishedAt": 1797938231200,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4315,11 +4315,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8580.99,
-   "upDollars": -1419.01,
-   "upPct": -14.2,
-   "realised": -1568.44,
-   "trades": 1684,
+   "equity": 8587.07,
+   "upDollars": -1412.93,
+   "upPct": -14.1,
+   "realised": -1567.6,
+   "trades": 1685,
    "winPct": 43,
    "open": 10,
    "positions": [
@@ -4327,7 +4327,7 @@
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 130.74
+     "lastPrice": 130.8432
     },
     {
      "symbol": "XOM",
@@ -4339,49 +4339,49 @@
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 93.96
+     "lastPrice": 93.99
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 78.59
+     "lastPrice": 78.74
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 108.25,
-     "lastPrice": 110.97
+     "lastPrice": 111.0555
     },
     {
      "symbol": "BKNG",
      "shares": 5,
      "entryPrice": 148.3,
-     "lastPrice": 152.19
+     "lastPrice": 152.09
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 60.69
+     "lastPrice": 60.6927
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 123.59
+     "lastPrice": 123.7256
     },
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 136.32,
-     "lastPrice": 137.5872
+     "lastPrice": 138.0572
     },
     {
-     "symbol": "INTC",
-     "shares": 14,
-     "entryPrice": 57.49,
-     "lastPrice": 57.41
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 134.69,
+     "lastPrice": 134.35
     }
    ],
    "lastTrade": null
@@ -4440,9 +4440,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7727.62,
-   "upDollars": -2272.38,
-   "upPct": -22.7,
+   "equity": 7722.75,
+   "upDollars": -2277.25,
+   "upPct": -22.8,
    "realised": -2648.69,
    "trades": 89,
    "winPct": 34,
@@ -4458,7 +4458,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.27
+     "lastPrice": 15.28
     },
     {
      "symbol": "AZTA",
@@ -4482,13 +4482,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 182.5
+     "lastPrice": 181.93
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 38.3
+     "lastPrice": 38.2012
     },
     {
      "symbol": "NUS",
@@ -4606,14 +4606,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5446.79,
-   "upDollars": -4553.21,
-   "upPct": -45.5,
+   "equity": 5455.99,
+   "upDollars": -4544.01,
+   "upPct": -45.4,
    "realised": -4553.21,
    "trades": 100,
    "winPct": 23,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "VBIO",
+     "shares": 230,
+     "entryPrice": 2.36,
+     "lastPrice": 2.4
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4638,19 +4645,25 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5049.57,
-   "upDollars": -4950.43,
-   "upPct": -49.5,
+   "equity": 5078.61,
+   "upDollars": -4921.39,
+   "upPct": -49.2,
    "realised": -4940.73,
    "trades": 239,
    "winPct": 28,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "FLD",
      "shares": 2620,
      "entryPrice": 0.1859,
-     "lastPrice": 0.1822
+     "lastPrice": 0.19
+    },
+    {
+     "symbol": "VBIO",
+     "shares": 215,
+     "entryPrice": 2.36,
+     "lastPrice": 2.4
     }
    ],
    "lastTrade": null
