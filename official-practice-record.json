@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-22",
- "asOfAt": 1797940037820,
+ "asOfAt": 1797940941106,
  "sessionStatus": "in-progress",
- "publishedAt": 1797940037820,
+ "publishedAt": 1797940941106,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -2906,6 +2906,22 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-short-spike80",
+   "name": "Short the +80% spiker",
+   "kind": "official",
+   "startedOn": "2026-12-22",
+   "startingCash": 10000,
+   "equity": 10000,
+   "upDollars": 0,
+   "upPct": 0,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-cross-9-gate-20-2h-traj",
    "name": "His: Rule 1 + 9-over-20 gate (2-hour, trajectory up)",
    "kind": "official",
@@ -4315,11 +4331,11 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8581.73,
-   "upDollars": -1418.27,
+   "equity": 8576.59,
+   "upDollars": -1423.41,
    "upPct": -14.2,
-   "realised": -1572.98,
-   "trades": 1687,
+   "realised": -1572.38,
+   "trades": 1688,
    "winPct": 43,
    "open": 10,
    "positions": [
@@ -4327,31 +4343,31 @@
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 130.72
+     "lastPrice": 130.53
     },
     {
      "symbol": "XOM",
      "shares": 5,
      "entryPrice": 149.95,
-     "lastPrice": 158.54
+     "lastPrice": 158.455
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 94.1
+     "lastPrice": 94.16
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 78.786
+     "lastPrice": 78.66
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 108.25,
-     "lastPrice": 110.52
+     "lastPrice": 110.37
     },
     {
      "symbol": "BKNG",
@@ -4369,19 +4385,19 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 123.77
+     "lastPrice": 123.665
     },
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 136.32,
-     "lastPrice": 137.75
+     "lastPrice": 137.9616
     },
     {
-     "symbol": "NVDA",
-     "shares": 6,
-     "entryPrice": 133.92,
-     "lastPrice": 134.0551
+     "symbol": "SNDK",
+     "shares": 7,
+     "entryPrice": 87.12,
+     "lastPrice": 86.8
     }
    ],
    "lastTrade": null
@@ -4440,8 +4456,8 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7715.37,
-   "upDollars": -2284.63,
+   "equity": 7716.87,
+   "upDollars": -2283.13,
    "upPct": -22.8,
    "realised": -2648.69,
    "trades": 89,
@@ -4458,7 +4474,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.2
+     "lastPrice": 15.2086
     },
     {
      "symbol": "AZTA",
@@ -4488,7 +4504,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 38.15
+     "lastPrice": 38.2
     },
     {
      "symbol": "NUS",
@@ -4601,6 +4617,35 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-v-flat-top-15",
+   "name": "His: Flat top v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 5461.33,
+   "upDollars": -4538.67,
+   "upPct": -45.4,
+   "realised": -4553.21,
+   "trades": 100,
+   "winPct": 23,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "VBIO",
+     "shares": 230,
+     "entryPrice": 2.36,
+     "lastPrice": 2.33
+    },
+    {
+     "symbol": "ENRD",
+     "shares": 1515,
+     "entryPrice": 0.3576,
+     "lastPrice": 0.37175
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-v-fifty-near",
    "name": "His: 50 retest v: within 1%",
    "kind": "official",
@@ -4617,30 +4662,30 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-flat-top-15",
-   "name": "His: Flat top v: break (15-min)",
+   "styleId": "auto-practice-down-bubble",
+   "name": "Down Bubble — box",
    "kind": "official",
-   "startedOn": "2026-12-01",
+   "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 5416.89,
-   "upDollars": -4583.11,
-   "upPct": -45.8,
-   "realised": -4553.21,
-   "trades": 100,
-   "winPct": 23,
+   "equity": 5054.22,
+   "upDollars": -4945.78,
+   "upPct": -49.5,
+   "realised": -4940.73,
+   "trades": 239,
+   "winPct": 28,
    "open": 2,
    "positions": [
     {
-     "symbol": "VBIO",
-     "shares": 230,
-     "entryPrice": 2.36,
-     "lastPrice": 2.23
+     "symbol": "FLD",
+     "shares": 2620,
+     "entryPrice": 0.1859,
+     "lastPrice": 0.193
     },
     {
-     "symbol": "ENRD",
-     "shares": 1515,
-     "entryPrice": 0.3576,
-     "lastPrice": 0.3576
+     "symbol": "VBIO",
+     "shares": 215,
+     "entryPrice": 2.36,
+     "lastPrice": 2.25
     }
    ],
    "lastTrade": null
@@ -4659,35 +4704,6 @@
    "winPct": 17,
    "open": 0,
    "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-down-bubble",
-   "name": "Down Bubble — box",
-   "kind": "official",
-   "startedOn": "2026-11-09",
-   "startingCash": 10000,
-   "equity": 5042.06,
-   "upDollars": -4957.94,
-   "upPct": -49.6,
-   "realised": -4940.73,
-   "trades": 239,
-   "winPct": 28,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "FLD",
-     "shares": 2620,
-     "entryPrice": 0.1859,
-     "lastPrice": 0.19
-    },
-    {
-     "symbol": "VBIO",
-     "shares": 215,
-     "entryPrice": 2.36,
-     "lastPrice": 2.23
-    }
-   ],
    "lastTrade": null
   },
   {
