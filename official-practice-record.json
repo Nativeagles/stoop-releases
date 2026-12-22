@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-22",
- "asOfAt": 1797934512245,
+ "asOfAt": 1797935415286,
  "sessionStatus": "in-progress",
- "publishedAt": 1797934512245,
+ "publishedAt": 1797935415286,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4315,67 +4315,73 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8576.56,
-   "upDollars": -1423.44,
-   "upPct": -14.2,
+   "equity": 8570.07,
+   "upDollars": -1429.93,
+   "upPct": -14.3,
    "realised": -1565.78,
    "trades": 1682,
    "winPct": 43,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 125.13,
-     "lastPrice": 130.42
+     "lastPrice": 130.49
     },
     {
      "symbol": "XOM",
      "shares": 5,
      "entryPrice": 149.95,
-     "lastPrice": 157.82
+     "lastPrice": 158.28
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 92.7,
-     "lastPrice": 93.94
+     "lastPrice": 93.8757
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 79.13,
-     "lastPrice": 78.478
+     "lastPrice": 78.4
     },
     {
      "symbol": "C",
      "shares": 7,
      "entryPrice": 108.25,
-     "lastPrice": 110.82
+     "lastPrice": 110.3
     },
     {
      "symbol": "BKNG",
      "shares": 5,
      "entryPrice": 148.3,
-     "lastPrice": 152.265
+     "lastPrice": 152.19
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 60.627
+     "lastPrice": 60.55
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 123.44
+     "lastPrice": 123.5
     },
     {
      "symbol": "MRK",
      "shares": 6,
      "entryPrice": 136.32,
      "lastPrice": 137.49
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 6,
+     "entryPrice": 135.03,
+     "lastPrice": 134.51
     }
    ],
    "lastTrade": null
@@ -4434,9 +4440,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7859.13,
-   "upDollars": -2140.87,
-   "upPct": -21.4,
+   "equity": 7798.74,
+   "upDollars": -2201.26,
+   "upPct": -22,
    "realised": -2548.25,
    "trades": 88,
    "winPct": 34,
@@ -4452,7 +4458,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.35
+     "lastPrice": 15.3
     },
     {
      "symbol": "AZTA",
@@ -4482,7 +4488,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 38.06
+     "lastPrice": 38.03
     },
     {
      "symbol": "NUS",
@@ -4494,13 +4500,13 @@
      "symbol": "KDK",
      "shares": 514,
      "entryPrice": 1.51,
-     "lastPrice": 1.44
+     "lastPrice": 1.4576
     },
     {
      "symbol": "JDZG",
      "shares": 558,
      "entryPrice": 1.36,
-     "lastPrice": 1.4303
+     "lastPrice": 1.3103
     }
    ],
    "lastTrade": null
@@ -4633,29 +4639,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-down-bubble",
-   "name": "Down Bubble — box",
-   "kind": "official",
-   "startedOn": "2026-11-09",
-   "startingCash": 10000,
-   "equity": 5050.88,
-   "upDollars": -4949.12,
-   "upPct": -49.5,
-   "realised": -4940.73,
-   "trades": 239,
-   "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "FLD",
-     "shares": 2620,
-     "entryPrice": 0.1859,
-     "lastPrice": 0.1827
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-six-degrees-near-line",
    "name": "Six Degrees (near its line)",
    "kind": "official",
@@ -4669,6 +4652,29 @@
    "winPct": 17,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-down-bubble",
+   "name": "Down Bubble — box",
+   "kind": "official",
+   "startedOn": "2026-11-09",
+   "startingCash": 10000,
+   "equity": 5043.55,
+   "upDollars": -4956.45,
+   "upPct": -49.6,
+   "realised": -4940.73,
+   "trades": 239,
+   "winPct": 28,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "FLD",
+     "shares": 2620,
+     "entryPrice": 0.1859,
+     "lastPrice": 0.1799
+    }
+   ],
    "lastTrade": null
   },
   {
