@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-23",
- "asOfAt": 1798023049928,
+ "asOfAt": 1798023954016,
  "sessionStatus": "in-progress",
- "publishedAt": 1798023049928,
+ "publishedAt": 1798023954016,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4425,8 +4425,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8579.87,
-   "upDollars": -1420.13,
+   "equity": 8581.05,
+   "upDollars": -1418.95,
    "upPct": -14.2,
    "realised": -1462.01,
    "trades": 1729,
@@ -4437,25 +4437,25 @@
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 59.77,
-     "lastPrice": 61.51
+     "lastPrice": 61.52
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 123.281
+     "lastPrice": 123.26
     },
     {
      "symbol": "BAC",
      "shares": 15,
      "entryPrice": 46.57,
-     "lastPrice": 46.77
+     "lastPrice": 46.76
     },
     {
      "symbol": "PEP",
      "shares": 5,
      "entryPrice": 139.2,
-     "lastPrice": 139.6
+     "lastPrice": 139.68
     },
     {
      "symbol": "APH",
@@ -4473,13 +4473,13 @@
      "symbol": "SPDN",
      "shares": 82,
      "entryPrice": 8.9,
-     "lastPrice": 8.89
+     "lastPrice": 8.8887
     },
     {
      "symbol": "VZ",
      "shares": 14,
      "entryPrice": 50.47,
-     "lastPrice": 50.35
+     "lastPrice": 50.4
     },
     {
      "symbol": "WFC",
@@ -4491,7 +4491,7 @@
      "symbol": "PFE",
      "shares": 32,
      "entryPrice": 26.27,
-     "lastPrice": 26.32
+     "lastPrice": 26.33
     }
    ],
    "lastTrade": null
@@ -4534,13 +4534,13 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7720.05,
-   "upDollars": -2279.95,
+   "equity": 7715.07,
+   "upDollars": -2284.93,
    "upPct": -22.8,
    "realised": -2810.73,
    "trades": 91,
    "winPct": 33,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "LINC",
@@ -4552,7 +4552,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.5
+     "lastPrice": 15.48
     },
     {
      "symbol": "AZTA",
@@ -4570,13 +4570,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 188.66
+     "lastPrice": 187.95
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 39.2
+     "lastPrice": 39.3
     },
     {
      "symbol": "NUS",
@@ -4594,7 +4594,13 @@
      "symbol": "RETO",
      "shares": 115,
      "entryPrice": 6.69,
-     "lastPrice": 6.23
+     "lastPrice": 6.17
+    },
+    {
+     "symbol": "HTCR",
+     "shares": 343,
+     "entryPrice": 2.22,
+     "lastPrice": 2.231
     }
    ],
    "lastTrade": null
@@ -4636,30 +4642,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6904.44,
-   "upDollars": -3095.56,
-   "upPct": -31,
+   "equity": 6889.1,
+   "upDollars": -3110.9,
+   "upPct": -31.1,
    "realised": -3095.56,
    "trades": 110,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-his-v-fifty-pierce",
-   "name": "His: 50 retest v: dip under, close over",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 6771.9,
-   "upDollars": -3228.1,
-   "upPct": -32.3,
-   "realised": -3228.1,
-   "trades": 102,
-   "winPct": 26,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "HTCR",
+     "shares": 308,
+     "entryPrice": 2.25,
+     "lastPrice": 2.2002
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4676,6 +4673,29 @@
    "winPct": 24,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-fifty-pierce",
+   "name": "His: 50 retest v: dip under, close over",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 6756.86,
+   "upDollars": -3243.14,
+   "upPct": -32.4,
+   "realised": -3228.1,
+   "trades": 102,
+   "winPct": 26,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "HTCR",
+     "shares": 302,
+     "entryPrice": 2.25,
+     "lastPrice": 2.2002
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4716,14 +4736,21 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5214.12,
-   "upDollars": -4785.88,
-   "upPct": -47.9,
+   "equity": 5202.57,
+   "upDollars": -4797.43,
+   "upPct": -48,
    "realised": -4785.88,
    "trades": 185,
    "winPct": 28,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "HTCR",
+     "shares": 232,
+     "entryPrice": 2.25,
+     "lastPrice": 2.2002
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -4764,19 +4791,25 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4246.49,
-   "upDollars": -5753.51,
-   "upPct": -57.5,
+   "equity": 4230,
+   "upDollars": -5770,
+   "upPct": -57.7,
    "realised": -5757.23,
    "trades": 190,
    "winPct": 24,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "RETO",
      "shares": 67,
      "entryPrice": 6.22,
-     "lastPrice": 6.2756
+     "lastPrice": 6.17
+    },
+    {
+     "symbol": "HTCR",
+     "shares": 189,
+     "entryPrice": 2.25,
+     "lastPrice": 2.2002
     }
    ],
    "lastTrade": null
