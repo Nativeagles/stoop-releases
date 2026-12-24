@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-24",
- "asOfAt": 1798112218001,
+ "asOfAt": 1798113121068,
  "sessionStatus": "in-progress",
- "publishedAt": 1798112218001,
+ "publishedAt": 1798113121068,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4833,29 +4833,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-peek-big3",
-   "name": "His: Peek around v: big 3x",
-   "kind": "official",
-   "startedOn": "2026-12-02",
-   "startingCash": 10000,
-   "equity": 8638.57,
-   "upDollars": -1361.43,
-   "upPct": -13.6,
-   "realised": -1438.83,
-   "trades": 53,
-   "winPct": 30,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "EHGO",
-     "shares": 209,
-     "entryPrice": 4.09,
-     "lastPrice": 4.4603
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-down-bubble-pmh",
    "name": "Down Bubble — premarket high",
    "kind": "official",
@@ -4877,8 +4854,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8608.66,
-   "upDollars": -1391.34,
+   "equity": 8612.03,
+   "upDollars": -1387.97,
    "upPct": -13.9,
    "realised": -1439.6,
    "trades": 1740,
@@ -4889,19 +4866,19 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 121.81,
-     "lastPrice": 123.3
+     "lastPrice": 123.34
     },
     {
      "symbol": "BAC",
      "shares": 15,
      "entryPrice": 46.57,
-     "lastPrice": 47.0421
+     "lastPrice": 47.05
     },
     {
      "symbol": "PEP",
      "shares": 5,
      "entryPrice": 139.2,
-     "lastPrice": 140.3988
+     "lastPrice": 140.3722
     },
     {
      "symbol": "APH",
@@ -4913,7 +4890,7 @@
      "symbol": "T",
      "shares": 30,
      "entryPrice": 23.97,
-     "lastPrice": 24.2065
+     "lastPrice": 24.18
     },
     {
      "symbol": "SPDN",
@@ -4925,7 +4902,7 @@
      "symbol": "VZ",
      "shares": 14,
      "entryPrice": 50.47,
-     "lastPrice": 50.74
+     "lastPrice": 50.96
     },
     {
      "symbol": "WFC",
@@ -4937,9 +4914,25 @@
      "symbol": "NFLX",
      "shares": 13,
      "entryPrice": 64.75529999999999,
-     "lastPrice": 65.0842
+     "lastPrice": 65.15
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-peek-big3",
+   "name": "His: Peek around v: big 3x",
+   "kind": "official",
+   "startedOn": "2026-12-02",
+   "startingCash": 10000,
+   "equity": 8598.79,
+   "upDollars": -1401.21,
+   "upPct": -14,
+   "realised": -1401.21,
+   "trades": 54,
+   "winPct": 31,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5013,21 +5006,14 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8068.65,
-   "upDollars": -1931.35,
-   "upPct": -19.3,
-   "realised": -2079.4,
-   "trades": 118,
+   "equity": 7997.74,
+   "upDollars": -2002.26,
+   "upPct": -20,
+   "realised": -2002.26,
+   "trades": 119,
    "winPct": 34,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "EHGO",
-     "shares": 203,
-     "entryPrice": 3.86,
-     "lastPrice": 4.5893
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5036,21 +5022,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 7968.66,
-   "upDollars": -2031.34,
-   "upPct": -20.3,
-   "realised": -2129.12,
-   "trades": 69,
-   "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "EHGO",
-     "shares": 192,
-     "entryPrice": 4.08,
-     "lastPrice": 4.5893
-    }
-   ],
+   "equity": 7905.44,
+   "upDollars": -2094.56,
+   "upPct": -20.9,
+   "realised": -2094.56,
+   "trades": 70,
+   "winPct": 29,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5059,8 +5038,8 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7701.99,
-   "upDollars": -2298.01,
+   "equity": 7696.59,
+   "upDollars": -2303.41,
    "upPct": -23,
    "realised": -2728.87,
    "trades": 93,
@@ -5077,7 +5056,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.05
+     "lastPrice": 15.023
     },
     {
      "symbol": "AZTA",
@@ -5095,13 +5074,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 183.85
+     "lastPrice": 184.58
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 39.4922
+     "lastPrice": 39.22
     },
     {
      "symbol": "NUS",
@@ -5125,7 +5104,7 @@
      "symbol": "MDXG",
      "shares": 215,
      "entryPrice": 3.67,
-     "lastPrice": 3.5
+     "lastPrice": 3.4927
     }
    ],
    "lastTrade": null
@@ -5151,21 +5130,14 @@
    "kind": "official",
    "startedOn": "2026-11-19",
    "startingCash": 10000,
-   "equity": 7023.86,
-   "upDollars": -2976.14,
-   "upPct": -29.8,
-   "realised": -3061.02,
-   "trades": 121,
-   "winPct": 28,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "EHGO",
-     "shares": 170,
-     "entryPrice": 4.09,
-     "lastPrice": 4.5893
-    }
-   ],
+   "equity": 6969.58,
+   "upDollars": -3030.42,
+   "upPct": -30.3,
+   "realised": -3030.42,
+   "trades": 122,
+   "winPct": 29,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5222,21 +5194,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6117.86,
-   "upDollars": -3882.14,
-   "upPct": -38.8,
-   "realised": -3956.04,
-   "trades": 149,
-   "winPct": 24,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "EHGO",
-     "shares": 148,
-     "entryPrice": 4.09,
-     "lastPrice": 4.5893
-    }
-   ],
+   "equity": 6069.12,
+   "upDollars": -3930.88,
+   "upPct": -39.3,
+   "realised": -3930.88,
+   "trades": 150,
+   "winPct": 25,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5245,8 +5210,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5446.26,
-   "upDollars": -4553.74,
+   "equity": 5449.41,
+   "upDollars": -4550.59,
    "upPct": -45.5,
    "realised": -4569.48,
    "trades": 113,
@@ -5257,7 +5222,7 @@
      "symbol": "TEAD",
      "shares": 3937,
      "entryPrice": 0.1381,
-     "lastPrice": 0.1421
+     "lastPrice": 0.1429
     }
    ],
    "lastTrade": null
