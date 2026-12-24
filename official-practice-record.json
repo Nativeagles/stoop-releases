@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-24",
- "asOfAt": 1798117636616,
+ "asOfAt": 1798118539698,
  "sessionStatus": "in-progress",
- "publishedAt": 1798117636616,
+ "publishedAt": 1798118539698,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,8 +28,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10834.34,
-   "upDollars": 834.34,
+   "equity": 10830.34,
+   "upDollars": 830.34,
    "upPct": 8.3,
    "realised": 769.74,
    "trades": 33,
@@ -40,7 +40,7 @@
      "symbol": "SLN",
      "shares": 50,
      "entryPrice": 19.6,
-     "lastPrice": 19.88
+     "lastPrice": 19.8
     },
     {
      "symbol": "BRZE",
@@ -4833,83 +4833,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-cookie-monster-liquid",
-   "name": "Cookie Monster (liquid list)",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 8617.45,
-   "upDollars": -1382.55,
-   "upPct": -13.8,
-   "realised": -1437.65,
-   "trades": 1743,
-   "winPct": 43,
-   "open": 10,
-   "positions": [
-    {
-     "symbol": "WMT",
-     "shares": 6,
-     "entryPrice": 121.81,
-     "lastPrice": 123.62
-    },
-    {
-     "symbol": "BAC",
-     "shares": 15,
-     "entryPrice": 46.57,
-     "lastPrice": 47.07
-    },
-    {
-     "symbol": "PEP",
-     "shares": 5,
-     "entryPrice": 139.2,
-     "lastPrice": 139.93
-    },
-    {
-     "symbol": "APH",
-     "shares": 9,
-     "entryPrice": 77.57,
-     "lastPrice": 78.49
-    },
-    {
-     "symbol": "T",
-     "shares": 30,
-     "entryPrice": 23.97,
-     "lastPrice": 24.18
-    },
-    {
-     "symbol": "SPDN",
-     "shares": 82,
-     "entryPrice": 8.9,
-     "lastPrice": 8.81
-    },
-    {
-     "symbol": "VZ",
-     "shares": 14,
-     "entryPrice": 50.47,
-     "lastPrice": 50.93
-    },
-    {
-     "symbol": "WFC",
-     "shares": 9,
-     "entryPrice": 78.38,
-     "lastPrice": 79.87
-    },
-    {
-     "symbol": "NFLX",
-     "shares": 13,
-     "entryPrice": 64.75529999999999,
-     "lastPrice": 65.42
-    },
-    {
-     "symbol": "MSTR",
-     "shares": 13,
-     "entryPrice": 64.1,
-     "lastPrice": 63.9
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-down-bubble-pmh",
    "name": "Down Bubble — premarket high",
    "kind": "official",
@@ -4923,6 +4846,77 @@
    "winPct": 24,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-cookie-monster-liquid",
+   "name": "Cookie Monster (liquid list)",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 8613.7,
+   "upDollars": -1386.3,
+   "upPct": -13.9,
+   "realised": -1441.03,
+   "trades": 1744,
+   "winPct": 43,
+   "open": 9,
+   "positions": [
+    {
+     "symbol": "WMT",
+     "shares": 6,
+     "entryPrice": 121.81,
+     "lastPrice": 123.7
+    },
+    {
+     "symbol": "BAC",
+     "shares": 15,
+     "entryPrice": 46.57,
+     "lastPrice": 47.09
+    },
+    {
+     "symbol": "PEP",
+     "shares": 5,
+     "entryPrice": 139.2,
+     "lastPrice": 139.93
+    },
+    {
+     "symbol": "APH",
+     "shares": 9,
+     "entryPrice": 77.57,
+     "lastPrice": 78.43
+    },
+    {
+     "symbol": "T",
+     "shares": 30,
+     "entryPrice": 23.97,
+     "lastPrice": 24.17
+    },
+    {
+     "symbol": "SPDN",
+     "shares": 82,
+     "entryPrice": 8.9,
+     "lastPrice": 8.8158
+    },
+    {
+     "symbol": "VZ",
+     "shares": 14,
+     "entryPrice": 50.47,
+     "lastPrice": 50.75
+    },
+    {
+     "symbol": "WFC",
+     "shares": 9,
+     "entryPrice": 78.38,
+     "lastPrice": 79.73
+    },
+    {
+     "symbol": "NFLX",
+     "shares": 13,
+     "entryPrice": 64.75529999999999,
+     "lastPrice": 65.45
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -5012,8 +5006,8 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 8001.94,
-   "upDollars": -1998.06,
+   "equity": 8002,
+   "upDollars": -1998,
    "upPct": -20,
    "realised": -2002.26,
    "trades": 119,
@@ -5024,7 +5018,7 @@
      "symbol": "EHGO",
      "shares": 205,
      "entryPrice": 3.9,
-     "lastPrice": 3.9205
+     "lastPrice": 3.9208
     }
    ],
    "lastTrade": null
@@ -5051,8 +5045,8 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7710.8,
-   "upDollars": -2289.2,
+   "equity": 7708.86,
+   "upDollars": -2291.14,
    "upPct": -22.9,
    "realised": -2728.87,
    "trades": 93,
@@ -5069,7 +5063,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.09
+     "lastPrice": 15.08
     },
     {
      "symbol": "AZTA",
@@ -5087,13 +5081,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 183
+     "lastPrice": 184.6258
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 39.26
+     "lastPrice": 39.2
     },
     {
      "symbol": "NUS",
@@ -5105,19 +5099,19 @@
      "symbol": "FLO",
      "shares": 152,
      "entryPrice": 5.07,
-     "lastPrice": 4.99
+     "lastPrice": 5
     },
     {
      "symbol": "NUAI",
      "shares": 133,
      "entryPrice": 5.86,
-     "lastPrice": 5.72
+     "lastPrice": 5.65
     },
     {
      "symbol": "MDXG",
      "shares": 215,
      "entryPrice": 3.67,
-     "lastPrice": 3.5096
+     "lastPrice": 3.5073
     }
    ],
    "lastTrade": null
@@ -5207,21 +5201,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6034.16,
-   "upDollars": -3965.84,
-   "upPct": -39.7,
-   "realised": -3930.88,
-   "trades": 150,
+   "equity": 6081.26,
+   "upDollars": -3918.74,
+   "upPct": -39.2,
+   "realised": -3918.74,
+   "trades": 151,
    "winPct": 25,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TAOP",
-     "shares": 2057,
-     "entryPrice": 0.2961,
-     "lastPrice": 0.2791
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5294,9 +5281,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3906.33,
-   "upDollars": -6093.67,
-   "upPct": -60.9,
+   "equity": 3901.92,
+   "upDollars": -6098.08,
+   "upPct": -61,
    "realised": -6095.14,
    "trades": 214,
    "winPct": 25,
@@ -5306,7 +5293,7 @@
      "symbol": "RGP",
      "shares": 147,
      "entryPrice": 2.66,
-     "lastPrice": 2.67
+     "lastPrice": 2.64
     }
    ],
    "lastTrade": null
