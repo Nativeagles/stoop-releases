@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-28",
- "asOfAt": 1798458195085,
+ "asOfAt": 1798459097259,
  "sessionStatus": "in-progress",
- "publishedAt": 1798458195085,
+ "publishedAt": 1798459097259,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -5171,30 +5171,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-down-bubble-pmh",
-   "name": "Down Bubble — premarket high",
-   "kind": "official",
-   "startedOn": "2026-10-15",
-   "startingCash": 10000,
-   "equity": 8611.33,
-   "upDollars": -1388.67,
-   "upPct": -13.9,
-   "realised": -1388.67,
-   "trades": 59,
-   "winPct": 24,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-cookie-monster-liquid",
    "name": "Cookie Monster (liquid list)",
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8614.67,
-   "upDollars": -1385.33,
-   "upPct": -13.9,
+   "equity": 8615.37,
+   "upDollars": -1384.63,
+   "upPct": -13.8,
    "realised": -1460.01,
    "trades": 1772,
    "winPct": 43,
@@ -5204,13 +5188,13 @@
      "symbol": "BAC",
      "shares": 15,
      "entryPrice": 46.57,
-     "lastPrice": 47.34
+     "lastPrice": 47.3
     },
     {
      "symbol": "PEP",
      "shares": 5,
      "entryPrice": 139.2,
-     "lastPrice": 142.77
+     "lastPrice": 142.87
     },
     {
      "symbol": "APH",
@@ -5234,7 +5218,7 @@
      "symbol": "VZ",
      "shares": 14,
      "entryPrice": 50.47,
-     "lastPrice": 51.4
+     "lastPrice": 51.44
     },
     {
      "symbol": "WFC",
@@ -5246,7 +5230,7 @@
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 132.91,
-     "lastPrice": 132.79
+     "lastPrice": 132.7742
     },
     {
      "symbol": "MRK",
@@ -5258,9 +5242,25 @@
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 94.10499999999999,
-     "lastPrice": 94.8327
+     "lastPrice": 94.87
     }
    ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-down-bubble-pmh",
+   "name": "Down Bubble — premarket high",
+   "kind": "official",
+   "startedOn": "2026-10-15",
+   "startingCash": 10000,
+   "equity": 8611.33,
+   "upDollars": -1388.67,
+   "upPct": -13.9,
+   "realised": -1388.67,
+   "trades": 59,
+   "winPct": 24,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5367,9 +5367,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7463.66,
-   "upDollars": -2536.34,
-   "upPct": -25.4,
+   "equity": 7467.97,
+   "upDollars": -2532.03,
+   "upPct": -25.3,
    "realised": -2951.01,
    "trades": 96,
    "winPct": 32,
@@ -5385,7 +5385,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.2
+     "lastPrice": 15.16
     },
     {
      "symbol": "ACM",
@@ -5397,13 +5397,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 180.01
+     "lastPrice": 180.75
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 39.4
+     "lastPrice": 39.5897
     },
     {
      "symbol": "NUS",
@@ -5421,13 +5421,13 @@
      "symbol": "NUAI",
      "shares": 133,
      "entryPrice": 5.86,
-     "lastPrice": 5.45
+     "lastPrice": 5.42
     },
     {
      "symbol": "EHGO",
      "shares": 141,
      "entryPrice": 4.24,
-     "lastPrice": 4.1097
+     "lastPrice": 4.12
     }
    ],
    "lastTrade": null
@@ -5438,8 +5438,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6949.49,
-   "upDollars": -3050.51,
+   "equity": 6951.2,
+   "upDollars": -3048.8,
    "upPct": -30.5,
    "realised": -3059.06,
    "trades": 123,
@@ -5450,7 +5450,7 @@
      "symbol": "EHGO",
      "shares": 171,
      "entryPrice": 4.04,
-     "lastPrice": 4.09
+     "lastPrice": 4.1
     }
    ],
    "lastTrade": null
@@ -5461,8 +5461,8 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6947.05,
-   "upDollars": -3052.95,
+   "equity": 6952.18,
+   "upDollars": -3047.82,
    "upPct": -30.5,
    "realised": -3059.79,
    "trades": 115,
@@ -5473,7 +5473,7 @@
      "symbol": "EHGO",
      "shares": 171,
      "entryPrice": 4.05,
-     "lastPrice": 4.09
+     "lastPrice": 4.12
     }
    ],
    "lastTrade": null
@@ -5532,9 +5532,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5024.42,
-   "upDollars": -4975.58,
-   "upPct": -49.8,
+   "equity": 5028.11,
+   "upDollars": -4971.89,
+   "upPct": -49.7,
    "realised": -4981.73,
    "trades": 207,
    "winPct": 28,
@@ -5544,7 +5544,7 @@
      "symbol": "EHGO",
      "shares": 123,
      "entryPrice": 4.04,
-     "lastPrice": 4.09
+     "lastPrice": 4.12
     }
    ],
    "lastTrade": null
@@ -5603,9 +5603,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3934.16,
-   "upDollars": -6065.84,
-   "upPct": -60.7,
+   "equity": 3935.13,
+   "upDollars": -6064.87,
+   "upPct": -60.6,
    "realised": -6070.69,
    "trades": 224,
    "winPct": 26,
@@ -5615,7 +5615,7 @@
      "symbol": "EHGO",
      "shares": 97,
      "entryPrice": 4.04,
-     "lastPrice": 4.09
+     "lastPrice": 4.1
     }
    ],
    "lastTrade": null
