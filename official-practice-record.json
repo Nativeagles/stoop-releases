@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-29",
- "asOfAt": 1798536612112,
+ "asOfAt": 1798537514152,
  "sessionStatus": "in-progress",
- "publishedAt": 1798536612112,
+ "publishedAt": 1798537514152,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -4724,43 +4724,43 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8565.33,
-   "upDollars": -1434.67,
-   "upPct": -14.3,
-   "realised": -1413.83,
-   "trades": 1790,
+   "equity": 8561.76,
+   "upDollars": -1438.24,
+   "upPct": -14.4,
+   "realised": -1414.67,
+   "trades": 1791,
    "winPct": 43,
-   "open": 9,
+   "open": 8,
    "positions": [
     {
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 132.91,
-     "lastPrice": 131.47
+     "lastPrice": 131.68
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 94.10499999999999,
-     "lastPrice": 94.8488
+     "lastPrice": 94.6483
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 124.34,
-     "lastPrice": 123.4
+     "lastPrice": 123.4212
     },
     {
      "symbol": "DIS",
      "shares": 6,
      "entryPrice": 135,
-     "lastPrice": 134.47
+     "lastPrice": 135
     },
     {
      "symbol": "KLAC",
      "shares": 6,
      "entryPrice": 141.93,
-     "lastPrice": 141.2
+     "lastPrice": 140.54
     },
     {
      "symbol": "NFLX",
@@ -4778,13 +4778,7 @@
      "symbol": "COIN",
      "shares": 8,
      "entryPrice": 98.16,
-     "lastPrice": 98.4117
-    },
-    {
-     "symbol": "NVDA",
-     "shares": 6,
-     "entryPrice": 142.34,
-     "lastPrice": 142.18
+     "lastPrice": 98.1
     }
    ],
    "lastTrade": null
@@ -4905,13 +4899,13 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7510.79,
-   "upDollars": -2489.21,
+   "equity": 7508,
+   "upDollars": -2492,
    "upPct": -24.9,
    "realised": -2992.74,
    "trades": 98,
    "winPct": 33,
-   "open": 9,
+   "open": 10,
    "positions": [
     {
      "symbol": "LINC",
@@ -4923,7 +4917,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.23
+     "lastPrice": 15.24
     },
     {
      "symbol": "ACM",
@@ -4941,7 +4935,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 40.57
+     "lastPrice": 40.52
     },
     {
      "symbol": "NUS",
@@ -4959,13 +4953,19 @@
      "symbol": "CRML",
      "shares": 194,
      "entryPrice": 3.29,
-     "lastPrice": 3.57
+     "lastPrice": 3.56
     },
     {
      "symbol": "ANVS",
      "shares": 340,
      "entryPrice": 1.98,
      "lastPrice": 1.89
+    },
+    {
+     "symbol": "SNTI",
+     "shares": 398,
+     "entryPrice": 1.75,
+     "lastPrice": 1.75
     }
    ],
    "lastTrade": null
@@ -5072,21 +5072,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4836.64,
-   "upDollars": -5163.36,
-   "upPct": -51.6,
-   "realised": -5129.52,
-   "trades": 126,
-   "winPct": 25,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "POAS",
-     "shares": 423,
-     "entryPrice": 1.15,
-     "lastPrice": 1.07
-    }
-   ],
+   "equity": 4807.03,
+   "upDollars": -5192.97,
+   "upPct": -51.9,
+   "realised": -5192.97,
+   "trades": 127,
+   "winPct": 24,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -5111,19 +5104,25 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 4770.6,
-   "upDollars": -5229.4,
-   "upPct": -52.3,
+   "equity": 4706.47,
+   "upDollars": -5293.53,
+   "upPct": -52.9,
    "realised": -5269.84,
    "trades": 281,
    "winPct": 28,
-   "open": 1,
+   "open": 2,
    "positions": [
     {
      "symbol": "FOFO",
      "shares": 3745,
      "entryPrice": 0.122,
-     "lastPrice": 0.1328
+     "lastPrice": 0.1157
+    },
+    {
+     "symbol": "XRX",
+     "shares": 228,
+     "entryPrice": 2.08,
+     "lastPrice": 2.0796
     }
    ],
    "lastTrade": null
@@ -5134,9 +5133,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3684.05,
-   "upDollars": -6315.95,
-   "upPct": -63.2,
+   "equity": 3647.09,
+   "upDollars": -6352.91,
+   "upPct": -63.5,
    "realised": -6328.78,
    "trades": 239,
    "winPct": 26,
@@ -5146,13 +5145,13 @@
      "symbol": "TAOP",
      "shares": 1266,
      "entryPrice": 0.29,
-     "lastPrice": 0.2775
+     "lastPrice": 0.2878
     },
     {
      "symbol": "FOFO",
      "shares": 2924,
      "entryPrice": 0.123,
-     "lastPrice": 0.1328
+     "lastPrice": 0.1157
     }
    ],
    "lastTrade": null
