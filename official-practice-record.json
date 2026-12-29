@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-29",
- "asOfAt": 1798547439440,
+ "asOfAt": 1798548342764,
  "sessionStatus": "in-progress",
- "publishedAt": 1798547439440,
+ "publishedAt": 1798548342764,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,13 +28,13 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10791.5,
-   "upDollars": 791.5,
-   "upPct": 7.9,
+   "equity": 10808.3,
+   "upDollars": 808.3,
+   "upPct": 8.1,
    "realised": 769.74,
    "trades": 33,
    "winPct": 45,
-   "open": 2,
+   "open": 3,
    "positions": [
     {
      "symbol": "SLN",
@@ -47,6 +47,12 @@
      "shares": 11,
      "entryPrice": 45.4,
      "lastPrice": 46.56
+    },
+    {
+     "symbol": "NEXR",
+     "shares": 345,
+     "entryPrice": 1.5603,
+     "lastPrice": 1.609
     }
    ],
    "lastTrade": null
@@ -3373,6 +3379,52 @@
    "lastTrade": null
   },
   {
+   "styleId": "lane-my8mzdsf-qupp",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-12-29",
+   "startingCash": 10000,
+   "equity": 10031.17,
+   "upDollars": 31.17,
+   "upPct": 0.3,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NEXR",
+     "shares": 640,
+     "entryPrice": 1.5603,
+     "lastPrice": 1.609
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "lane-my8mxsfk-k01c",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-12-29",
+   "startingCash": 10000,
+   "equity": 10018.5,
+   "upDollars": 18.5,
+   "upPct": 0.2,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NEXR",
+     "shares": 640,
+     "entryPrice": 1.5603,
+     "lastPrice": 1.5892
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-pattern-follow-tc",
    "name": "Pattern Follow (chart-pattern lists)",
    "kind": "official",
@@ -3499,38 +3551,6 @@
      "lastPrice": 141.28
     }
    ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "lane-my8mxsfk-k01c",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-12-29",
-   "startingCash": 10000,
-   "equity": 10000,
-   "upDollars": 0,
-   "upPct": 0,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
-   "styleId": "lane-my8mzdsf-qupp",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-12-29",
-   "startingCash": 10000,
-   "equity": 10000,
-   "upDollars": 0,
-   "upPct": 0,
-   "realised": 0,
-   "trades": 0,
-   "winPct": null,
-   "open": 0,
-   "positions": [],
    "lastTrade": null
   },
   {
@@ -4756,73 +4776,61 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8564.3,
-   "upDollars": -1435.7,
+   "equity": 8558.36,
+   "upDollars": -1441.64,
    "upPct": -14.4,
-   "realised": -1420.67,
-   "trades": 1795,
+   "realised": -1419.26,
+   "trades": 1797,
    "winPct": 43,
-   "open": 10,
+   "open": 8,
    "positions": [
     {
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 132.91,
-     "lastPrice": 131.91
+     "lastPrice": 132
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 94.10499999999999,
-     "lastPrice": 94.87
+     "lastPrice": 94.84
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 124.34,
-     "lastPrice": 124.173
+     "lastPrice": 124.001
     },
     {
      "symbol": "DIS",
      "shares": 6,
      "entryPrice": 135,
-     "lastPrice": 135.2775
+     "lastPrice": 135.1765
     },
     {
      "symbol": "KLAC",
      "shares": 6,
      "entryPrice": 141.93,
-     "lastPrice": 140.0598
+     "lastPrice": 139.6
     },
     {
      "symbol": "NFLX",
      "shares": 13,
      "entryPrice": 64.6,
-     "lastPrice": 64.43
+     "lastPrice": 64.4432
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 47.29,
-     "lastPrice": 47.19
+     "lastPrice": 47.22
     },
     {
      "symbol": "COIN",
      "shares": 8,
      "entryPrice": 98.16,
-     "lastPrice": 97.48
-    },
-    {
-     "symbol": "IREN",
-     "shares": 30,
-     "entryPrice": 13.89,
-     "lastPrice": 13.9005
-    },
-    {
-     "symbol": "IONQ",
-     "shares": 27,
-     "entryPrice": 31.19,
-     "lastPrice": 31.33
+     "lastPrice": 97.5
     }
    ],
    "lastTrade": null
@@ -4943,9 +4951,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7500.95,
-   "upDollars": -2499.05,
-   "upPct": -25,
+   "equity": 7505.39,
+   "upDollars": -2494.61,
+   "upPct": -24.9,
    "realised": -2992.74,
    "trades": 98,
    "winPct": 33,
@@ -4955,13 +4963,13 @@
      "symbol": "LINC",
      "shares": 24,
      "entryPrice": 21.32,
-     "lastPrice": 26.49
+     "lastPrice": 26.51
     },
     {
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.25
+     "lastPrice": 15.18
     },
     {
      "symbol": "ACM",
@@ -4973,13 +4981,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 178.26
+     "lastPrice": 179.1
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 40.89
+     "lastPrice": 40.9862
     },
     {
      "symbol": "NUS",
@@ -4997,7 +5005,7 @@
      "symbol": "CRML",
      "shares": 194,
      "entryPrice": 3.29,
-     "lastPrice": 3.56
+     "lastPrice": 3.58
     },
     {
      "symbol": "ANVS",
@@ -5009,7 +5017,7 @@
      "symbol": "SNTI",
      "shares": 398,
      "entryPrice": 1.75,
-     "lastPrice": 1.68
+     "lastPrice": 1.67
     }
    ],
    "lastTrade": null
@@ -5036,12 +5044,12 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6971.08,
-   "upDollars": -3028.92,
-   "upPct": -30.3,
-   "realised": -3028.92,
-   "trades": 131,
-   "winPct": 31,
+   "equity": 6884.62,
+   "upDollars": -3115.38,
+   "upPct": -31.2,
+   "realised": -3115.38,
+   "trades": 132,
+   "winPct": 30,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -5068,14 +5076,21 @@
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 6560.78,
-   "upDollars": -3439.22,
-   "upPct": -34.4,
+   "equity": 6573.05,
+   "upDollars": -3426.95,
+   "upPct": -34.3,
    "realised": -3439.22,
    "trades": 60,
    "winPct": 23,
-   "open": 0,
-   "positions": [],
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "NEXR",
+     "shares": 420,
+     "entryPrice": 1.56,
+     "lastPrice": 1.5892
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -5100,11 +5115,11 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4856.16,
-   "upDollars": -5143.84,
-   "upPct": -51.4,
-   "realised": -5143.84,
-   "trades": 220,
+   "equity": 4795.88,
+   "upDollars": -5204.12,
+   "upPct": -52,
+   "realised": -5204.12,
+   "trades": 221,
    "winPct": 28,
    "open": 0,
    "positions": [],
@@ -5124,6 +5139,35 @@
    "winPct": 18,
    "open": 0,
    "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-flat-top-15",
+   "name": "His: Flat top v: break (15-min)",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 4685.62,
+   "upDollars": -5314.38,
+   "upPct": -53.1,
+   "realised": -5318.1,
+   "trades": 129,
+   "winPct": 24,
+   "open": 2,
+   "positions": [
+    {
+     "symbol": "SRFM",
+     "shares": 1093,
+     "entryPrice": 0.428,
+     "lastPrice": 0.4
+    },
+    {
+     "symbol": "SGLY",
+     "shares": 78,
+     "entryPrice": 5.85,
+     "lastPrice": 6.29
+    }
+   ],
    "lastTrade": null
   },
   {
@@ -5150,43 +5194,14 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-flat-top-15",
-   "name": "His: Flat top v: break (15-min)",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 4646.05,
-   "upDollars": -5353.95,
-   "upPct": -53.5,
-   "realised": -5318.1,
-   "trades": 129,
-   "winPct": 24,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "SRFM",
-     "shares": 1093,
-     "entryPrice": 0.428,
-     "lastPrice": 0.3952
-    },
-    {
-     "symbol": "SGLY",
-     "shares": 78,
-     "entryPrice": 5.85,
-     "lastPrice": 5.85
-    }
-   ],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-his-v-flat-top-5",
    "name": "His: Flat top v: break (5-min)",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3545.69,
-   "upDollars": -6454.31,
-   "upPct": -64.5,
+   "equity": 3532.53,
+   "upDollars": -6467.47,
+   "upPct": -64.7,
    "realised": -6411.25,
    "trades": 241,
    "winPct": 25,
@@ -5196,19 +5211,19 @@
      "symbol": "TAOP",
      "shares": 1266,
      "entryPrice": 0.29,
-     "lastPrice": 0.279
+     "lastPrice": 0.2695
     },
     {
      "symbol": "SRFM",
      "shares": 837,
      "entryPrice": 0.43,
-     "lastPrice": 0.3952
+     "lastPrice": 0.4
     },
     {
      "symbol": "XRX",
      "shares": 174,
      "entryPrice": 2.03,
-     "lastPrice": 2.03
+     "lastPrice": 2.0004
     }
    ],
    "lastTrade": null
