@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-29",
- "asOfAt": 1798549246162,
+ "asOfAt": 1798550149494,
  "sessionStatus": "in-progress",
- "publishedAt": 1798549246162,
+ "publishedAt": 1798550149494,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,8 +28,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10736.2,
-   "upDollars": 736.2,
+   "equity": 10735.2,
+   "upDollars": 735.2,
    "upPct": 7.4,
    "realised": 714.44,
    "trades": 34,
@@ -40,7 +40,7 @@
      "symbol": "SLN",
      "shares": 50,
      "entryPrice": 19.6,
-     "lastPrice": 19.78
+     "lastPrice": 19.76
     },
     {
      "symbol": "BRZE",
@@ -4756,61 +4756,67 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8559.52,
-   "upDollars": -1440.48,
+   "equity": 8560.68,
+   "upDollars": -1439.32,
    "upPct": -14.4,
    "realised": -1419.26,
    "trades": 1797,
    "winPct": 43,
-   "open": 8,
+   "open": 9,
    "positions": [
     {
      "symbol": "CSCO",
      "shares": 6,
      "entryPrice": 132.91,
-     "lastPrice": 132.15
+     "lastPrice": 132.17
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 94.10499999999999,
-     "lastPrice": 94.878
+     "lastPrice": 94.76
     },
     {
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 124.34,
-     "lastPrice": 124
+     "lastPrice": 124.18
     },
     {
      "symbol": "DIS",
      "shares": 6,
      "entryPrice": 135,
-     "lastPrice": 135.01
+     "lastPrice": 135
     },
     {
      "symbol": "KLAC",
      "shares": 6,
      "entryPrice": 141.93,
-     "lastPrice": 139.75
+     "lastPrice": 139.8
     },
     {
      "symbol": "NFLX",
      "shares": 13,
      "entryPrice": 64.6,
-     "lastPrice": 64.4064
+     "lastPrice": 64.4059
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 47.29,
-     "lastPrice": 47.27
+     "lastPrice": 47.29
     },
     {
      "symbol": "COIN",
      "shares": 8,
      "entryPrice": 98.16,
-     "lastPrice": 97.45
+     "lastPrice": 97.5741
+    },
+    {
+     "symbol": "CRWV",
+     "shares": 14,
+     "entryPrice": 58.59,
+     "lastPrice": 58.55
     }
    ],
    "lastTrade": null
@@ -4931,9 +4937,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7509.91,
-   "upDollars": -2490.09,
-   "upPct": -24.9,
+   "equity": 7490.76,
+   "upDollars": -2509.24,
+   "upPct": -25.1,
    "realised": -2992.74,
    "trades": 98,
    "winPct": 33,
@@ -4949,7 +4955,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 15.18
+     "lastPrice": 15.21
     },
     {
      "symbol": "ACM",
@@ -4961,13 +4967,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 179.03
+     "lastPrice": 179.3
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 40.94
+     "lastPrice": 40.99
     },
     {
      "symbol": "NUS",
@@ -4985,19 +4991,19 @@
      "symbol": "CRML",
      "shares": 194,
      "entryPrice": 3.29,
-     "lastPrice": 3.56
+     "lastPrice": 3.5505
     },
     {
      "symbol": "ANVS",
      "shares": 340,
      "entryPrice": 1.98,
-     "lastPrice": 1.8704
+     "lastPrice": 1.8788
     },
     {
      "symbol": "SNTI",
      "shares": 398,
      "entryPrice": 1.75,
-     "lastPrice": 1.6797
+     "lastPrice": 1.62
     }
    ],
    "lastTrade": null
@@ -5083,22 +5089,6 @@
    "lastTrade": null
   },
   {
-   "styleId": "auto-practice-his-v-fifty-near",
-   "name": "His: 50 retest v: within 1%",
-   "kind": "official",
-   "startedOn": "2026-12-01",
-   "startingCash": 10000,
-   "equity": 4795.88,
-   "upDollars": -5204.12,
-   "upPct": -52,
-   "realised": -5204.12,
-   "trades": 221,
-   "winPct": 28,
-   "open": 0,
-   "positions": [],
-   "lastTrade": null
-  },
-  {
    "styleId": "auto-practice-six-degrees-near-line",
    "name": "Six Degrees (near its line)",
    "kind": "official",
@@ -5110,6 +5100,22 @@
    "realised": -5220.77,
    "trades": 214,
    "winPct": 18,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-v-fifty-near",
+   "name": "His: 50 retest v: within 1%",
+   "kind": "official",
+   "startedOn": "2026-12-01",
+   "startingCash": 10000,
+   "equity": 4713.29,
+   "upDollars": -5286.71,
+   "upPct": -52.9,
+   "realised": -5286.71,
+   "trades": 222,
+   "winPct": 27,
    "open": 0,
    "positions": [],
    "lastTrade": null
@@ -5136,25 +5142,19 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4659.87,
-   "upDollars": -5340.13,
-   "upPct": -53.4,
-   "realised": -5318.1,
-   "trades": 129,
+   "equity": 4654.23,
+   "upDollars": -5345.77,
+   "upPct": -53.5,
+   "realised": -5367.61,
+   "trades": 130,
    "winPct": 24,
-   "open": 2,
+   "open": 1,
    "positions": [
-    {
-     "symbol": "SRFM",
-     "shares": 1093,
-     "entryPrice": 0.428,
-     "lastPrice": 0.395
-    },
     {
      "symbol": "SGLY",
      "shares": 78,
      "entryPrice": 5.85,
-     "lastPrice": 6.03
+     "lastPrice": 6.13
     }
    ],
    "lastTrade": null
@@ -5165,33 +5165,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3511.86,
-   "upDollars": -6488.14,
-   "upPct": -64.9,
-   "realised": -6411.25,
-   "trades": 241,
+   "equity": 3479.38,
+   "upDollars": -6520.62,
+   "upPct": -65.2,
+   "realised": -6520.62,
+   "trades": 244,
    "winPct": 25,
-   "open": 3,
-   "positions": [
-    {
-     "symbol": "TAOP",
-     "shares": 1266,
-     "entryPrice": 0.29,
-     "lastPrice": 0.2689
-    },
-    {
-     "symbol": "SRFM",
-     "shares": 837,
-     "entryPrice": 0.43,
-     "lastPrice": 0.395
-    },
-    {
-     "symbol": "XRX",
-     "shares": 174,
-     "entryPrice": 2.03,
-     "lastPrice": 1.91
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   }
  ]
