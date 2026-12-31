@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "asOfSession": "2026-12-31",
- "asOfAt": 1798709815843,
+ "asOfAt": 1798710718709,
  "sessionStatus": "in-progress",
- "publishedAt": 1798709815843,
+ "publishedAt": 1798710718709,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -28,9 +28,9 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 10739.86,
-   "upDollars": 739.86,
-   "upPct": 7.4,
+   "equity": 10758.86,
+   "upDollars": 758.86,
+   "upPct": 7.6,
    "realised": 714.44,
    "trades": 34,
    "winPct": 44,
@@ -52,7 +52,7 @@
      "symbol": "JEM",
      "shares": 106,
      "entryPrice": 5.0264,
-     "lastPrice": 4.9993
+     "lastPrice": 5.1785
     }
    ],
    "lastTrade": null
@@ -2849,6 +2849,52 @@
    "lastTrade": null
   },
   {
+   "styleId": "lane-my8mxsfk-k01c",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-12-29",
+   "startingCash": 10000,
+   "equity": 9927.22,
+   "upDollars": -72.78,
+   "upPct": -0.7,
+   "realised": -102.59,
+   "trades": 1,
+   "winPct": 0,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "JEM",
+     "shares": 196,
+     "entryPrice": 5.0264,
+     "lastPrice": 5.1785
+    }
+   ],
+   "lastTrade": null
+  },
+  {
+   "styleId": "lane-my8mzdsf-qupp",
+   "name": "Takeoff",
+   "kind": "official",
+   "startedOn": "2026-12-29",
+   "startingCash": 10000,
+   "equity": 9927.22,
+   "upDollars": -72.78,
+   "upPct": -0.7,
+   "realised": -102.59,
+   "trades": 1,
+   "winPct": 0,
+   "open": 1,
+   "positions": [
+    {
+     "symbol": "JEM",
+     "shares": 196,
+     "entryPrice": 5.0264,
+     "lastPrice": 5.1785
+    }
+   ],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-cross-9-gate-20-daily",
    "name": "His: Rule 1 + 9-over-20 gate (daily)",
    "kind": "official",
@@ -3121,52 +3167,6 @@
      "shares": 8,
      "entryPrice": 57.26,
      "lastPrice": 56.495000000000005
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "lane-my8mxsfk-k01c",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-12-29",
-   "startingCash": 10000,
-   "equity": 9892.1,
-   "upDollars": -107.9,
-   "upPct": -1.1,
-   "realised": -102.59,
-   "trades": 1,
-   "winPct": 0,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "JEM",
-     "shares": 196,
-     "entryPrice": 5.0264,
-     "lastPrice": 4.9993
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "lane-my8mzdsf-qupp",
-   "name": "Takeoff",
-   "kind": "official",
-   "startedOn": "2026-12-29",
-   "startingCash": 10000,
-   "equity": 9892.1,
-   "upDollars": -107.9,
-   "upPct": -1.1,
-   "realised": -102.59,
-   "trades": 1,
-   "winPct": 0,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "JEM",
-     "shares": 196,
-     "entryPrice": 5.0264,
-     "lastPrice": 4.9993
     }
    ],
    "lastTrade": null
@@ -4071,8 +4071,8 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8429.88,
-   "upDollars": -1570.12,
+   "equity": 8432.39,
+   "upDollars": -1567.61,
    "upPct": -15.7,
    "realised": -1477.71,
    "trades": 1871,
@@ -4083,55 +4083,55 @@
      "symbol": "WMT",
      "shares": 6,
      "entryPrice": 124.34,
-     "lastPrice": 122.77
+     "lastPrice": 122.5487
     },
     {
      "symbol": "DIS",
      "shares": 6,
      "entryPrice": 135,
-     "lastPrice": 134.0267
+     "lastPrice": 134.2
     },
     {
      "symbol": "KLAC",
      "shares": 6,
      "entryPrice": 141.93,
-     "lastPrice": 136
+     "lastPrice": 136.21
     },
     {
      "symbol": "NFLX",
      "shares": 13,
      "entryPrice": 64.6,
-     "lastPrice": 61.96
+     "lastPrice": 62.1
     },
     {
      "symbol": "MRK",
      "shares": 2,
      "entryPrice": 137.67,
-     "lastPrice": 136.51
+     "lastPrice": 137.1
     },
     {
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 80.23,
-     "lastPrice": 81.96
+     "lastPrice": 81.92
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 58.92,
-     "lastPrice": 58.02
+     "lastPrice": 58.12
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.71,
-     "lastPrice": 46.43
+     "lastPrice": 46.45
     },
     {
      "symbol": "PEP",
      "shares": 6,
      "entryPrice": 138.95,
-     "lastPrice": 138.5
+     "lastPrice": 138.0308
     },
     {
      "symbol": "C",
@@ -4179,9 +4179,9 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7432.51,
-   "upDollars": -2567.49,
-   "upPct": -25.7,
+   "equity": 7445.37,
+   "upDollars": -2554.63,
+   "upPct": -25.5,
    "realised": -3101.56,
    "trades": 102,
    "winPct": 32,
@@ -4197,7 +4197,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.1528
+     "lastPrice": 14.18
     },
     {
      "symbol": "ACM",
@@ -4209,13 +4209,13 @@
      "symbol": "LSCC",
      "shares": 5,
      "entryPrice": 146.7,
-     "lastPrice": 179.06
+     "lastPrice": 180
     },
     {
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 46.4
+     "lastPrice": 46.7
     },
     {
      "symbol": "NUS",
@@ -4308,9 +4308,9 @@
    "kind": "official",
    "startedOn": "2026-11-12",
    "startingCash": 10000,
-   "equity": 6333.47,
-   "upDollars": -3666.53,
-   "upPct": -36.7,
+   "equity": 6356.05,
+   "upDollars": -3643.95,
+   "upPct": -36.4,
    "realised": -3663.92,
    "trades": 65,
    "winPct": 23,
@@ -4320,7 +4320,7 @@
      "symbol": "JEM",
      "shares": 126,
      "entryPrice": 5.02,
-     "lastPrice": 4.9993
+     "lastPrice": 5.1785
     }
    ],
    "lastTrade": null
@@ -4347,9 +4347,9 @@
    "kind": "official",
    "startedOn": "2026-11-09",
    "startingCash": 10000,
-   "equity": 4638.48,
-   "upDollars": -5361.52,
-   "upPct": -53.6,
+   "equity": 4623.18,
+   "upDollars": -5376.82,
+   "upPct": -53.8,
    "realised": -5397.22,
    "trades": 298,
    "winPct": 28,
@@ -4359,7 +4359,7 @@
      "symbol": "DFLI",
      "shares": 102,
      "entryPrice": 4.55,
-     "lastPrice": 4.9
+     "lastPrice": 4.75
     }
    ],
    "lastTrade": null
@@ -4386,9 +4386,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4397.36,
-   "upDollars": -5602.64,
-   "upPct": -56,
+   "equity": 4411.46,
+   "upDollars": -5588.54,
+   "upPct": -55.9,
    "realised": -5626.12,
    "trades": 144,
    "winPct": 25,
@@ -4398,7 +4398,7 @@
      "symbol": "NAMI",
      "shares": 705,
      "entryPrice": 0.6061,
-     "lastPrice": 0.6394
+     "lastPrice": 0.6594
     }
    ],
    "lastTrade": null
@@ -4425,9 +4425,9 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3494.06,
-   "upDollars": -6505.94,
-   "upPct": -65.1,
+   "equity": 3504.9,
+   "upDollars": -6495.1,
+   "upPct": -65,
    "realised": -6510.98,
    "trades": 271,
    "winPct": 26,
@@ -4437,7 +4437,7 @@
      "symbol": "NAMI",
      "shares": 542,
      "entryPrice": 0.6301,
-     "lastPrice": 0.6394
+     "lastPrice": 0.6594
     }
    ],
    "lastTrade": null
