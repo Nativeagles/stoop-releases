@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "asOfSession": "2026-12-31",
- "asOfAt": 1798764886538,
+ "asOfSession": "2027-01-01",
+ "asOfAt": 1798794590631,
  "sessionStatus": "in-progress",
- "publishedAt": 1798764886538,
+ "publishedAt": 1798794590631,
  "startingCash": 10000,
  "valuationNote": "Live practice books (pretend money), each lane from the date shown. Open positions use the latest saved practice price.",
  "rows": [
@@ -2459,6 +2459,70 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-his-cross-9-exit-20-2h-early",
+   "name": "Swift Early, 2-hour",
+   "kind": "official",
+   "startedOn": "2027-01-01",
+   "startingCash": 10000,
+   "equity": 10000,
+   "upDollars": 0,
+   "upPct": 0,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-two-bar-exit-2h-early",
+   "name": "Harrier Early, 2-hour",
+   "kind": "official",
+   "startedOn": "2027-01-01",
+   "startingCash": 10000,
+   "equity": 10000,
+   "upDollars": 0,
+   "upPct": 0,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-bravo-2h-late",
+   "name": "Raven Late, 2-hour",
+   "kind": "official",
+   "startedOn": "2027-01-01",
+   "startingCash": 10000,
+   "equity": 10000,
+   "upDollars": 0,
+   "upPct": 0,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
+   "styleId": "auto-practice-his-cross-9-2h-traj-late",
+   "name": "Falcon Plus Late, 2-hour",
+   "kind": "official",
+   "startedOn": "2027-01-01",
+   "startingCash": 10000,
+   "equity": 10000,
+   "upDollars": 0,
+   "upPct": 0,
+   "realised": 0,
+   "trades": 0,
+   "winPct": null,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-nine-over-twenty-weekly-traj",
    "name": "Osprey Plus, weekly",
    "kind": "official",
@@ -4069,9 +4133,9 @@
    "kind": "official",
    "startedOn": "2026-10-15",
    "startingCash": 10000,
-   "equity": 8417.12,
-   "upDollars": -1582.88,
-   "upPct": -15.8,
+   "equity": 8412.56,
+   "upDollars": -1587.44,
+   "upPct": -15.9,
    "realised": -1583.17,
    "trades": 1881,
    "winPct": 42,
@@ -4087,19 +4151,19 @@
      "symbol": "NOW",
      "shares": 10,
      "entryPrice": 80.23,
-     "lastPrice": 81.461
+     "lastPrice": 81.3879
     },
     {
      "symbol": "UBER",
      "shares": 14,
      "entryPrice": 58.92,
-     "lastPrice": 58.175
+     "lastPrice": 58.17
     },
     {
      "symbol": "BAC",
      "shares": 18,
      "entryPrice": 46.71,
-     "lastPrice": 46.37
+     "lastPrice": 46.336
     },
     {
      "symbol": "PEP",
@@ -4111,25 +4175,25 @@
      "symbol": "C",
      "shares": 7,
      "entryPrice": 110.57,
-     "lastPrice": 109.6667
+     "lastPrice": 109.5552
     },
     {
      "symbol": "KO",
      "shares": 9,
      "entryPrice": 93.2,
-     "lastPrice": 93.21
+     "lastPrice": 93.19
     },
     {
      "symbol": "WFC",
      "shares": 10,
      "entryPrice": 78,
-     "lastPrice": 78.5133
+     "lastPrice": 78.4806
     },
     {
      "symbol": "APH",
      "shares": 11,
      "entryPrice": 76.03,
-     "lastPrice": 76.4689
+     "lastPrice": 76.3
     }
    ],
    "lastTrade": null
@@ -4187,21 +4251,14 @@
    "kind": "official",
    "startedOn": "2026-11-20",
    "startingCash": 10000,
-   "equity": 7356.26,
-   "upDollars": -2643.74,
-   "upPct": -26.4,
-   "realised": -2787.42,
-   "trades": 161,
-   "winPct": 32,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TONX",
-     "shares": 449,
-     "entryPrice": 1.61,
-     "lastPrice": 1.93
-    }
-   ],
+   "equity": 7354.02,
+   "upDollars": -2645.98,
+   "upPct": -26.5,
+   "realised": -2645.98,
+   "trades": 162,
+   "winPct": 33,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4210,8 +4267,8 @@
    "kind": "official",
    "startedOn": "2026-11-06",
    "startingCash": 10000,
-   "equity": 7169.89,
-   "upDollars": -2830.11,
+   "equity": 7170.44,
+   "upDollars": -2829.56,
    "upPct": -28.3,
    "realised": -3326.48,
    "trades": 105,
@@ -4228,7 +4285,7 @@
      "symbol": "TTD",
      "shares": 35,
      "entryPrice": 14.53,
-     "lastPrice": 14.4499
+     "lastPrice": 14.5299
     },
     {
      "symbol": "ACM",
@@ -4246,7 +4303,7 @@
      "symbol": "NTSK",
      "shares": 24,
      "entryPrice": 34.4,
-     "lastPrice": 43.65
+     "lastPrice": 43.6623
     },
     {
      "symbol": "NUS",
@@ -4264,7 +4321,7 @@
      "symbol": "TGB",
      "shares": 101,
      "entryPrice": 7.19,
-     "lastPrice": 7.2202
+     "lastPrice": 7.195
     }
    ],
    "lastTrade": null
@@ -4291,21 +4348,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6542.4,
-   "upDollars": -3457.6,
+   "equity": 6539.13,
+   "upDollars": -3460.87,
    "upPct": -34.6,
-   "realised": -3432.67,
-   "trades": 133,
-   "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "VIVK",
-     "shares": 625,
-     "entryPrice": 1.05,
-     "lastPrice": 1.0101
-    }
-   ],
+   "realised": -3460.87,
+   "trades": 134,
+   "winPct": 28,
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4314,27 +4364,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 6436.29,
-   "upDollars": -3563.71,
-   "upPct": -35.6,
-   "realised": -3533.03,
-   "trades": 143,
+   "equity": 6431.32,
+   "upDollars": -3568.68,
+   "upPct": -35.7,
+   "realised": -3568.68,
+   "trades": 145,
    "winPct": 30,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "TGB",
-     "shares": 88,
-     "entryPrice": 7.29,
-     "lastPrice": 7.2202
-    },
-    {
-     "symbol": "VIVK",
-     "shares": 615,
-     "entryPrice": 1.05,
-     "lastPrice": 1.0101
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4359,27 +4396,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 5558.02,
-   "upDollars": -4441.98,
+   "equity": 5561.98,
+   "upDollars": -4438.02,
    "upPct": -44.4,
-   "realised": -4412.52,
-   "trades": 183,
+   "realised": -4438.02,
+   "trades": 185,
    "winPct": 24,
-   "open": 2,
-   "positions": [
-    {
-     "symbol": "IE",
-     "shares": 89,
-     "entryPrice": 6.245,
-     "lastPrice": 6.15
-    },
-    {
-     "symbol": "WNW",
-     "shares": 75,
-     "entryPrice": 7.38,
-     "lastPrice": 7.1
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4388,44 +4412,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4673.45,
-   "upDollars": -5326.55,
+   "equity": 4672.18,
+   "upDollars": -5327.82,
    "upPct": -53.3,
-   "realised": -5324.61,
-   "trades": 148,
+   "realised": -5327.82,
+   "trades": 149,
    "winPct": 27,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "TGB",
-     "shares": 64,
-     "entryPrice": 7.2504916093535074,
-     "lastPrice": 7.2202
-    }
-   ],
-   "lastTrade": null
-  },
-  {
-   "styleId": "auto-practice-down-bubble",
-   "name": "Down Bubble — box",
-   "kind": "official",
-   "startedOn": "2026-11-09",
-   "startingCash": 10000,
-   "equity": 4634.28,
-   "upDollars": -5365.72,
-   "upPct": -53.7,
-   "realised": -5348.05,
-   "trades": 306,
-   "winPct": 29,
-   "open": 1,
-   "positions": [
-    {
-     "symbol": "VIVK",
-     "shares": 443,
-     "entryPrice": 1.05,
-     "lastPrice": 1.0101
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4445,38 +4439,35 @@
    "lastTrade": null
   },
   {
+   "styleId": "auto-practice-down-bubble",
+   "name": "Down Bubble — box",
+   "kind": "official",
+   "startedOn": "2026-11-09",
+   "startingCash": 10000,
+   "equity": 4231.1,
+   "upDollars": -5768.9,
+   "upPct": -57.7,
+   "realised": -5768.9,
+   "trades": 307,
+   "winPct": 29,
+   "open": 0,
+   "positions": [],
+   "lastTrade": null
+  },
+  {
    "styleId": "auto-practice-his-v-fifty-near",
    "name": "Quail B, 5-min",
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 4196.22,
-   "upDollars": -5803.78,
-   "upPct": -58,
-   "realised": -5780.01,
-   "trades": 249,
+   "equity": 4193.67,
+   "upDollars": -5806.33,
+   "upPct": -58.1,
+   "realised": -5806.33,
+   "trades": 252,
    "winPct": 28,
-   "open": 3,
-   "positions": [
-    {
-     "symbol": "FCX",
-     "shares": 7,
-     "entryPrice": 57.35,
-     "lastPrice": 56.1493
-    },
-    {
-     "symbol": "HBM",
-     "shares": 21,
-     "entryPrice": 20.51,
-     "lastPrice": 20.54
-    },
-    {
-     "symbol": "VIVK",
-     "shares": 401,
-     "entryPrice": 1.05,
-     "lastPrice": 1.0101
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   },
   {
@@ -4485,39 +4476,14 @@
    "kind": "official",
    "startedOn": "2026-12-01",
    "startingCash": 10000,
-   "equity": 3485.54,
-   "upDollars": -6514.46,
-   "upPct": -65.1,
-   "realised": -6497.37,
-   "trades": 278,
+   "equity": 3444.35,
+   "upDollars": -6555.65,
+   "upPct": -65.6,
+   "realised": -6555.65,
+   "trades": 282,
    "winPct": 27,
-   "open": 4,
-   "positions": [
-    {
-     "symbol": "HBM",
-     "shares": 16,
-     "entryPrice": 20.51,
-     "lastPrice": 20.54
-    },
-    {
-     "symbol": "TGB",
-     "shares": 47,
-     "entryPrice": 7.27,
-     "lastPrice": 7.2202
-    },
-    {
-     "symbol": "AEON",
-     "shares": 1878,
-     "entryPrice": 0.195,
-     "lastPrice": 0.185
-    },
-    {
-     "symbol": "AMOD",
-     "shares": 5920,
-     "entryPrice": 0.0589,
-     "lastPrice": 0.0595
-    }
-   ],
+   "open": 0,
+   "positions": [],
    "lastTrade": null
   }
  ]
